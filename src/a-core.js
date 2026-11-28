@@ -34,7 +34,7 @@ const NAV = [
 const PARENT = { p: "wissen", t: "instrumente", s: "stories", x: "kompass", th: "aussagen", a: "aussagen" };
 const MON = ["Jan", "Feb", "Mär", "Apr", "Mai", "Jun", "Jul", "Aug", "Sep", "Okt", "Nov", "Dez"];
 const D = {}, P = {}, KB = {};
-const state = { q: "", stance: "all", grp: "all", onlyNew: false, story: "nvda", lv: "nvda", scope: "Standard", kb: "star", mvf: "all", rot: "ueber", rg: "sek", rs: "r1", ig: "all", is: "n", srt: "d", flow: null, cell: null, fokus: "" };
+const state = { q: "", stance: "all", grp: "all", onlyNew: false, story: "nvda", lv: "nvda", scope: "Standard", kb: "star", mvf: "all", rot: "ueber", rp: "m1", rg: "sek", rs: "r1", ig: "all", is: "n", srt: "d", flow: null, cell: null, fokus: "" };
 const slugMap = { t: {}, th: {} };
 let sample = null, sampleChecked = false, uid = 0;
 

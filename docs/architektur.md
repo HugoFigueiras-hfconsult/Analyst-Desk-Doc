@@ -42,7 +42,7 @@ Laufzeitvertrag 0.2.96. Erste Nutzung von `mcp` und `sample` fragt den Betrachte
 | `e-parts.js` | Kursleiste, Hero-Story, Stimmungsbild |
 | `f-views.js` | Seiten Kompass, Wechsel, Calls, Sagen & Tun, Wissensbank, CFD, Fragen |
 | `g-detail.js` | Detail Person, Thema; `deskContext`, `askDesk` |
-| `h-impact.js` | Kursreaktion `react`, Karten, Kalender, Rotations-Rechnung |
+| `h-impact.js` | Kursreaktion `react`, Karten, Kalender, Rotations-Rechnung (`RP`, `rotStats`, `ranked`, `pairStats`) |
 | `i-views.js` | Seiten Lage, Stories, Level, Rotation, Wirkung, Instrumente, Szenarien, Kalender, Aussagen, Sweep, Suche |
 | `j-detail.js` | Detail Aussage, Instrument, Story, Gebiet |
 | `k-sweep.js` | Sweep in der Seite, Status, Datenbank-Abgleich |

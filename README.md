@@ -8,7 +8,7 @@ Privates Artefakt von Hugo: Aussagen, Positionen und Kursreaktionen aktiver Fond
 | slug | 444d01bc-c5b6-4549-b7d3-6b6600e6d4db |
 | Arbeitszweig | `main`; Agent und Chat committen, pushen und mergen selbst (Hugos Vorgabe vom 22.11.2026) |
 | Sprache | Deutsch, Oberfläche und Daten |
-| Stand der Doku | 23.11.2026, Artefakt-Version 1795465090-46c1 |
+| Stand der Doku | 28.11.2026, Artefakt-Version 1795886390-97e3 |
 
 ## Karte
 
@@ -25,7 +25,7 @@ Privates Artefakt von Hugo: Aussagen, Positionen und Kursreaktionen aktiver Fond
 | `docs/betrieb.md` | Bauen, Testen, Veröffentlichen, Grenzen | Chat |
 | `memory/` | Gedächtnis: Regeln, Fehler, Läufe, Quellen, offene Punkte | Agent |
 | `src/` | Quellteile der Seite, `build.py` erzeugt `index.html` | Chat |
-| `tests/` | Routentest und Sweep-Test mit Attrappen | Chat |
+| `tests/` | Routentest, Sweep-Tests mit Attrappen, Rotations-Test | Chat |
 
 ## Lesereihenfolge
 

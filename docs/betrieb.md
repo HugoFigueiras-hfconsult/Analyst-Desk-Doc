@@ -9,6 +9,7 @@
 | Routentest | `python3 tests/routen.py` (42 Routen; meldet `[object`, `undefined`, `NaN`, Seitenfehler) |
 | Sweep-Test | `python3 tests/sweep_mock.py` (Attrappen für `mcp`, `sample`, `db`) |
 | Unterbrechungs-Test | `python3 tests/sweep_unterbrechung.py` (hängende Suche, Fortsetzen, Ablösung, Lebenszeichen, aufgewachte Seite, Anfragelimit mit Pause; 42 Prüfungen) |
+| Rotations-Test | `python3 tests/rotation.py [port] [bildordner]` (Zeitraum-Leiste, Platz und Vorwochenplatz je Zeitraum gegen unabhängige Rechnung aus `prices.json`, Pfeile, Kurstabelle, Flüsse, Lage, Handy; 14 Prüfungen) |
 | Veröffentlichen | `publish_files` mit `slug` und `base_version` aus `get_artifact`; nur geänderte Dateien |
 | Neue Fähigkeit | erst `declare_capabilities` (ganze Erklärung), dann Code veröffentlichen |
 

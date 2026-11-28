@@ -33,27 +33,29 @@ function bigDays(max, full) {
 
 /* ---------- rotation pieces ---------- */
 function rankRows(list) {
-  const max = Math.max(1, ...list.map(r => Math.abs(r.r1)));
-  return [h("div", { class: "rk rk-h" }, h("span", {}, "Korb"), h("span", { class: "rk-ax" }, h("span", {}, "← schwächer"), h("span", {}, "stärker →")), h("span", {}, "1 M"), h("span", {}, "3 M")),
-    list.slice().sort((a, b) => b.r1 - a.r1).map(r => withTip(h("a", { class: "rk", href: href("t", r.k), "aria-label": r.l + ": " + sign(r.r1, 1) + " Prozentpunkte gegen den S&P 500 in einem Monat" },
+  const per = RP[(list[0] || {}).pk || "m1"], oth = RP[per.o], max = Math.max(1, ...list.map(r => Math.abs(r.v)));
+  return [h("div", { class: "rk rk-h" }, h("span", {}, "Platz"), h("span", {}, "Korb"), h("span", { class: "rk-ax" }, h("span", {}, "← ", h("s", {}, "schwächer")), h("span", {}, h("s", {}, "stärker"), " →")), h("span", {}, per.s), h("span", {}, oth.s)),
+    ranked(list).map(k => { const r = k.r; return withTip(h("a", { class: "rk", href: href("t", r.k), "aria-label": r.l + ": " + rankSay(k) + ", " + sign(r.v, 1) + " Prozentpunkte gegen den S&P 500 " + per.in },
+      h("span", { class: "rk-p" }, h("b", {}, k.n), rankChg(k)),
       h("span", { class: "rk-l" }, r.l, r.area && r.area.money != null ? h("em", {}, "13F " + sign(r.area.money)) : null),
-      h("span", { class: "rk-t" }, h("i", { class: r.r1 >= 0 ? "pos" : "neg", style: (r.r1 >= 0 ? "left:50%;" : "right:50%;") + "width:" + (Math.abs(r.r1) / max * 50).toFixed(1) + "%" }),
-        r.p1 != null ? h("u", { style: "left:" + (50 + Math.max(-50, Math.min(50, r.p1 / max * 50))).toFixed(1) + "%" }) : null),
-      h("span", { class: "rk-v" }, sign(r.r1, 1)), h("span", { class: "rk-v dim" }, sign(r.r3, 1))), () => rotTip(r)))];
+      h("span", { class: "rk-t" }, h("i", { class: r.v >= 0 ? "pos" : "neg", style: (r.v >= 0 ? "left:50%;" : "right:50%;") + "width:" + (Math.abs(r.v) / max * 50).toFixed(1) + "%" }),
+        r.vp != null ? h("u", { style: "left:" + (50 + Math.max(-50, Math.min(50, r.vp / max * 50))).toFixed(1) + "%" }) : null),
+      h("span", { class: "rk-v" }, sign(r.v, 1)), h("span", { class: "rk-v dim" }, r[oth.f] == null ? "–" : sign(r[oth.f], 1))), () => rotTip(r, k)); })];
 }
 const grpChips = () => h("div", { class: "filters" }, Object.entries(D.desk.rot.groups).concat([["all", "Alle"]]).map(([k, l]) => h("button", { class: "chip", type: "button", "aria-pressed": String(state.rg === k), onclick: () => { state.rg = k; route(true); } }, l)));
 function rotMap(list) {
-  const box = h("div", { class: "chart" });
+  list = list.filter(r => r.q);
+  const box = h("div", { class: "chart" }), sh = RP[(list[0] || {}).sh || "m1"], lo = RP[(list[0] || {}).lo || "m3"];
   box._draw = (el, W) => {
     const H = W < 560 ? 340 : 440, pL = 44, pR = 14, pT = 26, pB = 36;
-    const xm = Math.max(4, ...list.map(r => Math.max(Math.abs(r.r3), Math.abs(r.p3 || 0)))) * 1.14, ym = Math.max(3, ...list.map(r => Math.max(Math.abs(r.r1), Math.abs(r.p1 || 0)))) * 1.16;
+    const xm = Math.max(4, ...list.map(r => Math.max(Math.abs(r.x), Math.abs(r.xp || 0)))) * 1.14, ym = Math.max(3, ...list.map(r => Math.max(Math.abs(r.y), Math.abs(r.yp || 0)))) * 1.16;
     const X = v => pL + (W - pL - pR) * (v + xm) / (2 * xm), Y = v => pT + (H - pT - pB) * (1 - (v + ym) / (2 * ym));
     let g = `<rect x="${pL}" y="${pT}" width="${W - pL - pR}" height="${H - pT - pB}" fill="rgba(255,255,255,.012)" stroke="#1a2434"/>`;
     ticks(-xm, xm, W < 560 ? 4 : 8).out.forEach(t => { g += `<line x1="${X(t).toFixed(1)}" x2="${X(t).toFixed(1)}" y1="${pT}" y2="${H - pB}" stroke="${t === 0 ? "#2b384d" : "#141c2a"}"/><text x="${X(t).toFixed(1)}" y="${H - pB + 14}" class="ax" text-anchor="middle">${esc(sign(t, 0))}</text>`; });
     ticks(-ym, ym, 6).out.forEach(t => { g += `<line x1="${pL}" x2="${W - pR}" y1="${Y(t).toFixed(1)}" y2="${Y(t).toFixed(1)}" stroke="${t === 0 ? "#2b384d" : "#141c2a"}"/><text x="${pL - 7}" y="${(Y(t) + 3.5).toFixed(1)}" class="ax" text-anchor="end">${esc(sign(t, 0))}</text>`; });
     g += `<text x="${W - pR - 8}" y="${pT + 16}" class="q" text-anchor="end">Führt</text><text x="${pL + 8}" y="${pT + 16}" class="q">Holt auf</text><text x="${W - pR - 8}" y="${H - pB - 9}" class="q" text-anchor="end">Lässt nach</text><text x="${pL + 8}" y="${H - pB - 9}" class="q">Bleibt zurück</text>` +
-      `<text x="${(pL + W - pR) / 2}" y="${H - 5}" class="ax" text-anchor="middle">Trend: drei Monate gegen den S&amp;P 500, Prozentpunkte →</text><text x="${pL}" y="14" class="ax">↑ Schwung: letzter Monat gegen den S&amp;P 500</text>`;
-    const pts = list.map(r => ({ r, x: X(r.r3), y: Y(r.r1), rad: 6 }));
+      `<text x="${(pL + W - pR) / 2}" y="${H - 5}" class="ax" text-anchor="middle">Trend: ${esc(lo.l)} gegen den S&amp;P 500, Prozentpunkte →</text><text x="${pL}" y="14" class="ax">↑ Schwung: ${esc(sh.l)} gegen den S&amp;P 500</text>`;
+    const pts = list.map(r => ({ r, x: X(r.x), y: Y(r.y), rad: 6 }));
     const boxes = pts.map(p => ({ x: p.x - 8, y: p.y - 8, w: 16, h: 16, o: p }));
     const free = (b, p) => !boxes.some(o => o.o !== p && b.x < o.x + o.w && o.x < b.x + b.w && b.y < o.y + o.h && o.y < b.y + b.h);
     pts.forEach(p => {
@@ -63,10 +65,10 @@ function rotMap(list) {
     });
     pts.forEach(p => {
       const c = QC[p.r.q], solid = p.r.q === "lead" || p.r.q === "lag";
-      if (p.r.p1 != null && p.r.p3 != null) g += `<line x1="${X(p.r.p3).toFixed(1)}" y1="${Y(p.r.p1).toFixed(1)}" x2="${p.x.toFixed(1)}" y2="${p.y.toFixed(1)}" stroke="${c}" stroke-width="1.5" opacity=".5"/><circle cx="${X(p.r.p3).toFixed(1)}" cy="${Y(p.r.p1).toFixed(1)}" r="2" fill="${c}" opacity=".6"/>`;
+      if (p.r.yp != null && p.r.xp != null) g += `<line x1="${X(p.r.xp).toFixed(1)}" y1="${Y(p.r.yp).toFixed(1)}" x2="${p.x.toFixed(1)}" y2="${p.y.toFixed(1)}" stroke="${c}" stroke-width="1.5" opacity=".5"/><circle cx="${X(p.r.xp).toFixed(1)}" cy="${Y(p.r.yp).toFixed(1)}" r="2" fill="${c}" opacity=".6"/>`;
       g += `<g data-k="${p.r.k}" tabindex="0" role="link" aria-label="${esc(p.r.l + ": " + QD[p.r.q][0])}"><circle cx="${p.x.toFixed(1)}" cy="${p.y.toFixed(1)}" r="${p.rad}" fill="${solid ? c : "#0c111b"}" stroke="${solid ? "#0c111b" : c}" stroke-width="2"/><text x="${p.lab.x.toFixed(1)}" y="${p.lab.y.toFixed(1)}" class="lb" style="fill:#e9eef6" text-anchor="${p.lab.an}">${esc(p.r.l)}</text></g>`;
     });
-    el.innerHTML = `<svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="Rotations-Karte: Trend über drei Monate gegen Schwung im letzten Monat, jeweils relativ zum S&amp;P 500">${g}</svg>`;
+    el.innerHTML = `<svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="Rotations-Karte: Trend über ${esc(lo.l)} gegen Schwung über ${esc(sh.l)}, jeweils relativ zum S&amp;P 500">${g}</svg>`;
     el.querySelectorAll("[data-k]").forEach(n => {
       const r = list.find(x => x.k === n.getAttribute("data-k"));
       n.addEventListener("click", () => go("t", r.k));
@@ -77,8 +79,8 @@ function rotMap(list) {
   return box;
 }
 function pairRow(p) {
-  return withTip(h("div", { class: "pr", tabindex: "0" }, h("div", {}, h("b", {}, p.l), h("small", {}, pairRead(p))), sparkArr(p.pts.map(x => x[1]), 110, 32), h("span", { class: "rk-v" }, arrow(p.m1), sign(p.m1, 1) + " %")),
-    () => [h("b", {}, p.na + " geteilt durch " + p.nb), h("div", {}, "Verhältnis: ", h("span", { class: "mono" }, "1 W " + sign(p.w1, 1) + " % · 1 M " + sign(p.m1, 1) + " % · 3 M " + sign(p.m3, 1) + " %")), h("div", {}, pairRead(p))]);
+  return withTip(h("div", { class: "pr", tabindex: "0" }, h("div", {}, h("b", {}, p.l), h("small", {}, pairRead(p))), sparkArr(p.pts.map(x => x[1]), 110, 32), h("span", { class: "rk-v" }, arrow(p.chg), sign(p.chg, 1) + " %")),
+    () => [h("b", {}, p.na + " geteilt durch " + p.nb), h("div", {}, "Verhältnis: ", h("span", { class: "mono" }, pairAll(p))), h("div", {}, pairRead(p))]);
 }
 function flowChart(F, pick) {
   const L = Object.entries(F.links).map(([k, ps]) => { const [a, b] = k.split(">"); return { k, a, b, ps, w: ps.length }; });
@@ -129,50 +131,53 @@ function consList(list, buy) {
       () => [h("b", {}, o.nm), h("div", {}, (buy ? "Gekauft von: " : "Verkauft von: ") + [...set].map(id => P[id].n).join(", ")), oth.size ? h("div", {}, (buy ? "Verkauft von: " : "Gekauft von: ") + [...oth].map(id => P[id].n).join(", ")) : null]); });
 }
 function rotUeber(R) {
-  const list = R.filter(r => state.rg === "all" || r.g === state.rg), sek = R.filter(r => r.g === "sek").sort((a, b) => b.r1 - a.r1), Pp = pairStats();
+  const pk = rpK(state.rp), per = RP[pk], list = R.filter(r => state.rg === "all" || r.g === state.rg), sek = R.filter(r => r.g === "sek").sort((a, b) => b.v - a.v), Pp = pairStats(pk);
   const A = areaStats().filter(a => a.money != null).sort((a, b) => b.money - a.money), risk = Pp.find(p => p.a === "XLY"), br = Pp.find(p => p.a === "RSP");
   const kv = (m, v, sub, to) => h(to ? "a" : "div", { href: to || null, class: "kvx" }, h("span", { class: "micro" }, m), h("b", {}, v), sub ? h("small", {}, sub) : null);
-  const dir = (p, up, dn) => p.m1 > 0.5 ? up : p.m1 < -0.5 ? dn : "unverändert";
+  const dir = (p, up, dn) => p.chg > 0.5 ? up : p.chg < -0.5 ? dn : "unverändert", ml = list.find(r => r.q);
   return h("div", { class: "grid" },
-    panel("c12 hero", "Lesart", "Wohin das Geld dreht", "Gemessen an der Kursentwicklung gegenüber dem S&P 500 bis " + fmtD(D.desk.pxAsOf) + ". Die Depots zeigen dagegen den Stand vom " + fmtD(D.desk.f13.asOf) + ".",
+    panel("c12 hero", "Lesart", "Wohin das Geld dreht", "Gemessen an der Kursentwicklung gegenüber dem S&P 500 " + per.in + ", Kurse bis " + fmtD(D.desk.pxAsOf) + ". Die Depots zeigen dagegen den Stand vom " + fmtD(D.desk.f13.asOf) + ".",
       h("div", { class: "kv kv-l" },
-        sek.length ? kv("Stärkster Sektor", sek[0].l, sign(sek[0].r1, 1) + " Pp. zum S&P 500 in 1 Monat", href("t", sek[0].k)) : null,
-        sek.length ? kv("Schwächster Sektor", sek[sek.length - 1].l, sign(sek[sek.length - 1].r1, 1) + " Pp. zum S&P 500 in 1 Monat", href("t", sek[sek.length - 1].k)) : null,
-        risk ? kv("Risikoappetit", dir(risk, "steigt", "sinkt"), "Zykliker gegen Defensive " + sign(risk.m1, 1) + " % in 1 Monat") : null,
-        br ? kv("Marktbreite", dir(br, "nimmt zu", "nimmt ab"), "Gleichgewichtet gegen Index " + sign(br.m1, 1) + " %") : null,
+        sek.length ? kv("Stärkster Sektor", sek[0].l, sign(sek[0].v, 1) + " Pp. zum S&P 500 in " + per.l, href("t", sek[0].k)) : null,
+        sek.length ? kv("Schwächster Sektor", sek[sek.length - 1].l, sign(sek[sek.length - 1].v, 1) + " Pp. zum S&P 500 in " + per.l, href("t", sek[sek.length - 1].k)) : null,
+        risk ? kv("Risikoappetit", dir(risk, "steigt", "sinkt"), "Zykliker gegen Defensive " + sign(risk.chg, 1) + " % in " + per.l) : null,
+        br ? kv("Marktbreite", dir(br, "nimmt zu", "nimmt ab"), "Gleichgewichtet gegen Index " + sign(br.chg, 1) + " % in " + per.l) : null,
         A.length ? kv("Depots: meistgekauft", arLabel(A[0].k), A[0].buy.length + " Käufe, " + A[0].sell.length + " Verkäufe", href("x", A[0].k)) : null,
         A.length ? kv("Depots: meistverkauft", arLabel(A[A.length - 1].k), A[A.length - 1].buy.length + " Käufe, " + A[A.length - 1].sell.length + " Verkäufe", href("x", A[A.length - 1].k)) : null),
       h("p", { class: "lead", style: "margin-top:12px" }, rotRead(R, A)),
-      h("div", { class: "sub-h" }, "Rotations-Karte"), grpChips(),
+      h("div", { class: "sub-h" }, "Rotations-Karte" + (ml ? ": " + RP[ml.sh].l + " gegen " + RP[ml.lo].l : "")), grpChips(),
       h("div", { class: "lg" }, h("span", {}, h("i", { class: "dotk", style: "background:var(--buy)" }), "Führt"), h("span", {}, h("i", { class: "ring", style: "border-color:var(--buy)" }), "Holt auf"),
         h("span", {}, h("i", { class: "ring", style: "border-color:var(--sell)" }), "Lässt nach"), h("span", {}, h("i", { class: "dotk", style: "background:var(--sell)" }), "Bleibt zurück"), h("span", {}, "Strich: Weg seit einer Woche")),
-      list.length ? rotMap(list) : h("p", { class: "empty" }, "Für diese Gruppe liegen keine Kursreihen vor.")),
-    panel("c7", "Rangliste", "Rein und raus im letzten Monat", "Abstand zum S&P 500 in Prozentpunkten. Die helle Marke zeigt den Stand vor einer Woche.", list.length ? rankRows(list) : null),
-    panel("c5", "Rotations-Paare", "Wer gegen wen gewinnt", "Verhältnis zweier Körbe über drei Monate. Steigt die Linie, gewinnt der erstgenannte.", Pp.map(pairRow),
+      ml ? rotMap(list) : h("p", { class: "empty" }, "Für diese Gruppe liegen keine Kursreihen vor.")),
+    panel("c7", "Rangliste", "Rein und raus " + per.in, "Abstand zum S&P 500 in Prozentpunkten. Pfeil: Platzwechsel gegenüber der Vorwoche. Die helle Marke zeigt den Stand vor einer Woche.", list.length ? rankRows(list) : null),
+    panel("c5", "Rotations-Paare", "Wer gegen wen gewinnt", "Verhältnis zweier Körbe, Veränderung " + per.in + ". Steigt die Linie, gewinnt der erstgenannte.", Pp.map(pairRow),
       h("p", { class: "note" }, h("a", { class: "more", href: "#rotation", onclick: () => { state.rot = "kurs"; } }, "Alle Körbe und Verläufe"))));
 }
 function rotKurs(R) {
-  const key = state.rs, list = R.filter(r => state.rg === "all" || r.g === state.rg).sort((a, b) => (b[key] == null ? -99 : b[key]) - (a[key] == null ? -99 : a[key]));
+  const pk = rpK(state.rp), per = RP[pk], key = state.rs, show = R.filter(r => state.rg === "all" || r.g === state.rg), rk = new Map(ranked(show).map(k => [k.r, k]));
+  const list = show.slice().sort((a, b) => (b[key] == null ? -99 : b[key]) - (a[key] == null ? -99 : a[key]));
   const th = (k, l) => h("th", { class: "num" }, h("button", { class: "thb", type: "button", "aria-pressed": String(key === k), onclick: () => { state.rs = k; route(true); } }, l + (key === k ? " ▾" : "")));
   const num = v => h("td", { class: "num" }, v == null ? "–" : [arrow(v), sign(v, 1)]);
   return h("div", { class: "grid" },
-    panel("c12", "Relative Stärke", "Alle Körbe gegen den S&P 500", "Abstand der Kursentwicklung zum S&P 500 in Prozentpunkten, Schlusskurse bis " + fmtD(D.desk.pxAsOf) + ". Spaltenkopf anklicken zum Sortieren.",
+    panel("c12", "Relative Stärke", "Alle Körbe gegen den S&P 500", "Abstand der Kursentwicklung zum S&P 500 in Prozentpunkten, Schlusskurse bis " + fmtD(D.desk.pxAsOf) + ". Platz und Platzwechsel gegenüber der Vorwoche gelten für " + per.l + ". Spaltenkopf anklicken zum Sortieren.",
       grpChips(),
       h("div", { class: "tw" }, h("table", { class: "tbl" },
-        h("thead", {}, h("tr", {}, h("th", {}, "Korb"), h("th", {}, "Gruppe"), h("th", { class: "num" }, "Kurs 1 M"), th("w1", "1 W"), th("r1", "1 M"), th("r3", "3 M"), h("th", {}, "Lage"), h("th", {}, "Depots " + fmtS(D.desk.f13.asOf)), h("th", {}, "Verlauf"))),
-        h("tbody", {}, list.map(r => h("tr", {},
+        h("thead", {}, h("tr", {}, h("th", {}, "Platz"), h("th", {}, "Korb"), h("th", {}, "Gruppe"), h("th", { class: "num" }, "Kurs " + per.s), th("w1", "1 W"), th("r1", "1 M"), th("r3", "3 M"), th("r6", "6 M"), h("th", {}, "Lage"), h("th", {}, "Depots " + fmtS(D.desk.f13.asOf)), h("th", {}, "Verlauf"))),
+        h("tbody", {}, list.map(r => { const k = rk.get(r); return h("tr", {},
+          h("td", { title: rankSay(k) }, h("span", { class: "rk-p" }, h("b", {}, k.n), rankChg(k)), h("span", { class: "sr" }, rankSay(k))),
           h("td", {}, h("a", { class: "lk", href: href("t", r.k) }, r.l), h("span", { class: "srow-f" }, " " + r.k)), h("td", {}, D.desk.rot.groups[r.g]),
-          h("td", { class: "num" }, sign(r.abs1, 1) + " %"), num(r.w1), num(r.r1), num(r.r3), h("td", {}, qTag(r.q)),
+          h("td", { class: "num" }, r.abs == null ? "–" : sign(r.abs, 1) + " %"), num(r.w1), num(r.r1), num(r.r3), num(r.r6), h("td", {}, qTag(r.q)),
           h("td", {}, r.area && r.area.money != null ? h("a", { href: href("x", r.area.k) }, r.area.buy.length + " Käufe / " + r.area.sell.length + " Verkäufe") : "–"),
-          h("td", {}, spark(r.k, 96, 24)))))))),
-    panel("c12", "Rotations-Paare", "Verhältnis-Verläufe über drei Monate", "Start = 100. Steigt die Linie, läuft der erstgenannte Korb besser als der zweite.",
-      h("div", { class: "cards2" }, pairStats().map(p => h("div", { class: "sc" }, h("h3", {}, p.l), h("div", { class: "sc-m" }, p.a + " geteilt durch " + p.b + " · 1 W " + sign(p.w1, 1) + " % · 1 M " + sign(p.m1, 1) + " % · 3 M " + sign(p.m3, 1) + " %"),
+          h("td", {}, spark(r.k, 96, 24))); }))))),
+    panel("c12", "Rotations-Paare", "Verhältnis-Verläufe", "Start = 100. Steigt die Linie, läuft der erstgenannte Korb besser als der zweite. Die Lesart gilt für " + per.l + ".",
+      h("div", { class: "cards2" }, pairStats(pk).map(p => h("div", { class: "sc" }, h("h3", {}, p.l), h("div", { class: "sc-m" }, p.a + " geteilt durch " + p.b + " · " + pairAll(p)),
         miniLine(p.pts, 150, p.l), h("p", { class: "note", style: "margin-bottom:0" }, pairRead(p) + "."))))));
 }
 function rotDepot() {
   const F = depotFlows(), A = areaStats().filter(a => a.money != null).sort((a, b) => b.money - a.money || b.buy.length - a.buy.length), C = consensus();
   const max = Math.max(1, ...A.map(r => Math.max(r.buy.length, r.sell.length))), names = l => l.map(m => m.tk === "—" ? m.nm : m.tk).join(", ");
-  const f = state.mvf, mv = D.moves.filter(m => f === "all" || (f === "buy" && AC[m.ac].buy && !m.per) || (f === "sell" && !AC[m.ac].buy && !m.per) || (f === "day" && m.per));
+  const per = RP[rpK(state.rp)], from = addD(TODAY, -per.d), inP = m => !m.per || !m.d || m.d >= from;
+  const f = state.mvf, mv = D.moves.filter(m => inP(m) && (f === "all" || (f === "buy" && AC[m.ac].buy && !m.per) || (f === "sell" && !AC[m.ac].buy && !m.per) || (f === "day" && m.per)));
   const fd = h("div", { class: "pick" }), cd = h("div", { class: "pick" });
   const pick = l => put(fd, h("div", { class: "sub-h" }, arLabel(l.a) + " → " + arLabel(l.b) + " · " + l.w + " Manager"), l.ps.map(p => h("div", { class: "pk" }, h("div", {}, who(p), h("span", { class: "srow-f" }, " " + P[p].f)),
     h("div", { class: "note", style: "margin:2px 0" }, h("span", { class: "dn" }, "▼ "), "Abgebaut in " + arLabel(l.a) + ": " + names(F.by[p][l.a].mv.filter(m => !AC[m.ac].buy))),
@@ -182,6 +187,7 @@ function rotDepot() {
   if (fl) pick({ k: fl[0], a: fl[0].split(">")[0], b: fl[0].split(">")[1], ps: fl[1], w: fl[1].length }); else put(fd, h("p", { class: "note" }, "Ein Band anklicken, um zu sehen, wer so umgeschichtet hat und mit welchen Werten."));
   show();
   return h("div", { class: "grid" },
+    h("p", { class: "note c12", style: "margin:0" }, "13F-Meldungen sind Quartalsstände vom " + fmtD(D.desk.f13.asOf) + " und hängen nicht vom Zeitraum ab. Der Zeitraum wirkt hier nur auf den gemeldeten Handel seit dem Stichtag (ab " + fmtS(from) + ")."),
     panel("c12 hero", "13F-Meldungen · " + D.desk.f13.q, "Aus welchen Gebieten in welche umgeschichtet wurde", Object.keys(F.by).length + " Manager, Stand " + fmtD(D.desk.f13.asOf) + ". Ein Band verbindet ein Gebiet, das ein Manager netto abgebaut hat, mit einem, das er netto aufgebaut hat. Breite: Zahl der Manager.", flowChart(F, pick), fd),
     panel("c12", "Matrix", "Wer wo gekauft und verkauft hat", "Saldo der Positionsänderungen je Manager und Gebiet. Feld anklicken für die Einzelwerte.",
       h("div", { class: "lg" }, h("span", {}, h("i", { style: "background:rgba(28,159,196,.5)" }), "mehr Käufe"), h("span", {}, h("i", { style: "background:rgba(229,71,125,.5)" }), "mehr Verkäufe"), h("span", {}, h("i", { style: "background:rgba(116,131,160,.4)" }), "ausgeglichen")), depotMatrix(F, show), cd),
@@ -202,12 +208,13 @@ function rotDepot() {
       mv.map(m => moveRow(m, true))));
 }
 function rotFluss() {
-  const dated = D.moves.filter(m => m.per).sort((a, b) => (a.d || "") < (b.d || "") ? 1 : -1);
-  const st = D.statements.filter(s => (s.st || []).includes("rot") || (s.th || []).some(t => /Rotation|Positionierung|Flüsse/i.test(t))).sort(byDate);
+  const per = RP[rpK(state.rp)], from = addD(TODAY, -per.d), fl = D.desk.flows.filter(x => x.d >= from);
+  const dated = D.moves.filter(m => m.per && (!m.d || m.d >= from)).sort((a, b) => (a.d || "") < (b.d || "") ? 1 : -1);
+  const st = D.statements.filter(s => s.d >= from && ((s.st || []).includes("rot") || (s.th || []).some(t => /Rotation|Positionierung|Flüsse/i.test(t)))).sort(byDate);
   return h("div", { class: "grid" },
-    panel("c7", "Gemeldete Flüsse", "Fondsflüsse, Umfragen, Auswertungen", "Neueste zuerst.", h("ul", { class: "list" }, D.desk.flows.map(x => h("li", {}, h("time", { datetime: x.d }, fmtS(x.d)), h("span", {}, x.t + " ", srcLink(x.src)))))),
-    panel("c5", "Seit dem Stichtag", "Aktuelle Käufe und Verkäufe", "Handel nach dem " + fmtD(D.desk.f13.asOf) + ", soweit gemeldet.", dated.length ? dated.map(m => moveRow(m, true)) : h("p", { class: "empty" }, "Keine Meldungen.")),
-    panel("c12", "Stimmen", "Was zu Rotation und Positionierung gesagt wird", st.length + " Aussagen", st.length ? stanceBar(st) : null, stmList(st, 12)));
+    panel("c7", "Gemeldete Flüsse", "Fondsflüsse, Umfragen, Auswertungen", fl.length + " Meldungen seit " + fmtS(from) + ", neueste zuerst.", fl.length ? h("ul", { class: "list" }, fl.map(x => h("li", {}, h("time", { datetime: x.d }, fmtS(x.d)), h("span", {}, x.t + " ", srcLink(x.src))))) : h("p", { class: "empty" }, "Keine Meldungen in diesem Zeitraum.")),
+    panel("c5", "Seit dem Stichtag", "Aktuelle Käufe und Verkäufe", "Handel nach dem " + fmtD(D.desk.f13.asOf) + ", soweit gemeldet, seit " + fmtS(from) + ".", dated.length ? dated.map(m => moveRow(m, true)) : h("p", { class: "empty" }, "Keine Meldungen in diesem Zeitraum.")),
+    panel("c12", "Stimmen", "Was zu Rotation und Positionierung gesagt wird", st.length + " Aussagen seit " + fmtS(from), st.length ? stanceBar(st) : null, st.length ? stmList(st, 12) : h("p", { class: "empty" }, "Keine Aussagen in diesem Zeitraum.")));
 }
 
 /* ---------- views ---------- */
@@ -217,7 +224,7 @@ Object.assign(VIEWS, {
     return { title: "Lage", crumb: "Überblick · Datenstand " + fmtD(D.desk.asOf), body: [swBox(false), rail(), h("div", { class: "grid" },
       panel("c12 hero", "Hot Stories", "Was den Markt gerade bewegt", "Story rechts wählen. Linien sind genannte Kursziele und Marken, Rauten markieren Tage mit Aussagen und Ereignissen.", heroStory()),
       panel("c7", "Money Rotation", "Wohin das Geld dreht", h("a", { class: "more", href: "#rotation" }, "Ganze Rotation"),
-        R.length ? [h("p", { class: "note", style: "margin-top:0" }, "US-Sektoren gegen den S&P 500 im letzten Monat, in Prozentpunkten. Kurse bis " + fmtD(D.desk.pxAsOf) + "."), rankRows(R)] : h("p", { class: "empty" }, "Noch keine Sektor-Kursreihen.")),
+        R.length ? [h("p", { class: "note", style: "margin-top:0" }, "US-Sektoren gegen den S&P 500 im letzten Monat, in Prozentpunkten. Pfeil: Platzwechsel gegenüber der Vorwoche. Kurse bis " + fmtD(D.desk.pxAsOf) + "."), rankRows(R)] : h("p", { class: "empty" }, "Noch keine Sektor-Kursreihen.")),
       panel("c5", "Wirkung", "Ungewöhnlich starke Tage", h("a", { class: "more", href: "#wirkung" }, "Alle Tage"), bigDays(5)),
       panel("c7", "Neu im letzten Sweep", "Frische Stimmen", fresh.length + " Aussagen aus Lauf " + sw + ".", stmList(spread(fresh), 5, true), h("p", { class: "note" }, h("a", { class: "more", href: "#aussagen" }, "Alle Aussagen"))),
       moodPanel("c5"),
@@ -250,8 +257,11 @@ Object.assign(VIEWS, {
         panel("c5", "Aus den Aussagen", "Wer welche Marke nennt", null, lvS.length ? h("ul", { class: "list" }, lvS.map(s => h("li", {}, h("time", { datetime: s.d }, fmtS(s.d)), h("span", {}, h("a", { class: "lk", href: href("a", s.id) }, whoName(s)), ": " + s.lv)))) : h("p", { class: "empty" }, "Keine Aussage mit Marke zu diesem Wert.")))] };
   },
   rotation() {
-    const tabs = [["ueber", "Überblick"], ["kurs", "Kurse"], ["depot", "Depots"], ["fluss", "Flüsse & Stimmen"]], R = rotStats();
-    return { title: "Money Rotation", crumb: "Überblick · Kurse bis " + fmtD(D.desk.pxAsOf) + " · Depots Stand " + fmtD(D.desk.f13.asOf), body: [
+    const tabs = [["ueber", "Überblick"], ["kurs", "Kurse"], ["depot", "Depots"], ["fluss", "Flüsse & Stimmen"]], pk = rpK(state.rp), R = rotStats(pk);
+    return { title: "Money Rotation", crumb: "Überblick · " + RP[pk].l + " · Kurse bis " + fmtD(D.desk.pxAsOf) + " · Depots Stand " + fmtD(D.desk.f13.asOf), body: [
+      h("div", { class: "filters per", role: "group", "aria-label": "Zeitraum" }, h("span", { class: "micro" }, "Zeitraum"),
+        Object.entries(RP).map(([k, p]) => h("button", { class: "chip", type: "button", "aria-pressed": String(pk === k), onclick: () => { state.rp = k; state.rs = p.f; route(true); } }, p.l)),
+        h("span", { class: "srow-f" }, fmtS(addD(D.desk.pxAsOf, -RP[pk].d)) + " bis " + fmtS(D.desk.pxAsOf))),
       h("div", { class: "tabs" }, tabs.map(([k, l]) => h("button", { class: "tab", type: "button", "aria-pressed": String(state.rot === k), onclick: () => { state.rot = k; route(); } }, l))),
       state.rot === "kurs" ? rotKurs(R) : state.rot === "depot" ? rotDepot() : state.rot === "fluss" ? rotFluss() : rotUeber(R)] };
   },

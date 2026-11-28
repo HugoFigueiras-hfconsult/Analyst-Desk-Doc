@@ -9,7 +9,7 @@ const dayDiff = (a, b) => Math.round((Date.parse(a) - Date.parse(b)) / 864e5);
 const short = (t, n) => t.length > n ? t.slice(0, n - 1).replace(/\s+\S*$/, "") + "…" : t;
 const arLabel = k => ARS[k] || D.desk.areas[k] || k;
 const arrow = v => h("span", { class: v > 0 ? "up" : v < 0 ? "dn" : "", "aria-hidden": "true" }, v > 0 ? "▲ " : v < 0 ? "▼ " : "■ ");
-const qTag = q => h("span", { class: "pill" }, h("b", { style: "color:" + QC[q] }, q === "lead" || q === "lag" ? "●" : "○"), QD[q][0]);
+const qTag = q => q ? h("span", { class: "pill" }, h("b", { style: "color:" + QC[q] }, q === "lead" || q === "lag" ? "●" : "○"), QD[q][0]) : "–";
 function idxOn(t, date) { let lo = 0, hi = t.length; while (lo < hi) { const m = (lo + hi) >> 1; if (t[m] < date) lo = m + 1; else hi = m; } return lo; }
 const delta = (s, a, b) => s.u === "%" ? (b - a) * 100 : (b / a - 1) * 100;
 const dU = s => s.u === "%" ? " Bp" : " %";
@@ -150,27 +150,47 @@ function normStories() {
 /* rotation */
 function perfD(sym, days, asOf) { asOf = asOf || D.desk.pxAsOf; const e = pxAt(sym, asOf), b = pxAt(sym, addD(asOf, -days)); return e != null && b != null ? (e / b - 1) * 100 : null; }
 function rel(sym, days, asOf) { const a = perfD(sym, days, asOf), b = perfD(D.desk.rot.bench, days, asOf); return a == null || b == null ? null : a - b; }
-function rotStats() {
-  if (rotStats.c) return rotStats.c;
-  const A = areaStats(), wk = addD(D.desk.pxAsOf, -7);
-  return rotStats.c = D.desk.rot.items.filter(i => ser(i.k)).map(i => {
-    const r1 = rel(i.k, 30), r3 = rel(i.k, 91);
-    if (r1 == null || r3 == null) return null;
-    return { ...i, r1, r3, w1: rel(i.k, 7), p1: rel(i.k, 30, wk), p3: rel(i.k, 91, wk), abs1: perfD(i.k, 30), q: r3 >= 0 ? (r1 >= 0 ? "lead" : "weak") : (r1 >= 0 ? "impr" : "lag"), area: i.ar ? A.find(a => a.k === i.ar) : null };
+/* periods of the rotation page: d = days, f = field with the relative strength, long = the longer period the map sets it against, o = the second column of the ranking */
+const RP = { w1: { d: 7, l: "1 Woche", s: "1 W", in: "in der letzten Woche", f: "w1", long: "m1", o: "m1", win: 22 }, m1: { d: 30, l: "1 Monat", s: "1 M", in: "im letzten Monat", f: "r1", long: "m3", o: "m3", win: 66 },
+  m3: { d: 91, l: "3 Monate", s: "3 M", in: "in den letzten drei Monaten", f: "r3", long: "m6", o: "m1", win: 66 }, m6: { d: 175, l: "6 Monate", s: "6 M", in: "in den letzten sechs Monaten", f: "r6", long: null, o: "m3", win: 126 } };
+const rpK = k => RP[k] ? k : "m1";
+function rotStats(pk) {
+  pk = rpK(pk); const C = rotStats.c || (rotStats.c = {});
+  if (C[pk]) return C[pk];
+  /* the map sets the chosen period against the next longer one; six months has none, so it shows three against six */
+  const A = areaStats(), wk = addD(D.desk.pxAsOf, -7), per = RP[pk], sh = per.long ? pk : "m3", lo = per.long || "m6";
+  return C[pk] = D.desk.rot.items.filter(i => ser(i.k)).map(i => {
+    const o = { w1: rel(i.k, 7), r1: rel(i.k, 30), r3: rel(i.k, 91), r6: rel(i.k, RP.m6.d) }, v = o[per.f];
+    if (v == null || o.r1 == null || o.r3 == null) return null;
+    const y = o[RP[sh].f], x = o[RP[lo].f];
+    return { ...i, ...o, pk, sh, lo, v, vp: rel(i.k, per.d, wk), abs: perfD(i.k, per.d), x, y, xp: rel(i.k, RP[lo].d, wk), yp: rel(i.k, RP[sh].d, wk),
+      q: x == null || y == null ? null : x >= 0 ? (y >= 0 ? "lead" : "weak") : (y >= 0 ? "impr" : "lag"), area: i.ar ? A.find(a => a.k === i.ar) : null };
   }).filter(Boolean);
 }
-function pairStats() {
-  if (pairStats.c) return pairStats.c;
-  return pairStats.c = D.desk.rot.pairs.map(p => {
+/* place in the list for the chosen period and the place a week earlier (only if every row has an earlier value) */
+function ranked(list) {
+  const now = list.slice().sort((a, b) => b.v - a.v), old = list.filter(r => r.vp != null).sort((a, b) => b.vp - a.vp), full = old.length === list.length;
+  return now.map((r, i) => ({ r, n: i + 1, was: full ? old.indexOf(r) + 1 : null, of: now.length }));
+}
+const rankChg = k => k.was == null ? null : k.was === k.n ? h("i", { class: "eq", "aria-hidden": "true" }, "–") : h("i", { class: k.was > k.n ? "up" : "dn", "aria-hidden": "true" }, (k.was > k.n ? "▲" : "▼") + Math.abs(k.was - k.n));
+const rankSay = k => "Platz " + k.n + " von " + k.of + (k.was == null ? "" : k.was === k.n ? ", wie vor einer Woche" : ", vor einer Woche Platz " + k.was);
+const qWhy = r => { const L = RP[r.lo].l, S = RP[r.sh].l; return { lead: "über " + L + " stark und über " + S + " weiter stark", impr: "über " + L + " schwach, über " + S + " stark", weak: "über " + L + " stark, über " + S + " schwach", lag: "über " + L + " schwach und über " + S + " weiter schwach" }[r.q]; };
+function pairStats(pk) {
+  pk = rpK(pk); const C = pairStats.c || (pairStats.c = {});
+  if (C[pk]) return C[pk];
+  const per = RP[pk];
+  return C[pk] = D.desk.rot.pairs.map(p => {
     const A = ser(p.a), B = ser(p.b); if (!A || !B) return null;
     const mb = new Map(B._t.map((d, i) => [d, B.c[i]])), r = [];
     A._t.forEach((d, i) => { const v = mb.get(d); if (v) r.push([d, A.c[i] / v]); });
-    const s = r.slice(-66), n = s.length; if (n < 25) return null;
-    const v = s[n - 1][1], base = s[0][1];
-    return { ...p, pts: s.map(x => [x[0], x[1] / base * 100]), m1: (v / s[Math.max(0, n - 22)][1] - 1) * 100, w1: (v / s[n - 6][1] - 1) * 100, m3: (v / base - 1) * 100, na: A.n, nb: B.n };
+    const n = r.length; if (n < 25) return null;
+    const v = r[n - 1][1], s = r.slice(-per.win), at = days => { const dd = addD(r[n - 1][0], -days); let x = null; for (const e of r) { if (e[0] <= dd) x = e[1]; else break; } return x == null ? null : (v / x - 1) * 100; };
+    const chg = at(per.d); if (chg == null) return null;
+    return { ...p, pk, pts: s.map(x => [x[0], x[1] / s[0][1] * 100]), chg, w1: at(7), m1: at(30), m3: at(91), m6: at(RP.m6.d), na: A.n, nb: B.n };
   }).filter(Boolean);
 }
-const pairRead = p => p.m1 > 0.5 ? p.up : p.m1 < -0.5 ? p.dn : "Im letzten Monat kaum Bewegung";
+const pairRead = p => p.chg > 0.5 ? p.up : p.chg < -0.5 ? p.dn : "Kaum Bewegung " + RP[p.pk].in;
+const pairAll = p => [["1 W", p.w1], ["1 M", p.m1], ["3 M", p.m3], ["6 M", p.m6]].filter(x => x[1] != null).map(x => x[0] + " " + sign(x[1], 1) + " %").join(" · ");
 function depotFlows() {
   if (depotFlows.c) return depotFlows.c;
   const by = {}, links = {};
@@ -189,18 +209,19 @@ function consensus() {
   return { buy: L.filter(o => o.b.size).sort((a, b) => b.b.size - a.b.size || a.s.size - b.s.size).slice(0, 8), sell: L.filter(o => o.s.size).sort((a, b) => b.s.size - a.s.size || a.b.size - b.b.size).slice(0, 8) };
 }
 function rotRead(R, A) {
-  const s = R.filter(r => r.g === "sek" || r.g === "the").sort((a, b) => b.r1 - a.r1), nm = l => l.map(r => r.l + " (" + sign(r.r1, 1) + ")").join(", ");
+  const per = RP[(R[0] || {}).pk || "m1"], s = R.filter(r => r.g === "sek" || r.g === "the").sort((a, b) => b.v - a.v), nm = l => l.map(r => r.l + " (" + sign(r.v, 1) + ")").join(", ");
   if (s.length < 6) return "Für eine Lesart liegen noch zu wenige Kursreihen vor.";
-  let t = "Im letzten Monat liefen " + nm(s.slice(0, 3)) + " am stärksten gegen den S&P 500, am schwächsten " + nm(s.slice(-3).reverse()) + " (Abstand in Prozentpunkten).";
-  const gap = R.filter(r => r.area && r.area.money != null && ((r.area.money > 0 && r.r1 < -2) || (r.area.money < 0 && r.r1 > 2)));
+  let t = per.in.charAt(0).toUpperCase() + per.in.slice(1) + " liefen " + nm(s.slice(0, 3)) + " am stärksten gegen den S&P 500, am schwächsten " + nm(s.slice(-3).reverse()) + " (Abstand in Prozentpunkten).";
+  const gap = R.filter(r => r.area && r.area.money != null && ((r.area.money > 0 && r.v < -2) || (r.area.money < 0 && r.v > 2)));
   const up = gap.filter(r => r.area.money < 0).map(r => r.l), dn = gap.filter(r => r.area.money > 0).map(r => r.l);
-  if (up.length) t += " Seither stark, obwohl in den Depots vom " + fmtS(D.desk.f13.asOf) + " netto verkauft: " + up.join(", ") + ".";
-  if (dn.length) t += " Seither schwach, obwohl damals netto gekauft: " + dn.join(", ") + ".";
+  if (up.length) t += " In diesem Zeitraum stark, obwohl in den Depots vom " + fmtS(D.desk.f13.asOf) + " netto verkauft: " + up.join(", ") + ".";
+  if (dn.length) t += " In diesem Zeitraum schwach, obwohl damals netto gekauft: " + dn.join(", ") + ".";
   return t;
 }
-function rotTip(r) {
-  return [h("b", {}, r.l + " · " + r.k), h("div", {}, "Gegen S&P 500: ", h("span", { class: "mono" }, "1 W " + (r.w1 == null ? "–" : sign(r.w1, 1)) + " · 1 M " + sign(r.r1, 1) + " · 3 M " + sign(r.r3, 1) + " Pp.")),
-    h("div", {}, "Kurs 1 Monat: ", h("span", { class: "mono" }, sign(r.abs1, 1) + " %")), h("div", {}, QD[r.q][0] + ": " + QD[r.q][1]),
+function rotTip(r, k) {
+  const all = [["1 W", r.w1], ["1 M", r.r1], ["3 M", r.r3], ["6 M", r.r6]].filter(x => x[1] != null).map(x => x[0] + " " + sign(x[1], 1)).join(" · ");
+  return [h("b", {}, r.l + " · " + r.k), k ? h("div", {}, rankSay(k) + " (" + RP[r.pk].l + ")") : null, h("div", {}, "Gegen S&P 500: ", h("span", { class: "mono" }, all + " Pp.")),
+    h("div", {}, "Kurs " + RP[r.pk].l + ": ", h("span", { class: "mono" }, r.abs == null ? "–" : sign(r.abs, 1) + " %")), r.q ? h("div", {}, QD[r.q][0] + ": " + qWhy(r)) : null,
     r.area ? h("div", {}, "Depots " + fmtS(D.desk.f13.asOf) + ": ", h("span", { class: "mono" }, r.area.money == null ? "keine Daten" : r.area.buy.length + " Käufe, " + r.area.sell.length + " Verkäufe"), " · Stimmen-Saldo ", h("span", { class: "mono" }, sign(r.area.talk))) : null];
 }
 function sparkArr(vals, w, hh) {
