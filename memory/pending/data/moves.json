@@ -2184,5 +2184,32 @@
 "det": "+55 % (laut TIKR)",
 "sec": "health",
 "src": "tikr_einhorn2711"
+},
+{
+"p": "druckenmiller",
+"tk": "U",
+"nm": "Unity Software",
+"ac": "plus",
+"det": "+436 % auf rund 3,96 Mio. Stück (rund 162 Mio. $, 3,7 % des Depots)",
+"sec": "soft",
+"src": "ts_druck2711"
+},
+{
+"p": "druckenmiller",
+"tk": "APP",
+"nm": "AppLovin",
+"ac": "neu",
+"det": "neue Position im 3. Quartal",
+"sec": "soft",
+"src": "fool_druck2311"
+},
+{
+"p": "druckenmiller",
+"tk": "STM",
+"nm": "STMicroelectronics",
+"ac": "minus",
+"det": "−48 % auf 1,62 Mio. Stück (rund 86 Mio. $, 2,1 % des Depots)",
+"sec": "semis",
+"src": "tikr_druck2311"
 }
 ]

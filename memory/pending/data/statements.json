@@ -10817,14 +10817,13 @@
 "space",
 "health"
 ],
-"t": "Im verkürzten Handel am 27.11. kauft ARK im ARKK 70.601 SpaceX-Aktien, rund 9,4 Mio. Dollar zum Schlusskurs von 133,59 Dollar und fast doppelt so viele wie am 25.11. Dazu kommen erneut Biotech-Käufe (CRISPR 35.772 Stück, Recursion 115.086, Twist 26.157, Tempus AI 10.114, Beam 8.419); verkauft werden weitere 93.123 Illumina-Aktien und 39.123 Shopify-Aktien. Angaben nach der Tagestabelle von ARK Invest Daily Trades, bisher die einzige Quelle für diesen Tag; der Dollarwert ist mit dem Schlusskurs gerechnet.",
+"t": "Im verkürzten Handel am 27.11. kauft ARK im ARKK 70.601 SpaceX-Aktien, rund 9,4 Mio. Dollar zum Schlusskurs von 133,59 Dollar und fast doppelt so viele wie am 25.11. Dazu kommen erneut Biotech-Käufe (CRISPR 35.772 Stück, Recursion 115.086, Twist 26.157, Tempus AI 10.114, Beam 8.419); verkauft werden weitere 93.123 Illumina-Aktien und 39.123 Shopify-Aktien. Angaben nach der Tagestabelle von ARK Invest Daily Trades; Investing.com und Stocktwits nennen dieselben Stückzahlen. Der Dollarwert ist mit dem Schlusskurs gerechnet (Investing.com: rund 9,0 Mio. Dollar).",
 "src": "arkt_2711",
 "sw": 13
 },
 {
 "id": "r13-06",
 "d": "2026-11-27",
-"da": 1,
 "p": "ives",
 "k": "Research",
 "s": "bull",
@@ -10841,7 +10840,7 @@
 "ar": [
 "semis"
 ],
-"t": "In einer neuen Notiz (laut Benzinga vom 27.11.) nennt Ives die Auftritte von Jensen Huang im Kongress in der kommenden Woche entscheidend für Nvidia und den gesamten Markt; er rechnet weiter mit einer Achterbahnfahrt. An seiner These zum KI-Ausbau und an Nvidia als Gewinner hält er fest; zuvor habe die Sorge bestanden, Nvidia drohe ein Jahrzehnt wie Microsoft im Kartellstreit. Der Tag der Notiz ist nicht genannt.",
+"t": "In einer Notiz vom Freitag, 27.11. (Benzinga, Business Insider), nennt Ives die Auftritte von Jensen Huang im Kongress in der kommenden Woche entscheidend für Nvidia und den gesamten Markt; er rechnet weiter mit einer Achterbahnfahrt. An seiner These zum KI-Ausbau und an Nvidia als Gewinner hält er fest; zuvor habe die Sorge bestanden, Nvidia drohe ein Jahrzehnt wie Microsoft im Kartellstreit. China und das Asien-Schlupfloch machten nach seiner Rechnung höchstens 15 bis 20 % des Umsatzes aus.",
 "src": "bz_ives2711",
 "sw": 13
 },
@@ -10912,5 +10911,397 @@
 "t": "In der »Mad Money«-Folge vom 25.11. (laut TheStreet) antwortet Cramer einem Anrufer, Nvidia wirke gemessen an den Gewinnschätzungen stets teuer und erweise sich im Rückblick als günstig, weil das Unternehmen die Schätzungen weit übertreffe; so laufe es seit 2012. Zugleich erinnert er an seine Regel, nach 20 % Kursgewinn einen Teil der Position zu verkaufen. Die Folge war eine Sondersendung, der Aufnahmetag ist nicht gesichert.",
 "src": "ts_cramer2711",
 "sw": 13
+},
+{
+"id": "r14-01",
+"d": "2026-11-28",
+"p": "elerian",
+"k": "Substack",
+"s": "warn",
+"a": [],
+"th": [
+"Makro",
+"Fed & Zinsen",
+"Bewertung"
+],
+"st": [
+"fed",
+"capex"
+],
+"ar": [
+"us",
+"zins"
+],
+"t": "Im Wochenrückblick wertet El-Erian die Ausschläge des Nasdaq, zusammen rund 25 % auf und ab seit dem 20.11., weniger als gesunde Preisfindung denn als Zeichen eines Aktienmarkts ohne festen Bewertungsanker; Huangs Rückkehr habe die Liste offener Fragen eher verlängert. Fallende Rohstoffpreise deuteten auf eine Abkühlung der Weltwirtschaft, die US-Daten zeigten dagegen beeindruckende Widerstandskraft. Die Erhöhung am 9.12. sei voll eingepreist; nur eine große Enttäuschung bei Stellen, Löhnen oder Konjunktur könne den Markt davon abbringen.",
+"src": "ee_sub2811",
+"sw": 14
+},
+{
+"id": "r14-02",
+"d": "2026-11-28",
+"p": "yardeni",
+"k": "Research",
+"s": "bull",
+"a": [
+"SPX"
+],
+"th": [
+"Bewertung",
+"Makro"
+],
+"st": [
+"spx27"
+],
+"ar": [
+"us"
+],
+"lv": "7.500 Ende 2026 · 10.000 Ende 2029",
+"t": "In den QuickTakes vom 28.11. bleiben Yardeni und Hearst dabei: Die Korrektur nach den Zwischenwahlen sei eine Kaufgelegenheit wie 2018; würde daraus ein Bärenmarkt, dann ein kurzer und flacher wie 2022. Das Jahresendziel von 7.500 Punkten bleibt, weil Huangs Rückkehr die KI-Panik aus ihrer Sicht nicht sicher beendet; den Bullenmarkt seit Oktober 2022 nennen sie intakt und bekräftigen 10.000 Punkte für Ende 2029. Der gleichgewichtete S&P 500 habe bisher gar nicht korrigiert.",
+"src": "yqt_2811",
+"sw": 14
+},
+{
+"id": "r14-03",
+"d": "2026-11-27",
+"p": "lee",
+"k": "Interview",
+"s": "bull",
+"a": [],
+"th": [
+"Stimmung",
+"Bewertung"
+],
+"st": [
+"spx27"
+],
+"ar": [
+"us"
+],
+"t": "Bei CNBC (»Power Lunch«) nennt Lee die Lage einen Test, ob man Händler oder Anleger sei: Kurzfristig seien die Märkte nervös, auf Sicht von drei bis zwölf Monaten sei das Chance-Risiko-Verhältnis für Aktien hervorragend, womöglich der beste Einstieg seit 18 Monaten. Die Schlagzeilen um KI, China und die Führung von Nvidia nennt er Lärm; der Markt presse die Ängste eines Jahres in die letzten Wochen. Wiedergabe nach Stocktwits.",
+"src": "st_lee2711",
+"sw": 14
+},
+{
+"id": "r14-04",
+"d": "2026-11-28",
+"p": "musk",
+"k": "Post",
+"s": "bull",
+"a": [
+"SPCX"
+],
+"th": [
+"KI-Capex",
+"Raumfahrt"
+],
+"st": [
+"capex"
+],
+"ar": [
+"space",
+"aiinfra"
+],
+"t": "Musk schreibt am 28.11. auf X, Google habe Interesse bekundet, mehr Rechenleistung von SpaceX zu mieten; ob Google oder Anthropic am Ende mehr abnehme, sei offen. In einem zweiten Beitrag ergänzt er, die Mietpreise für große, zusammenhängende Rechenblöcke für das Training stiegen teils sehr deutlich, kleine Mengen würden billiger; im Schnitt steige der Mietpreis je GPU bei SpaceX. Laut Reuters zahlt Google nach dem bestehenden Vertrag von Oktober 2026 bis Juni 2029 monatlich 920 Mio. Dollar.",
+"src": "rt_musk2811",
+"sw": 14
+},
+{
+"id": "r14-05",
+"d": "2026-11-25",
+"p": "chanos",
+"k": "Post",
+"s": "warn",
+"a": [
+"SPCX"
+],
+"th": [
+"Raumfahrt",
+"Bewertung"
+],
+"st": [],
+"ar": [
+"space"
+],
+"t": "Chanos nennt eine Fusion von Tesla und SpaceX auf X die wohl am deutlichsten angekündigte der Finanzgeschichte und sicher die größte; die Privatanleger beider Aktien verstünden aber offenbar nicht, wie ein Zusammenschluss per Aktientausch funktioniert. Anlass ist eine Einschätzung von RBC, die Fusion könne schon Anfang 2027 angekündigt werden.",
+"src": "x_chanos2511",
+"sw": 14
+},
+{
+"id": "r14-06",
+"d": "2026-11-03",
+"p": "einhorn",
+"k": "Quartalszahlen",
+"s": "warn",
+"a": [],
+"th": [
+"Positionierung",
+"Fed & Zinsen"
+],
+"st": [
+"fed"
+],
+"ar": [
+"us",
+"zins"
+],
+"t": "In der Telefonkonferenz von Greenlight Re zum dritten Quartal sagt Einhorn, Kauf- und Leerverkaufspositionen hätten sich verhalten wie in einem Bärenmarkt, obwohl der S&P 500 um 2,3 % stieg; der Fonds verlor 3,3 % und holte im Oktober 2,3 % auf. Das Netto-Engagement sank von 32 % Ende September auf rund 28 % Ende Oktober. Die verlustreiche Wette auf kurzfristige US-Zinsen (SOFR-Futures) hat er verkleinert, bleibt aber dabei, dass der Markt mehr Fed-Erhöhungen einpreist, als kommen dürften.",
+"src": "fool_glre0311",
+"sw": 14
+},
+{
+"id": "r14-07",
+"d": "2026-10-30",
+"p": "marks",
+"k": "Interview",
+"s": "warn",
+"a": [],
+"th": [
+"KI-Blase"
+],
+"st": [
+"capex"
+],
+"ar": [
+"us"
+],
+"t": "Bei CNBC (»The Exchange«, aufgenommen am 30.10.) nennt Marks KI das am wenigsten Vorhersehbare seiner Laufbahn: Trotz des großen Potenzials neige er bei so viel Unsicherheit dazu, das Thema auf die sicherere Art zu spielen. Laut Oaktree ging es auch um KI-Infrastruktur, Privatkredit und Zinsen. Beleg sind sein eigener X-Beitrag und die Beschreibung des Videos, kein Transkript.",
+"src": "x_marks3010",
+"sw": 14
+},
+{
+"id": "r14-08",
+"d": "2026-11-02",
+"da": 1,
+"p": "marks",
+"k": "Interview",
+"s": "neut",
+"a": [],
+"th": [
+"KI-Blase",
+"Stimmung"
+],
+"st": [
+"capex"
+],
+"ar": [
+"us"
+],
+"t": "Bei Bloomberg TV sagt Marks, die Rückschläge im KI-Sektor hätten den Nimbus der Unfehlbarkeit etwas angekratzt: Anleger würden nun nachdenklicher und skeptischer, und das sei sehr gesund. Der Bericht erschien am 2.11. um 03:04 UTC; ob das Gespräch in New York noch auf den 1.11. fiel, ist offen.",
+"src": "bbg_marks0211",
+"sw": 14
+},
+{
+"id": "r14-09",
+"d": "2026-11-01",
+"p": "gundlach",
+"k": "Post",
+"s": "bear",
+"a": [],
+"th": [
+"KI-Kredit",
+"Kredit"
+],
+"st": [
+"ant"
+],
+"ar": [
+"ailab",
+"zins"
+],
+"t": "Gundlach nennt auf X die Hoffnung von Anthropic auf ein Investment-Grade-Rating für seine Anleihen schlicht absurd; eine Ratingagentur, die eine solche Note vergäbe, gehöre untersucht oder sofort geschlossen. Der Beitrag erschien knapp drei Wochen vor dem Börsengang (1.11. abends in Los Angeles).",
+"src": "x_gundlach0111",
+"sw": 14
+},
+{
+"id": "r14-10",
+"d": "2026-11-16",
+"p": "elerian",
+"k": "Beitrag",
+"s": "warn",
+"a": [],
+"th": [
+"Positionierung",
+"Makro"
+],
+"st": [],
+"ar": [
+"us",
+"zins"
+],
+"t": "In einer Kolumne für Project Syndicate nennt El-Erian die Hoffnung verfrüht, die Märkte kehrten zu breit getragenen Kursgewinnen und zu US-Staatsanleihen als verlässlichem Risikopuffer zurück. Er rät, auf Bilanzen und Preissetzungsmacht zu achten, zur Absicherung mehr Barmittel und weniger Anleihen zu halten und Anlagen thematischer und feiner zu steuern. Der Schluss der Kolumne ist nach der französischen Fassung bei Médias24 wiedergegeben.",
+"src": "ps_ee1611",
+"sw": 14
+},
+{
+"id": "r14-11",
+"d": "2026-11-27",
+"who": "S&P Global Ratings",
+"org": "S&P Global Ratings",
+"k": "Research",
+"s": "warn",
+"a": [],
+"th": [
+"Europa",
+"Kredit"
+],
+"st": [
+"eu"
+],
+"ar": [
+"eu",
+"zins"
+],
+"lv": "Frankreich: Rating A+, Ausblick negativ",
+"t": "S&P Global Ratings senkt den Ausblick für Frankreichs Rating A+ von stabil auf negativ: Nach einem Defizit von geschätzt 5,5 % der Wirtschaftsleistung 2026 erwartet die Agentur 5,3 % für 2027 bei 0,6 % Wachstum, die Nettoverschuldung steige bis 2029 auf 118 %. Die politische Polarisierung könne auch nach der Präsidentenwahl 2027 Einsparungen und Reformen bremsen; eine Herabstufung droht, wenn die Defizite in den nächsten zwei Jahren nicht deutlich sinken.",
+"src": "sp_fr2711",
+"sw": 14
+},
+{
+"id": "r14-12",
+"d": "2026-11-27",
+"who": "TrendForce",
+"org": "TrendForce, Marktforschung",
+"k": "Research",
+"s": "warn",
+"a": [],
+"th": [
+"Halbleiter",
+"KI-Capex"
+],
+"st": [
+"capex"
+],
+"ar": [
+"semis"
+],
+"t": "TrendForce erwartet, dass die Preissteigerungen bei DRAM-Verträgen 2027 von Quartal zu Quartal kleiner werden, die Preise im zweiten Halbjahr 2027 stagnieren und 2028 fallen; im ungünstigen Fall beginnt der Rückgang schon im vierten Quartal 2027. Als Gründe nennt das Haus vorsichtigere Abnehmer nach den Zwischenwahlen, mögliche Änderungen bei Nvidias Finanzierung von Neocloud-Anbietern, neue US-Exportauflagen und wachsende Kapazitäten.",
+"src": "tf_dram2711",
+"sw": 14
+},
+{
+"id": "r14-13",
+"d": "2026-11-24",
+"who": "BNP Paribas",
+"org": "BNP Paribas, Halbleiter-Research",
+"k": "Research",
+"s": "warn",
+"a": [
+"MU"
+],
+"th": [
+"Halbleiter",
+"Bewertung"
+],
+"st": [
+"capex"
+],
+"ar": [
+"semis"
+],
+"lv": "Kursziel Micron 775 $",
+"chg": {
+"w": "Kursziel Micron",
+"a": "MU",
+"f": "1.700 $",
+"t": "775 $",
+"dir": -1
+},
+"t": "BNP Paribas senkt in einer Studie vom 24.11. das Kursziel für Micron von 1.700 auf 775 Dollar und zieht die Prognose für fallende Durchschnittspreise bei DRAM und NAND um ein Jahr auf Mitte 2027 vor. Analyst Ackerman begründet das mit Risiken für die Rechenzentrumspläne der Hyperscaler für 2028, weniger Speicher je Nvidia-Chip der nächsten Generation, sinkendem Absatz von PCs und Mobilgeräten und neuem Angebot; den Gewinn 2028 sieht er 45 % unter dem Konsens. Wiedergabe nach Seoul Economic Daily.",
+"src": "sed_bnp2811",
+"sw": 14
+},
+{
+"id": "r14-14",
+"d": "2026-11-27",
+"da": 1,
+"who": "Paul Meeks",
+"org": "Freedom Capital Markets",
+"k": "Interview",
+"s": "bull",
+"a": [
+"NVDA"
+],
+"th": [
+"Halbleiter",
+"Bewertung"
+],
+"st": [
+"nvda"
+],
+"ar": [
+"semis"
+],
+"t": "Meeks sagt bei CNBC, er würde Nvidia »mit beiden Händen« kaufen, wenn sich zeige, dass China für Umsatz und Ausblick keine wesentliche Rolle spielt; kurzfristig fürchte er Schlagzeilenrisiken und erwarte den Tiefpunkt der Aktie, wenn Huang in der kommenden Woche vor dem Kongress aussagt. Er verweist auf 44 Mrd. Dollar freien Mittelzufluss in 90 Tagen. Wiedergabe nach Stocktwits vom 28.11.; der Sendetag ist nicht genannt.",
+"src": "st_meeks2811",
+"sw": 14
+},
+{
+"id": "r14-15",
+"d": "2026-11-27",
+"who": "James Thorne",
+"org": "Wellington Altus, Chefstratege",
+"k": "Post",
+"s": "bull",
+"a": [
+"SPX"
+],
+"th": [
+"S&P-Ziel 2027",
+"Makro"
+],
+"st": [
+"spx27"
+],
+"ar": [
+"us"
+],
+"lv": "10.000 Punkte 2027, Obergrenze 11.250",
+"t": "Der Chefstratege von Wellington Altus nennt auf X 10.000 Punkte als Ziel für den S&P 500 im Jahr 2027 und 11.250 als Obergrenze: Die USA könnten wie nach dem Zweiten Weltkrieg aus ihren Schulden herauswachsen; er rechnet ohne Rezession und mit rund 450 Dollar Gewinn je Aktie, mehr als der Konsens (FactSet rund 424, LSEG 427 Dollar). Wiedergabe nach Benzinga über Finabase.",
+"src": "bz_thorne2711",
+"sw": 14
+},
+{
+"id": "r14-16",
+"d": "2026-11-27",
+"who": "Salah-Eddine Bouhmidi",
+"org": "IG",
+"k": "Kommentar",
+"s": "warn",
+"a": [],
+"th": [
+"Stimmung",
+"Europa"
+],
+"st": [
+"eu"
+],
+"ar": [
+"eu"
+],
+"t": "Der IG-Analyst mahnt im Wochenausblick von dpa-AFX, eine positive Feiertagswoche sei noch kein verlässlicher Vorbote einer Jahresendrally; der eigentliche Belastungstest komme erst in der Woche ab dem 7.12. mit dem Zinsentscheid der Fed.",
+"src": "dpa_wk2711",
+"sw": 14
+},
+{
+"id": "r14-17",
+"d": "2026-11-27",
+"who": "Samuel Will",
+"org": "Helaba",
+"k": "Kommentar",
+"s": "warn",
+"a": [],
+"th": [
+"Stimmung",
+"Europa"
+],
+"st": [
+"eu"
+],
+"ar": [
+"eu"
+],
+"t": "Die Rückkehr von Nvidia-Chef Huang habe den Abverkauf an den Aktienmärkten gestoppt, die Kurse blieben aber anfällig für schlechte Nachrichten aus dem Technologiesektor, sagt der Helaba-Analyst im Wochenausblick von dpa-AFX. Die anhaltende Nervosität liest er an der Nachfrage nach Staatsanleihen, Schweizer Franken und Dollar ab.",
+"src": "dpa_wk2711",
+"sw": 14
 }
 ]

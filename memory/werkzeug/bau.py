@@ -22,9 +22,23 @@ for n in NEW:
     assert n['id'] not in IDS and n['src'] in desk['sources'] and all(t in TH for t in n['th']), n['id']
     assert all(a in desk['assets'] for a in n['a']) and all(a in desk['areas'] for a in n['ar']) and all(x in ST for x in n['st']), n['id']
     assert ('p' in n and n['p'] in P) or n.get('who'), n['id']; assert len(n['t']) <= 700, n['id']
+    if 'p' in n: assert not [s for s in stm if s.get('p') == n['p'] and s['d'] == n['d']], (n['id'], 'gleicher Tag')  # je Kopf und Tag ein Eintrag
     n['sw'] = RUN; stm.append(n)
 CORR = []  # [[id, sw]] für korrigierte Bestandseinträge (sw = Lauf, oder bisherige sw, wenn das Dokument schon in stm liegt)
 DEL = []
+def stm_rep(i, old, new):  # Text eines Bestandseintrags ändern: genau eine Fundstelle, danach id in CORR eintragen
+    s = [x for x in stm if x['id'] == i][0]; assert s['t'].count(old) == 1, (i, old[:40]); s['t'] = s['t'].replace(old, new); assert len(s['t']) <= 700, i
+
+# ---- Kurse (seit Lauf 14): vor der Übernahme die letzten fünf Balken jeder Reihe gegen base/prices.json vergleichen;
+# nach einem Kontraktwechsel überschreibt Yahoo den letzten Balken der Futures-Reihen. Abweichungen nicht flicken, im Text erklären.
+def px_diff(alt, neu, n=5):
+    ser = lambda p, k: dict(zip(p['cal'][p['s'][k]['cal']][-len(p['s'][k]['c']):], p['s'][k]['c']))
+    out = []
+    for k in neu['s']:
+        a, b = ser(alt, k), ser(neu, k)
+        out += [(k, d, a[d], b[d]) for d in sorted(set(a) & set(b))[-n:] if a[d] != b[d]]
+    return out
+# print(px_diff(json.load(open(B + 'prices.json')), json.load(open(S + '/k/prices.json'))))
 
 # ---- Positionen: 13F ohne per und d, alles andere mit per und Handelstag d
 def mv_find(p, tk, d=None):
@@ -45,6 +59,8 @@ def src(sid, *keys):
         if k not in ST[sid]['src']: ST[sid]['src'].append(k)
 def setsum(sid, start, new):
     assert ST[sid]['sum'].startswith(start), (sid, ST[sid]['sum'][:60]); ST[sid]['sum'] = new
+def rep(sid, old, new):  # einzelnen Satz der Zusammenfassung ersetzen: genau eine Fundstelle
+    assert ST[sid]['sum'].count(old) == 1, (sid, old[:50]); ST[sid]['sum'] = ST[sid]['sum'].replace(old, new)
 # Stories ohne px (fed, capex, rot, spx27, gold): kpi, sub und lv.now von Hand, je mit assert auf den alten Wert
 
 # ---- Kalender: vorhandenen Termin eindeutig greifen, neue anhängen, älter als 14 Tage entfernen

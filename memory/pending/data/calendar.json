@@ -166,9 +166,9 @@
 },
 {
 "d": "2026-11-29",
-"t": "OPEC+: vier Ministerrunden zur Förderpolitik 2027; laut Reuters dürften die Förderziele mindestens für das erste Quartal fortgeschrieben werden, strittig sind die Kapazitätsschätzungen für den Irak und Kasachstan",
+"t": "OPEC+: vier Ministerrunden zur Förderpolitik 2027; laut Reuters gibt es eine Grundsatzeinigung, die Förderziele im ersten Quartal unverändert zu lassen, strittig sind die Kapazitätsschätzungen für den Irak und Kasachstan",
 "k": "Markt",
-"src": "rt_opec2611",
+"src": "rt_opec2711",
 "st": "gold",
 "aff": [
 "BRENT"
@@ -177,7 +177,7 @@
 },
 {
 "d": "2026-11-29",
-"t": "Spanien wählt ein neues Parlament (vorgezogene Wahl); erste Reaktion des Ibex 35 am Montag",
+"t": "Spanien wählt ein neues Parlament (vorgezogene Wahl); letzte Umfragen sahen die konservative PP vor den Sozialisten, eine Mehrheit hinge von Vox ab; erste Reaktion des Ibex 35 am Montag",
 "k": "Markt",
 "tm": "Wahllokale bis 20:00 MEZ",
 "st": "eu",
@@ -199,7 +199,7 @@
 },
 {
 "d": "2026-11-30",
-"t": "Vorläufige Verbraucherpreise für November: Deutschland am 30.11., Euroraum am 1.12.",
+"t": "Vorläufige Verbraucherpreise für November: Deutschland am 30.11. (Oktober: 2,8 %), Euroraum am 1.12. (FactSet-Konsens 3,9 % nach 4,0 %, Kernrate 2,6 %)",
 "k": "Daten",
 "src": "adm_wk2611",
 "e": "2026-12-01",
@@ -234,9 +234,9 @@
 },
 {
 "d": "2026-11-30",
-"t": "Cyber Monday: Adobe erwartet erstmals mehr als 15 Mrd. $ Online-Umsatz an einem Tag (15,1 Mrd. $, +6,2 %); an Thanksgiving waren es laut Adobe Analytics 7,1 Mrd. $ (+10,4 %)",
+"t": "Cyber Monday: Adobe erwartet erstmals mehr als 15 Mrd. $ Online-Umsatz an einem Tag (15,1 Mrd. $, +6,2 %). Am Black Friday waren es bis 18:30 Uhr New York 9,7 Mrd. $ (+12,8 %), erwartet werden 13,0 bis 13,4 Mrd. $ (Adobe laut Reuters); Mastercard meldet für den Tag +5,8 % Einzelhandelsumsatz ohne Autos und Benzin",
 "k": "Daten",
-"src": "dc360_2711",
+"src": "rt_adobe2711",
 "aff": [
 "AMZN",
 "XLY"
@@ -253,6 +253,29 @@
 ]
 },
 {
+"d": "2026-11-30",
+"t": "US-Daten: Chicago PMI für November (Prognose 55,7 nach 55,3; Umfrage des Wall Street Journal)",
+"k": "Daten",
+"tm": "15:45 MEZ",
+"st": "fed",
+"src": "wsj_wk2711",
+"aff": [
+"SPX",
+"UST10"
+]
+},
+{
+"d": "2026-11-30",
+"t": "China: offizielle und private Einkaufsmanagerindizes für November (Beginn der Woche)",
+"k": "Daten",
+"src": "te_wk2711",
+"aff": [
+"FXI",
+"KUPFER",
+"DAX"
+]
+},
+{
 "d": "2026-12-01",
 "t": "US-Daten: ISM-Einkaufsmanagerindex Industrie (Prognose 54,8 nach 55,5) und offene Stellen (JOLTS) für Oktober (Prognose 7,4 Mio. nach 7,5 Mio.); Prognosen aus der Umfrage des Wall Street Journal",
 "k": "Daten",
@@ -266,7 +289,7 @@
 },
 {
 "d": "2026-12-01",
-"t": "Quartalszahlen nach US-Börsenschluss: Marvell (vom Unternehmen bestätigt, Telefonkonferenz 22:30 MEZ). CrowdStrike hat seine Zahlen schon am 23.11. vorgelegt, zusammen mit der Übernahme von Zscaler; der Termin am 1.12. entfällt",
+"t": "Quartalszahlen nach US-Börsenschluss: Marvell (vom Unternehmen bestätigt, Telefonkonferenz 22:30 MEZ). CrowdStrike hat seine Zahlen schon am 23.11. vorgelegt, zusammen mit der Übernahme von Zscaler; der Termin am 1.12. entfällt. Erwartet werden für Marvell 1,10 $ Gewinn je Aktie und 3,15 Mrd. $ Umsatz (Kiplinger)",
 "k": "Zahlen",
 "st": "capex",
 "src": "mrvl_ir",
@@ -333,7 +356,7 @@
 },
 {
 "d": "2026-12-04",
-"t": "US-Arbeitsmarktbericht für November (Prognose: +80.000 Stellen nach +165.000, Arbeitslosenquote 4,1 %; Umfrage des Wall Street Journal)",
+"t": "US-Arbeitsmarktbericht für November (Prognose: +80.000 Stellen nach +165.000 laut Umfrage des Wall Street Journal, FactSet-Konsens +90.000; Arbeitslosenquote 4,1 %); um 16:00 MEZ Verbraucherstimmung der Universität Michigan für Dezember (Prognose 53,8 nach 51,5)",
 "k": "Daten",
 "tm": "14:30 MEZ",
 "st": "fed",
@@ -354,6 +377,17 @@
 "st": "nvda",
 "src": "fool_nvda10q",
 "aff": [
+"NVDA"
+]
+},
+{
+"d": "2026-12-04",
+"t": "Trump bei der Grundsteinlegung für die Erweiterung des TSMC-Werks in Arizona, das Chips für Nvidia fertigt",
+"k": "Markt",
+"st": "nvda",
+"src": "bt_trump2711",
+"aff": [
+"TSM",
 "NVDA"
 ]
 },
@@ -441,6 +475,28 @@
 "aff": [
 "ANT",
 "NDX"
+]
+},
+{
+"d": "2026-12-11",
+"t": "USA: Der Übergangshaushalt (P.L. 119-103) läuft um Mitternacht aus; ohne neues Gesetz beginnt am 12.12. eine Haushaltssperre für die betroffenen Bundesbehörden",
+"k": "Markt",
+"st": "fed",
+"src": "crs_cr",
+"aff": [
+"SPX",
+"UST10",
+"DXY"
+]
+},
+{
+"d": "2026-12-11",
+"t": "Anthropic: Aufnahme in Russell 1000 und Russell Top 200 nach Handelsschluss (wirksam 14.12.); FTSE All-World und FTSE Developed folgen zum 21.12. (von FTSE Russell bestätigt)",
+"k": "Markt",
+"st": "ant",
+"src": "ftse_r1k1911",
+"aff": [
+"ANT"
 ]
 },
 {

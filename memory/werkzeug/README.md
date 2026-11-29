@@ -21,3 +21,5 @@ Hilfsskripte aus Lauf 11 (angepasst in Lauf 12, ergänzt in Lauf 13) für Schrit
 | Fehlalarm | Das deutsche Wort »null« in Aussagetexten wird gemeldet: Text umformulieren |
 | Laufnummer | Seit Lauf 12 lesen `mkdb.py` und `routen.js` die Laufnummer aus `desk.sweep.n` des Bündels; nichts anzupassen |
 | Plan | `corr` nennt je Eintrag die `sw`, die das Dokument tragen soll: der Lauf für Einträge aus den Dateien, die bisherige `sw` für Einträge, die schon als Dokument in `stm` liegen |
+| Vorlage seit Lauf 14 | `bau.py` prüft je Kopf und Tag auf einen schon vorhandenen Eintrag, bringt `stm_rep` und `rep` für Ersetzungen mit genau einer Fundstelle mit und `px_diff` für den Vergleich der letzten Kursbalken mit dem Vortag (Kontraktwechsel bei Futures) |
+| Zurücklesen | Mit `out_dir` gelesene Dokumente sind anders formatiert als die geschriebenen: nach dem Inhalt vergleichen (`json.load`), nicht Byte für Byte |
