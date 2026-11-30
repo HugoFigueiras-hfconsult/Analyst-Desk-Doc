@@ -4442,7 +4442,6 @@
 {
 "id": "r6-02",
 "d": "2026-11-12",
-"da": 1,
 "p": "oppenheimer",
 "k": "Research",
 "s": "bull",
@@ -4462,7 +4461,7 @@
 ],
 "lv": "S&P 500 in zwölf Monaten: 8.700 · Stoxx 600: 700",
 "sw": 6,
-"t": "Im globalen Aktienausblick 2027 erwartet er weiter steigende Kurse bei hoher Schwankung: Das Gewinnwachstum verlangsame sich überall deutlich, die Bewertungen seien aber stark gesunken, und Renditen, Inflation und Ölpreis dürften nachgeben. Goldman gewichtet die USA und Japan über, Europa unter. Wiedergabe nach Investing.com; Datum aus dem Bericht abgeleitet.",
+"t": "Im globalen Aktienausblick 2027 erwartet er weiter steigende Kurse bei hoher Schwankung: Das Gewinnwachstum verlangsame sich überall deutlich, die Bewertungen seien aber stark gesunken, und Renditen, Inflation und Ölpreis dürften nachgeben. Goldman gewichtet die USA und Japan über, Europa unter. Wiedergabe nach Investing.com; der Bericht selbst trägt das Datum 12.11.2026 (PDF von Goldman Sachs).",
 "src": "inv_gs13"
 },
 {
@@ -11303,5 +11302,373 @@
 "t": "Die Rückkehr von Nvidia-Chef Huang habe den Abverkauf an den Aktienmärkten gestoppt, die Kurse blieben aber anfällig für schlechte Nachrichten aus dem Technologiesektor, sagt der Helaba-Analyst im Wochenausblick von dpa-AFX. Die anhaltende Nervosität liest er an der Nachfrage nach Staatsanleihen, Schweizer Franken und Dollar ab.",
 "src": "dpa_wk2711",
 "sw": 14
+},
+{
+"id": "r15-01",
+"d": "2026-11-29",
+"p": "yardeni",
+"k": "Research",
+"s": "bull",
+"a": [],
+"th": [
+"Makro",
+"Fed & Zinsen",
+"Rotation"
+],
+"st": [
+"fed",
+"rot"
+],
+"ar": [
+"us"
+],
+"t": "In den QuickTakes vom 29.11. erwarten Yardeni und Hearst für den Arbeitsmarktbericht am 4.12. erneut solide Stellenzuwächse und eine Überraschung nach oben; den Konsens sehen sie bei rund 90.000 nach 165.000 im Oktober. Im Sektorblick desselben Tages führen sie Grundstoffe, Industrie, Gesundheit und Energie als Übergewicht, Technologie und Kommunikation als Marktgewicht und Basiskonsum als Untergewicht; die Erholungswoche habe die Schäden seit dem Sommer nicht ausgeglichen.",
+"src": "yqt_2911",
+"sw": 15
+},
+{
+"id": "r15-02",
+"d": "2026-11-29",
+"p": "ives",
+"k": "Post",
+"s": "bull",
+"a": [
+"NVDA"
+],
+"th": [
+"Halbleiter",
+"Regulierung"
+],
+"st": [
+"nvda",
+"capex"
+],
+"ar": [
+"semis"
+],
+"t": "Auf X nennt Ives die Woche einen weiteren Moment der Wahrheit für Tech-Aktien: Sorgen um Kreisfinanzierung, steigende Kapitalkosten, Hürden beim Bau von Rechenzentren und die Prüfung durch die US-Politik hätten eine schwarze Wolke über den Sektor gelegt. Die Auftritte von Jensen Huang in Washington (1. und 3.12.) wertet er als Schritt nach vorn für den Tech-Handel, weil Huang dort Antworten zu Megaspeed und China liefern könne.",
+"src": "x_ives2911",
+"sw": 15
+},
+{
+"id": "r15-03",
+"d": "2026-11-29",
+"p": "saylor",
+"k": "Post",
+"s": "bull",
+"a": [
+"BTC"
+],
+"th": [
+"Krypto",
+"Positionierung"
+],
+"st": [
+"btc"
+],
+"ar": [
+"krypto"
+],
+"t": "Saylor veröffentlicht am Sonntag auf X erneut die Kaufübersicht von Strategy, diesmal mit dem Satz »The dots add up«, und deutet damit eine weitere Kaufmeldung an; ähnliche Sonntagsbeiträge gingen zuletzt den Montagsmeldungen voraus. Ein Kauf ist damit nicht bestätigt: Die Wochenmeldung (8-K) wird für den 30.11. erwartet, den Tag, an dem MSCI die Aktie zum Handelsschluss aus seinen Indizes nimmt.",
+"src": "x_saylor2911",
+"sw": 15
+},
+{
+"id": "r15-04",
+"d": "2026-11-30",
+"p": "ueda",
+"k": "Rede",
+"s": "warn",
+"a": [],
+"th": [
+"Fed & Zinsen",
+"Makro"
+],
+"st": [],
+"ar": [
+"zins"
+],
+"t": "In einer Rede vor Wirtschaftsvertretern in Nagoya stellt Ueda eine Zinserhöhung im Dezember in Aussicht: Die Bank of Japan werde bei jeder Sitzung, auch der nächsten am 17. und 18.12., angemessen entscheiden. Die Finanzierungsbedingungen seien trotz der jüngsten Kursausschläge locker, die zugrunde liegende Inflation habe das Ziel von 2 % ungefähr erreicht und dürfe nicht darüber hinausschießen. Als Risiken nennt er den schwachen Yen und die Frage, ob sich die KI-Investitionen rechnen. Reuters wertet die Rede als Vorankündigung eines Schritts von 1,25 auf 1,5 %.",
+"src": "rt_boj3011",
+"sw": 15
+},
+{
+"id": "r15-05",
+"d": "2026-11-25",
+"p": "arcuri",
+"k": "Research",
+"s": "bull",
+"a": [
+"MU",
+"AMAT"
+],
+"th": [
+"Halbleiter",
+"Bewertung"
+],
+"st": [
+"capex"
+],
+"ar": [
+"semis"
+],
+"lv": "Micron: Kursziel 1.100 $ (zuvor 1.625 $); Applied Materials: 575 $ (zuvor 640 $)",
+"chg": {
+"w": "Kursziel Micron",
+"a": "MU",
+"f": "1.625 $",
+"t": "1.100 $",
+"dir": -1
+},
+"t": "Arcuri senkt am 25.11. das Kursziel für Micron von 1.625 auf 1.100 Dollar und bleibt bei Kaufen; das neue Ziel liegt 83 % über dem Tagesschluss von 601,25 Dollar und unter dem Analystenschnitt von rund 1.530 Dollar. Am selben Tag nimmt er das Ziel für Applied Materials von 640 auf 575 Dollar zurück, ebenfalls mit Kaufempfehlung, die zweite Senkung seit den Quartalszahlen. Wiedergabe nach TIKR (Sekundärquelle), die Begründung der Notizen wird dort nicht zitiert.",
+"src": "tikr_ubs2611",
+"sw": 15
+},
+{
+"id": "r15-06",
+"d": "2026-11-23",
+"p": "arcuri",
+"k": "Research",
+"s": "bull",
+"a": [
+"NVDA"
+],
+"th": [
+"Halbleiter",
+"Governance",
+"Regulierung"
+],
+"st": [
+"nvda"
+],
+"ar": [
+"semis"
+],
+"t": "In einer Notiz vom Montag, 23.11., nennt Arcuri die Wiedereinsetzung von Jensen Huang klar positiv für Nvidia: Sie dürfte die Sorgen um Finanzierung, die Bindung von Talenten und die Lieferkettenstrategie dämpfen. Nvidia könne aber bald gezwungen sein, die Führungsstruktur anzupassen und eine Nachfolgeplanung aufzubauen, und der gesamte Vorgang könne zu schärferen Exportkontrollen führen. Wiedergabe nach dem Liveblog von Yahoo Finance.",
+"src": "yf_nvda2311",
+"sw": 15
+},
+{
+"id": "r15-07",
+"d": "2026-11-24",
+"p": "turnquist",
+"k": "Research",
+"s": "neut",
+"a": [
+"KUPFER"
+],
+"th": [
+"Rohstoffe",
+"KI-Capex",
+"Charttechnik"
+],
+"st": [
+"capex"
+],
+"ar": [
+"gold"
+],
+"t": "Im LPL-Blog vom 24.11. führt Turnquist den Rückgang des Kupferpreises (19,1 % unter dem Hoch vom September, sechs Verlustwochen in Folge) vor allem auf die Sorgen um den KI-Ausbau zurück, dazu auf den festen Dollar, schwache Daten aus China und die Äußerungen von Stan Druckenmiller. Dagegen stehe ein knapper physischer Markt: Die Lagerbestände in China näherten sich dem tiefsten Stand seit 2023. Kupfer habe die 200-Tage-Linie gebrochen, halte aber die Trendlinie seines KI-Bullenmarkts; ob das so bleibt, nennt er einen verdeckten Gradmesser für die KI-Stimmung. Den langfristigen Bedarf sieht er intakt.",
+"src": "lpl_cu2411",
+"sw": 15
+},
+{
+"id": "r15-08",
+"d": "2026-11-21",
+"p": "chanos",
+"k": "Post",
+"s": "warn",
+"a": [],
+"th": [
+"KI-Capex",
+"Bewertung",
+"Halbleiter"
+],
+"st": [
+"capex"
+],
+"ar": [
+"aiinfra"
+],
+"t": "Auf X kommentiert Chanos einen Bericht, SpaceX vermiete Rechenleistung zum Zwei- bis Fünffachen der Neocloud-Preise und verdiene die Investition in unter einem Jahr zurück: Wären solche Renditen aus der Vermietung von Nvidia-Chips dauerhaft, würden Nvidia oder AMD ihre Preise in den nächsten Jahren schlicht um 100 bis 200 % anheben. Auch sei nicht einzusehen, warum ein Dollar Neocloud-Gewinn höher bewertet werde als ein Dollar Nvidia-Gewinn.",
+"src": "x_chanos2111",
+"sw": 15
+},
+{
+"id": "r15-09",
+"d": "2026-11-27",
+"da": 1,
+"who": "Patrick Boyle",
+"org": "Finanzkommentator, früher Hedgefondsmanager",
+"k": "Interview",
+"s": "bear",
+"a": [
+"SPCX"
+],
+"th": [
+"Raumfahrt",
+"KI-Kredit",
+"Bewertung"
+],
+"st": [
+"capex"
+],
+"ar": [
+"space",
+"aiinfra"
+],
+"t": "Im Podcast »Prof G Markets« (Folge vom 27.11.) nennt Boyle SpaceX im Kern einen Vermieter von Rechenleistung wie CoreWeave mit angeschlossenem Raketengeschäft: Die KI-Sparte lieferte im dritten Quartal 51,9 % des Umsatzes von 14,6 Mrd. Dollar. Der Bericht von TIKR (über Yahoo Finance, Sekundärquelle) ergänzt, der Kreditmarkt bewerte SpaceX eher wie Oracle als wie die finanzstarken Hyperscaler; die Aktie schloss am 27.11. mit 133,59 Dollar unter dem Ausgabepreis von 135 Dollar.",
+"src": "yf_boyle2811",
+"sw": 15
+},
+{
+"id": "r15-10",
+"d": "2026-11-24",
+"p": "rosenberg",
+"k": "Research",
+"s": "bear",
+"a": [
+"NVDA"
+],
+"th": [
+"Stimmung",
+"Fed & Zinsen",
+"KI-Capex"
+],
+"st": [
+"nvda",
+"fed",
+"capex"
+],
+"ar": [
+"us",
+"zins",
+"semis"
+],
+"t": "In »Breakfast with Dave« vom 24.11. nennt Rosenberg den Kurssprung nach Huangs Rückkehr eine Gegenbewegung ohne Bestand: Die Sorgen um die KI-Werte seien beruhigt, darauf wetten solle man nicht, Nvidia gebe vorbörslich schon wieder fast 5 % ab. Der Anleihemarkt sehe durch den Lärm; die Finanzierungsbedingungen hätten sich seit Ende Februar um 220 Basispunkte verschärft, als hätte die Fed achtmal zusätzlich erhöht. Er hält deshalb für möglich, dass die Fed am 9.12. nicht erhöht oder beim Erhöhen milde klingt.",
+"src": "rr_bwd2411",
+"sw": 15
+},
+{
+"id": "r15-11",
+"d": "2026-11-25",
+"p": "rosenberg",
+"k": "Research",
+"s": "bear",
+"a": [],
+"th": [
+"Rotation",
+"Bewertung",
+"Fed & Zinsen"
+],
+"st": [
+"rot",
+"capex",
+"fed"
+],
+"ar": [
+"us",
+"zins",
+"semis"
+],
+"lv": "US-Zehnjahresrendite erstmals seit März unter dem 100-Tage-Durchschnitt; nächster Test die 200-Tage-Linie bei 4,60 %",
+"t": "In »Breakfast with Dave« vom 25.11. schreibt Rosenberg, die von Washington ausgelöste Erleichterungsrally habe genau einen Tag gehalten: Die KI-Hardware falle wieder, Geld fließe zurück in defensive Sektoren, obwohl Konjunktur- und KI-Nachrichten gut waren. Das Problem sei die Bewertung und der Ertrag der Jahre 2027 und 2028, nicht die laufende Nachfrage; er sieht eine spätzyklische Rotation, bei der die Führer brechen, während die Indizes ruhig wirken. Die zehnjährige US-Rendite fiel auf 4,85 % und damit erstmals seit März unter ihren 100-Tage-Durchschnitt.",
+"src": "rr_bwd2511",
+"sw": 15
+},
+{
+"id": "r15-12",
+"d": "2026-11-27",
+"p": "schiff",
+"k": "Kommentar",
+"s": "bull",
+"a": [
+"XAU"
+],
+"th": [
+"Gold",
+"Fed & Zinsen"
+],
+"st": [
+"gold",
+"fed"
+],
+"ar": [
+"gold",
+"zins"
+],
+"t": "In seinem Podcast, aufgenommen am Black Friday und am 28.11. erschienen, nennt Schiff die Rettungspakete der vergangenen Jahre einen Pakt mit dem Teufel: Die USA hätten eine schlimmere Finanzkrise gegen höhere Inflation getauscht. Die Inflation jetzt zu bekämpfen hieße Zusammenbruch, deshalb werde die Fed zu Zinssenkungen und Anleihekäufen zurückkehren müssen; wer bei Gold auf die Entwarnung der Fed warte, verpasse die Bewegung. Beleg ist die Beschreibung der Folge auf seiner Seite, kein Transkript.",
+"src": "schiff_2811",
+"sw": 15
+},
+{
+"id": "r15-13",
+"d": "2026-11-28",
+"p": "schiff",
+"k": "Post",
+"s": "bear",
+"a": [
+"BTC"
+],
+"th": [
+"Krypto",
+"Stimmung"
+],
+"st": [
+"btc"
+],
+"ar": [
+"krypto"
+],
+"t": "Schiff schreibt am 28.11. auf X, Bitcoin und Ether brächen erneut ein und dem Kryptomarkt könne ein weiteres raues Wochenende bevorstehen. Bei anhaltender Risikoscheu, wachsender Gefahr von Hackerangriffen und drehendem politischem Wind falle ihm kein Grund zum Kaufen ein, wohl aber viele Gründe zum Verkaufen. Bitcoin notierte zu der Zeit bei rund 59.000 Dollar. Wiedergabe des Beitrags nach The Economic Times.",
+"src": "et_schiff2811",
+"sw": 15
+},
+{
+"id": "r15-14",
+"d": "2026-11-27",
+"p": "scaramucci",
+"k": "Post",
+"s": "bull",
+"a": [
+"BTC"
+],
+"th": [
+"Krypto",
+"Positionierung"
+],
+"st": [
+"btc"
+],
+"ar": [
+"krypto",
+"fin"
+],
+"t": "Scaramucci schreibt am 27.11. auf X, die Privatbank von J.P. Morgan empfehle in einer Studie 10 % Bitcoin-Anteil und nenne Bitcoin den wohl am stärksten unterbewerteten Wert des nächsten Jahrzehnts; die Bank stecke 500 Mio. bis 1 Mrd. Dollar in den Aufbau ihres Bitcoin-Geschäfts, während Jamie Dimon öffentlich vom »pet rock« spreche. Man solle unterscheiden, was Leute sagen und was sie mit ihrem Geld tun. Beide Angaben sind nicht belegt: U.Today und Benzinga fanden sie in keinem öffentlichen Dokument der Bank.",
+"src": "ut_scara2711",
+"sw": 15
+},
+{
+"id": "r15-15",
+"d": "2026-11-29",
+"da": 1,
+"p": "birol",
+"k": "Interview",
+"s": "warn",
+"a": [],
+"th": [
+"Öl",
+"Geopolitik"
+],
+"st": [
+"gold"
+],
+"ar": [
+"oil",
+"eu"
+],
+"t": "Im BBC-Gespräch (»Sunday with Laura Kuenssberg«, gesendet am 29.11., vorab aufgezeichnet) warnt Birol, ein harter Winter in Europa könne die Energiepreise noch höher treiben, wenn die Straße von Hormus nicht auf eine für den Markt überzeugende Weise geöffnet wird; Engpässe erwartet er nicht. Einen glaubwürdigen Weg zurück zum Energiesystem der Zeit vor dem Iran-Krieg sehe er nicht: Der Schock übertreffe die beiden Ölkrisen der 1970er-Jahre und den Gasschock nach Russlands Überfall auf die Ukraine zusammen.",
+"src": "bbc_birol2911",
+"sw": 15
 }
 ]

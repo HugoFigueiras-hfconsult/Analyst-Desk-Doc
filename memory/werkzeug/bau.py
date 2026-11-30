@@ -13,8 +13,11 @@ TH = {t for s in stm for t in s.get('th', [])}; IDS = {s['id'] for s in stm}
 
 # ---- Quellen: Schlüssel -> (Name mit Datum, URL); kein Schlüssel darf schon vorhanden sein
 SRC = {}
+URLS = {v['u']: k for k, v in desk['sources'].items()}  # seit Lauf 15: Schlüssel muss neu sein; eine schon vorhandene URL wird nur gemeldet (laufende Seiten haben mehrere datierte Schlüssel)
 for k, (n, u) in SRC.items():
-    assert k not in desk['sources'], k; desk['sources'][k] = {'n': n, 'u': u}
+    assert k not in desk['sources'], (k, 'Schlüssel vergeben: vorhandenen nutzen oder umbenennen')
+    if u in URLS: print('Hinweis: URL schon unter', URLS[u], 'vorhanden:', k)
+    desk['sources'][k] = {'n': n, 'u': u}
 
 # ---- Aussagen: Felder wie statements.json, ohne sw
 NEW = []

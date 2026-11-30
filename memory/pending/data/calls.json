@@ -478,5 +478,17 @@
 "t": "S&P 500 bei 7.800 Ende 2027 (Spanne 6.600 bis 8.500)",
 "note": "Bezug ist der Schluss vom 24.11.",
 "stm": "r11-02"
+},
+{
+"id": "c46",
+"p": "arcuri",
+"d": "2026-11-25",
+"a": "MU",
+"dir": "ziel",
+"tgt": 1100,
+"ref": 601.25,
+"t": "Micron: Kursziel 1.100 $ (zuvor 1.625 $), Kaufen",
+"note": "Einzelquelle TIKR; Bezug ist der Schluss vom 25.11.",
+"stm": "r15-05"
 }
 ]

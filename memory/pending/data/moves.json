@@ -2211,5 +2211,23 @@
 "det": "−48 % auf 1,62 Mio. Stück (rund 86 Mio. $, 2,1 % des Depots)",
 "sec": "semis",
 "src": "tikr_druck2311"
+},
+{
+"p": "cohen",
+"tk": "ORCL",
+"nm": "Oracle",
+"ac": "minus",
+"det": "−92,6 %",
+"sec": "soft",
+"src": "ceo_cohen3011"
+},
+{
+"p": "cohen",
+"tk": "TSM",
+"nm": "TSMC",
+"ac": "minus",
+"det": "−65,4 %",
+"sec": "semis",
+"src": "ceo_cohen3011"
 }
 ]

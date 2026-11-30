@@ -166,9 +166,9 @@
 },
 {
 "d": "2026-11-29",
-"t": "OPEC+: vier Ministerrunden zur Förderpolitik 2027; laut Reuters gibt es eine Grundsatzeinigung, die Förderziele im ersten Quartal unverändert zu lassen, strittig sind die Kapazitätsschätzungen für den Irak und Kasachstan",
+"t": "OPEC+ (Ergebnis): Die Förderziele bleiben unverändert, laut Delegierten auch im ersten Quartal 2027; die Erklärung nennt keine Quoten für 2027, die Neuordnung nach der Kapazitätsprüfung ist wegen des Widerspruchs des Irak vertagt (nächstes Treffen im Juni 2027 oder früher)",
 "k": "Markt",
-"src": "rt_opec2711",
+"src": "rt_opec2911",
 "st": "gold",
 "aff": [
 "BRENT"
@@ -177,11 +177,11 @@
 },
 {
 "d": "2026-11-29",
-"t": "Spanien wählt ein neues Parlament (vorgezogene Wahl); letzte Umfragen sahen die konservative PP vor den Sozialisten, eine Mehrheit hinge von Vox ab; erste Reaktion des Ibex 35 am Montag",
+"t": "Spanien hat gewählt: PP 134 Sitze, PSOE 116, Vox 52; PP und Vox haben zusammen die absolute Mehrheit (186 von 350), Ministerpräsident Sánchez räumt die Niederlage ein; erste Reaktion des Ibex 35 am Montag",
 "k": "Markt",
 "tm": "Wahllokale bis 20:00 MEZ",
 "st": "eu",
-"src": "aj_es2711",
+"src": "rtve_es2911",
 "aff": [
 "SX5E",
 "VGK"
@@ -189,10 +189,10 @@
 },
 {
 "d": "2026-11-30",
-"t": "MSCI nimmt Strategy und Metaplanet zum Handelsschluss aus seinen Indizes (wirksam 1.12.); J.P. Morgan schätzt die erzwungenen Verkäufe bei Strategy auf rund 2,8 Mrd. $",
+"t": "MSCI nimmt Strategy und Metaplanet zum Handelsschluss aus seinen Indizes (wirksam 1.12.). Strategy beziffert den Bestand der Fonds, die den MSCI-Indizes folgen, auf rund 13 Mio. Aktien (3,1 %, weniger als ein Tagesumsatz); die oft genannte Schätzung von J.P. Morgan (rund 2,8 Mrd. $) stammt vom November 2025 und beruht auf einem früheren MSCI-Vorschlag (Bitcoin Magazine)",
 "k": "Markt",
 "st": "btc",
-"src": "yf_mstr",
+"src": "mstr_msci",
 "aff": [
 "BTC"
 ]
@@ -234,9 +234,9 @@
 },
 {
 "d": "2026-11-30",
-"t": "Cyber Monday: Adobe erwartet erstmals mehr als 15 Mrd. $ Online-Umsatz an einem Tag (15,1 Mrd. $, +6,2 %). Am Black Friday waren es bis 18:30 Uhr New York 9,7 Mrd. $ (+12,8 %), erwartet werden 13,0 bis 13,4 Mrd. $ (Adobe laut Reuters); Mastercard meldet für den Tag +5,8 % Einzelhandelsumsatz ohne Autos und Benzin",
+"t": "Cyber Monday: Adobe erwartet erstmals mehr als 15 Mrd. $ Online-Umsatz an einem Tag (15,1 Mrd. $, +6,2 %). Am Black Friday waren es endgültig 13,1 Mrd. $ (+11,1 %, über der Prognose von 12,9 Mrd. $); Mastercard meldet für den Tag +5,8 % Einzelhandelsumsatz ohne Autos und Benzin",
 "k": "Daten",
-"src": "rt_adobe2711",
+"src": "ap_bf2811",
 "aff": [
 "AMZN",
 "XLY"
@@ -254,7 +254,7 @@
 },
 {
 "d": "2026-11-30",
-"t": "US-Daten: Chicago PMI für November (Prognose 55,7 nach 55,3; Umfrage des Wall Street Journal)",
+"t": "US-Daten: Chicago PMI für November (Prognose 55,7 nach 55,3 laut Umfrage des Wall Street Journal; FXEmpire nennt 54,2)",
 "k": "Daten",
 "tm": "15:45 MEZ",
 "st": "fed",
@@ -266,13 +266,36 @@
 },
 {
 "d": "2026-11-30",
-"t": "China: offizielle und private Einkaufsmanagerindizes für November (Beginn der Woche)",
+"t": "China: Der offizielle Einkaufsmanagerindex für die Industrie liegt im November bei 49,4 (Oktober 49,3), der für Dienstleistungen bei 49,7; ein privater Index folgt am 1.12.",
 "k": "Daten",
-"src": "te_wk2711",
+"src": "cs_pmi3011",
 "aff": [
 "FXI",
 "KUPFER",
 "DAX"
+]
+},
+{
+"d": "2026-11-30",
+"e": "2026-12-03",
+"t": "Nvidia-Konferenz GTC in Washington, parallel zu den Befragungen im Kongress",
+"k": "Markt",
+"st": "nvda",
+"src": "ms_wk",
+"aff": [
+"NVDA",
+"SMH"
+]
+},
+{
+"d": "2026-11-30",
+"t": "Fundstrat: Tom Lee stellt seinen Ausblick 2027 vor (Webinar), mit Jahresendziel für den S&P 500",
+"k": "Markt",
+"tm": "21:00 MEZ",
+"st": "spx27",
+"src": "fs_lee3011",
+"aff": [
+"SPX"
 ]
 },
 {
@@ -307,6 +330,17 @@
 "aff": [
 "NVDA",
 "SMH"
+]
+},
+{
+"d": "2026-12-01",
+"t": "Finanzausschuss des US-Repräsentantenhauses: Anhörung zur Bankenaufsicht (»Oversight of Prudential Regulators«)",
+"k": "Markt",
+"tm": "16:00 MEZ",
+"src": "hfs_cal0112",
+"aff": [
+"XLF",
+"KRE"
 ]
 },
 {
@@ -356,7 +390,7 @@
 },
 {
 "d": "2026-12-04",
-"t": "US-Arbeitsmarktbericht für November (Prognose: +80.000 Stellen nach +165.000 laut Umfrage des Wall Street Journal, FactSet-Konsens +90.000; Arbeitslosenquote 4,1 %); um 16:00 MEZ Verbraucherstimmung der Universität Michigan für Dezember (Prognose 53,8 nach 51,5)",
+"t": "US-Arbeitsmarktbericht für November (Prognose: +80.000 Stellen nach +165.000 laut Umfrage des Wall Street Journal, FactSet-Konsens zuletzt +85.000 laut CNBC, zuvor +90.000; Arbeitslosenquote 4,1 %); um 16:00 MEZ Verbraucherstimmung der Universität Michigan für Dezember (Prognose 53,8 nach 51,5)",
 "k": "Daten",
 "tm": "14:30 MEZ",
 "st": "fed",
@@ -401,6 +435,15 @@
 "aff": [
 "TLT",
 "UST10"
+]
+},
+{
+"d": "2026-12-08",
+"t": "Quartalszahlen nach US-Börsenschluss: Lululemon (vom Unternehmen bestätigt)",
+"k": "Zahlen",
+"src": "lulu_ir",
+"aff": [
+"XLY"
 ]
 },
 {
@@ -510,6 +553,16 @@
 ]
 },
 {
+"d": "2026-12-14",
+"t": "Anthropic: Ab diesem Tag erwarten Marktkalender die Erststudien der Konsortialbanken (25 Tage nach dem Börsengang; der Prospekt nennt keinen Termin)",
+"k": "Markt",
+"st": "ant",
+"src": "ecm_ant2011",
+"aff": [
+"ANT"
+]
+},
+{
 "d": "2026-12-15",
 "t": "US-Erzeugerpreise für November",
 "k": "Daten",
@@ -565,9 +618,9 @@
 },
 {
 "d": "2026-12-18",
-"t": "Bank of Japan beendet ihre Sitzung",
+"t": "Bank of Japan: Zinsentscheid (Sitzung 17.–18.12.); Gouverneur Ueda stellte am 30.11. eine Erhöhung in Aussicht, erwartet wird ein Schritt von 1,25 auf 1,5 % (Reuters)",
 "k": "Notenbank",
-"src": "cal_adm",
+"src": "rt_boj3011",
 "aff": [
 "EWJ",
 "DXY"
