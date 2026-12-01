@@ -27,7 +27,7 @@
 "t": "Ein Baustopp für Rechenzentren würde eine Rezession auslösen; die Staatsverschuldung ist das zweite große Risiko."
 }
 ],
-"open": "Keine Äußerung nach der CEDE-Rede vom 26.11. (r12-07). Der Wochenkommentar des BlackRock Investment Institute vom 30.11. war am Morgen noch nicht online; ein Webcast zum Ausblick 2027 ist angekündigt, ohne Datum. Der Bericht der New York Post über eine Rolle bei G42 bleibt unbestätigt."
+"open": "Keine neue Äußerung belegt. Spur: TechShots (30.11., nach Times of India) meldet, Fink habe gewarnt, BlackRock könne künftige US-Kapazitäten außerhalb von New York ansiedeln (Steuern, Bürgermeister Mamdani); Tag und Anlass fehlen, TechShots datiert alte Meldungen um. Der Wochenkommentar des BlackRock Investment Institute vom 30.11. kündigt nur den Ausblick 2027 an (»Stay tuned«), Webcast ohne Datum."
 },
 {
 "id": "wood",
@@ -40,6 +40,10 @@
 "X @CathieDWood"
 ],
 "th": [
+{
+"d": "2026-11-29",
+"t": "X (laut Crypto Briefing): Bitcoin sei ein antifragiler Wert in einem quelloffenen Umfeld; Krypto schlage sich gegen KI-Angriffe besser als Banken."
+},
 {
 "d": "2026-11-27",
 "t": "Tageshandel: kauft weiter SpaceX und Biotech, verkauft Illumina und Shopify."
@@ -55,13 +59,9 @@
 {
 "d": "2026-11-23",
 "t": "Kauft Nvidia am Tag von Huangs Rückkehr nicht zurück; am 23.11. nur kleine Biotech-Käufe und Verkauf der Krypto-Staking-ETFs."
-},
-{
-"d": "2026-11-23",
-"t": "Wochenmeldung: 16.–20.11. 712.282 Nvidia-Aktien verkauft (rund 107 Mio. $), SpaceX für rund 74 Mio. $ gekauft (Invezz)."
 }
 ],
-"open": "Kein ARK-Handelstag nach dem 27.11. (nächster 30.11.); TIKR und Stocktwits bestätigen r13-05. Nicht eingetragen: Zustimmung auf X zur These, Bitcoin sei gegenüber KI-Angriffen »antifragil« (nur Crypto Briefing, ohne Wortlaut), und zwei Videoclips eines Tracker-Kontos ohne Ursprung. Offen: Roblox-Verkauf vom 20.11., SpaceX-Kauf vom 4. oder 5.11., Aufnahmetag von »Money Rehab« (r9-12), Sendetag von ETF IQ Asia."
+"open": "X-Beitrag vom 29.11. zu Bitcoin eingetragen (r16-15, Einzelquelle Crypto Briefing, Tag aus der Veröffentlichungszeit abgeleitet). ARK-Handel vom 30.11.: cathiesark.com (Abruf 1.12.) zeigt als jüngsten Handelstag weiter den 27.11., arkinvesttrades und arktradetiming nur ältere Stände; keine Position eingetragen. TheStreet (30.11.) fasst den 25. und 27.11. zusammen (108.389 SpaceX-Aktien, deckt sich mit r11-18 und r13-05) und nennt für den ARKK Zuflüsse von rund 2,34 Mrd. $ im Monat bis 27.11. (VettaFi); ein Wood-Zitat zur Konjunktur dort ohne Datum."
 },
 {
 "id": "burry",
@@ -74,6 +74,10 @@
 ],
 "note": "Keine 13F-Meldungen mehr seit der Schließung von Scion; Positionen nur aus eigenen Angaben.",
 "th": [
+{
+"d": "2026-11-30",
+"t": "»Big, Safe Stocks?«: wieder auf fallende Kurse eingestellt; zehn Leerverkäufe am 25. und 27.11. (darunter Apple, Costco, JPMorgan, Coca-Cola, Morgan Stanley), Puts auf Apple, Apollo und Morgan Stanley."
+},
 {
 "d": "2026-11-26",
 "t": "X: empfiehlt den Aufsatz »Mark to Swap« über falsch bepreiste KI-Kredite als Pflichtlektüre; fremder Text, keine eigene Positionsangabe."
@@ -89,13 +93,9 @@
 {
 "d": "2026-11-23",
 "t": "Will Nvidia erst wieder leerverkaufen, wenn die Aktie sich 200 Dollar nähert oder sie überspringt (Substack-Chat, Wortlaut über Stocktwits)."
-},
-{
-"d": "2026-11-23",
-"t": "Huangs Rückkehr sei ein Zeichen der Schwäche; hat am 20.11. drei Viertel der Nvidia-Puts und alle SMH-Puts verkauft, Nvidia-Calls gekauft."
 }
 ],
-"open": "Kein neuer Substack-Beitrag seit dem »Portpourri« vom 25.11. (Feed live gelesen am 30.11.). Leseempfehlung »Mark to Swap«: 26.11., 22:07 Uhr New York (fremder Text, kein Eintrag). Aus Zweitberichten, weiter ohne Primärquelle: Nvidia-Calls vom 20.11. etwa verdoppelt, neuer Short erst nahe 200 $ (BusinessKorea); Palantir-Puts mit Verfall September 2027, MetLife-Puts seit 28.9. PayPal weiter ohne Handelstag; eine Kurswirkung von r11-16 (fx) ist nicht belegt."
+"open": "Beitrag vom 30.11. eingetragen (r16-01, Meinungswechsel); die Handelsliste steht nur in Zweitberichten (Stocktwits, Benzinga), der Handelstag je Wert ist offen (25. oder 27.11.). Zum Beitrag vom 30.11.: Bargeld jetzt 10 bis 15 % des Depots nach rund 25 % am 25.11. (Benzinga über Finabase); Rangliste der zwölf »Generäle«: Morgan Stanley, Waste Connections, Palo Alto Networks, CrowdStrike, Walmart, Cintas, Coca-Cola, Costco, GE Aerospace, JPMorgan, Eli Lilly, Apple; Bewertungen vom 18- bis 56-Fachen der Eigentümergewinne; Shorts auf CrowdStrike und Palo Alto nur angekündigt (besserer Einstieg). Auf X holte er am 29.11., 20:40 Uhr New York, die Leseempfehlung »Mark to Swap« erneut nach oben (fremder Text, keine Aussage). QXO und Temple & Webster nennt nur Benzinga über Finabase (nicht in den Positionen)."
 },
 {
 "id": "dalio",
@@ -128,7 +128,7 @@
 "t": "KI trägt Züge einer klassischen Blase."
 }
 ],
-"open": "Kein neuer Anlass bis 28.11.: Kitco und BeInCrypto (25.11.) verwerten »Money Rehab« (w4-dalio-1). Der Aufnahmetag der »Sourcery«-Folge (r11-21) bleibt offen; der X-Artikel zu den Zwischenwahlen trägt nach der Status-ID den 9.11. (w4-dalio-0 führt den 10.11.)."
+"open": "Kein neuer Anlass bis 1.12.: Moneywise über Yahoo (29.11.) verwertet »Sourcery« (r11-21), das CNBC-Skript für CCTV (27.11.) die Goldaussage aus »Money Rehab« (w4-dalio-1, per Abruf geprüft); auf X nur Grundsätze des Tages (27.11.)."
 },
 {
 "id": "ackman",
@@ -141,6 +141,10 @@
 "Quartalscalls von Pershing Square Holdings"
 ],
 "th": [
+{
+"d": "2026-11-29",
+"t": "X: Der Aktienmarkt sei für einen Anstieg zum Jahresende aufgestellt; die Fed erhöhe am 9.12. um 25 Basispunkte, ohne falkenhaften Ton."
+},
 {
 "d": "2026-11-23",
 "t": "Begrüßt Huangs Wiedereinsetzung; am 13.11. hielt er Anthropic für kaum bewertbar."
@@ -158,7 +162,7 @@
 "t": "Markt wirkt durch Spekulation und Hebel zeitweise kaputt; für Langfristanleger eine Chance."
 }
 ],
-"open": "Keine neue Marktaussage bis 28.11. (X: Thanksgiving-Gruß, Zitat-Repost »The power of compounding« vom 26.11. abends New Yorker Zeit, politische Antworten). Pershing Square Holdings hebt die Ausschüttung ab 2027 auf 2 $ je Aktie an (Firmenhandlung, kein Eintrag)."
+"open": "X-Beitrag vom 29.11. eingetragen (r16-02): Er nennt den Aktienmarkt, keinen Index, deshalb ohne Wert und ohne Call. Am 22.11. (r6-05) nannte er die Erhöhung am 9.12. einen Fehler, jetzt erwartet er sie ohne falkenhaften Ton. Weitere X-Beiträge ohne Marktbezug: 29.11., 19:24 Uhr New York (zur Wahl in Spanien), 30.11., 22:17 Uhr New York (zu USAID). Der Beitrag vom 29.11. antwortet auf eine Grafik zum Hebelabbau der Hedgefonds; BeInCrypto nennt dazu einen Netto-Hebel von rund 48 % nach über 80 % zur Jahresmitte (aus der Grafik, nicht von Ackman)."
 },
 {
 "id": "druckenmiller",
@@ -183,7 +187,7 @@
 "t": "13F zum 30.9.: Unity Software +436 % auf rund 3,96 Mio. Stück, AppLovin neu, STMicroelectronics −48 %; Natera bleibt die größte Position."
 }
 ],
-"open": "Für den Auftritt vom 17.11. gibt es einen Bloomberg-Bericht (»Says He’s Short Copper, Neutral on Stocks«) als weitere Quelle neben Institutional Investor. Keine Äußerung seit dem TomorrowX Summit am 17.11.; Berichte bis 28.11. werten nur die 13F-Meldung aus. Nachgetragen sind Unity Software (+436 %, TheStreet und 36Kr), AppLovin (neu, The Motley Fool) und STMicroelectronics (−48 %, TIKR); YPF (+13 % laut TIKR) steht nur hier, weil eine zweite Quelle fehlt, ebenso Calls auf Amazon und Seagate. Der Satz in s02, er shorte KI-Aktien nicht, ist weiter nicht wörtlich belegt: 36Kr gibt den Auftritt so wieder, dass er wegen des Erholungsrisikos auf einen großen Aktien-Short verzichtet."
+"open": "Keine neue Äußerung bis 1.12.; Crypto Briefing (29. und 30.11.) wertet nur die 13F-Meldung aus: Palantir 80.100 Stück (rund 15 Mio. $, etwa 0,4 % des Depots), Western Digital rund 37 Mio. $ von 4,47 Mrd. $."
 },
 {
 "id": "tepper",
@@ -193,7 +197,7 @@
 "13F Appaloosa",
 "Seltene Anrufe bei CNBC"
 ],
-"open": "Keine Aussage. Der bei Dealroom genannte Apple-Ausstieg ist geklärt: Geschlossen wurde eine Put-Position auf Apple (835.000 Stück Basiswert, 241,6 Mio. $ Nominal per 30.6.), keine Aktienposition (The Filings Report, GetSignal, TrueWallet vom 17.11.); nicht als Exit eintragen."
+"open": "Keine Aussage bis 1.12.; nur 13F-Nachberichte: CEOWORLD (29.11.) nennt Micron +28 % auf 1,25 Mio. Stück; Seeking Alpha (27.11.) schreibt weiter von einem Apple-Ausstieg (geklärt: geschlossene Put-Position)."
 },
 {
 "id": "griffin",
@@ -216,7 +220,7 @@
 "t": "Fast sicher eine KI-Blase, aus der aber langfristige Marktführer hervorgehen."
 }
 ],
-"open": "Tag des Gesprächs mit Risk.net weiter offen (der Artikel vom 24.11. nennt keinen, r12-06 bleibt da:1). Nichts Neues bis 27.11.; aktiencheck.de (26.11.) verwertet den Auftritt vom 20.10. Bloomberg (25.11.): Citadel gibt rund 3,5 Mrd. $ der Jahresgewinne an Kunden zurück; Firmenhandlung, keine Marktaussage."
+"open": "Nichts Neues bis 1.12. TechShots (30.11.) meldet die Übernahme des Aktienportfolios von Situational Awareness durch Citadel wie neu; der verlinkte Reuters-Bericht stammt vom 31.07.2026 (per Abruf geprüft): kein Beleg, kein Eintrag."
 },
 {
 "id": "marks",
@@ -244,7 +248,7 @@
 "t": "CNBC: KI ist das am wenigsten Vorhersehbare seiner Laufbahn; er spielt das Thema auf die sicherere Art."
 }
 ],
-"open": "Nichts Neues seit dem Memo vom 11.11. (s14). Zu r14-08: Bloomberg TV stellte das Video am 2.11. um 07:13 UTC ein, der Bericht erschien am 1.11. um 22:04 Uhr New York; das spricht für das asiatische Montagsprogramm, der Tag in New York bleibt offen."
+"open": "Kein neues Memo und kein neuer Auftritt bis 1.12. (Oaktree-Seite und Podcast-Feed zeigen »A Layman Thinks About AI« vom 11.11. als jüngsten Stand)."
 },
 {
 "id": "gundlach",
@@ -277,7 +281,7 @@
 "t": "X: Ein Investment-Grade-Rating für Anleihen von Anthropic wäre absurd."
 }
 ],
-"open": "Kein X-Beitrag nach dem 25.11. (r13-04). Am 20.11. gab es einen zweiten Beitrag (Dow Jones und S&P 500 seit Jahresbeginn hinter Schatzwechseln; gleicher Tag wie r6-06, nur hier). Nächster Webcast »Gundlach Unlocked« am 8.12., 22:15 MEZ (im Kalender)."
+"open": "Keine neue Äußerung bis 1.12. gefunden; nächster Termin ist der Webcast am 8.12., 22:15 MEZ."
 },
 {
 "id": "tudorjones",
@@ -287,7 +291,7 @@
 "Robin-Hood-Konferenz",
 "13F Tudor"
 ],
-"open": "Keine neue Aussage seit dem CNBC-Interview vom 13.10. Aus den 13F-Nachberichten (24/7 Wall St., CEOWorld, 25. bis 27.11.): beim Bitcoin-ETF IBIT Calls auf 858.000 Stück und Puts auf 625.000 Stück, dazu eine Kleinstposition im BITO; beim Nasdaq-100-ETF netto rund 580 Mio. $ Put-Überhang. Optionen ohne eindeutige Richtung: kein Eintrag. Nvidia, Meta und TSMC weiter nur über aktiencheck.de.",
+"open": "Keine neue Aussage bis 1.12.; nur 13F-Nachberichte zum Bitcoin-ETF (1.363.567 Stück IBIT, 64,6 Mio. $; The Motley Fool, CEOWORLD, Crypto Briefing).",
 "th": [
 {
 "d": "2026-11-16",
@@ -307,7 +311,7 @@
 "Aktionärsbrief im Februar, Hauptversammlung im Mai",
 "Quartalsbericht: Cash-Bestand und Rückkäufe"
 ],
-"open": "Keine Aussage seit dem CNBC-Interview vom 2.9.; Berichte bis 29.11. verwerten 13F und Rückkäufe des 3. Quartals. Käufe seit dem 1.10. (Sirius XM, Lennar, Bending Spoons) weiter ohne Handelstag."
+"open": "Nur Nachberichte zur 13F-Meldung (Motley Fool, Beinsure, 29.11.): Käufe im dritten Quartal für knapp 2,4 Mrd. $ (Lennar 13,2 Mio. Stück, Delta 7,1 Mio., Bending Spoons 20,7 Mio., Macy's 191.000); Lennar-Käufe auch Anfang Oktober, Bending Spoons im Oktober um 330 Mio. $ aufgestockt, weiter ohne Handelstag. Keine eigene Äußerung."
 },
 {
 "id": "einhorn",
@@ -317,7 +321,7 @@
 "13F Greenlight",
 "Sohn- und Robin-Hood-Konferenz"
 ],
-"open": "Nicht eingetragen: Auftritt bei »Invest For Kids 2026« in Chicago (HedgeFundAlpha, 8.11.; Tag der Konferenz offen): Der Nutzen der KI lande bei den Anwendern; Ideen sind Century Aluminum, Canal+ und Core Natural Resources. Brief zum 4. Quartal und Partner-Dinner am 19.1.2027. Die Telefonkonferenz von Greenlight Re vom 3.11. ist jetzt nach dem Transkript eingetragen (r14-06). Die Angaben zu Teva widersprechen sich weiter (verkauft, −37 % oder Neukauf), deshalb kein Eintrag; Versant Media (+18 % laut TIKR) nur hier.",
+"open": "Tag von »Invest For Kids 2026« geklärt: Mittwoch, 28.10.2026, Harris Theater in Chicago, 13:00 bis 16:30 Uhr Ortszeit (Seite des Veranstalters, HedgeFundAlpha). Inhalt laut HedgeFundAlpha (8.11.): Der Nutzen der KI lande bei den Anwendern; Wertinvestoren seien meist gefeuert oder im Ruhestand; Europa sei weniger vom passiven Anlegen geprägt. Nichts Neues seit dem 3.11.; Insider Monkey über Yahoo (30.11.) wertet die 13F-Meldung aus (Acadia Healthcare, 121 Mio. $).",
 "th": [
 {
 "d": "2026-11-03",
@@ -346,7 +350,7 @@
 "t": "13F zum 30.9.: AMD fast vollständig verkauft, Microsoft auf gut 1 Mrd. Dollar aufgestockt."
 }
 ],
-"open": "Weiter keine datierte Marktaussage aus 2026 (Suche am 30.11.). Aus der 13F-Auswertung von CEOWORLD (30.11.) nachgetragen: Oracle −92,6 %, TSMC −65,4 % (Einzelquelle). Bei Microsoft stehen neben 2,06 Mio. Aktien Puts auf 216.800 und Calls auf 212.700 Stück; größte Zeilen sind Optionen auf den S&P-500-ETF (Richtung offen, kein Eintrag)."
+"open": "Weiter keine datierte Aussage; 24/7 Wall St. über Yahoo (29.11.) und CEOWORLD (30.11.) werten die 13F-Meldung aus: Microsoft 2.055.578 Stück (1.054,3 Mio. $, 1,66 % der Long-Positionen von 63,48 Mrd. $), Intel +200,7 % auf 731,9 Mio. $, Celestica neu mit 681,8 Mio. $, AT&T +438 %; Puts auf 216.800 und Calls auf 212.700 Microsoft-Aktien nennen jetzt zwei Quellen."
 },
 {
 "id": "chanos",
@@ -356,8 +360,12 @@
 "Podcasts und Interviews",
 "TIKR-Blog und Yahoo Finance geben seine X-Beiträge laufend wieder"
 ],
-"open": "Nachgetragen ist der X-Beitrag vom 21.11. (r15-08). Am 25.11. antwortete er in der Diskussion von r14-05, Teslas freier Cashflow (rund 3,2 Mrd. $ in zwölf Monaten) decke etwa einen Monat des Mittelabflusses von SpaceX im Jahr 2027 (gleicher Tag, nur hier). Nach dem 25.11. kein X-Beitrag gefunden (Profilseite aus dem Zwischenspeicher). Der Beitrag vom 23.11. nennt keinen Wert und steht nur hier.",
+"open": "X-Antwort vom 29.11. zu IREN eingetragen (r16-14); Wortlaut aus TIKR, die Status-Seite selbst ist nicht abgerufen.",
 "th": [
+{
+"d": "2026-11-29",
+"t": "X zu IREN: Die hohen Vertragspreise je Megawatt tauchten nie in Abschlüssen oder im kurzfristigen Ausblick auf."
+},
 {
 "d": "2026-11-25",
 "t": "X: Fusion von Tesla und SpaceX sei die am deutlichsten angekündigte der Finanzgeschichte; Privatanleger verstünden den Aktientausch nicht."
@@ -373,10 +381,6 @@
 {
 "d": "2026-11-20",
 "t": "X: Eine Fusion mit Tesla würde das Wachstum von SpaceX um über 60 % drücken; keine Synergien."
-},
-{
-"d": "2026-11-20",
-"t": "Fragt, wann SpaceX seine irdischen Rechenzentren abschreibt, wenn der Orbit billiger sein soll."
 }
 ]
 },
@@ -389,6 +393,10 @@
 "Fundstrat-Notizen über die Presse"
 ],
 "th": [
+{
+"d": "2026-11-30",
+"t": "Jahresausblick: S&P 500 bei 8.900 Punkten Ende 2027; beste Chance auf ein zweistelliges Plus seit 2023, Technologie soll führen."
+},
 {
 "d": "2026-11-27",
 "t": "CNBC »Power Lunch«: womöglich bester Einstieg seit 18 Monaten; Schlagzeilen um KI, China und Nvidia seien Lärm."
@@ -404,13 +412,9 @@
 {
 "d": "2026-11-24",
 "t": "Vergleich mit 2018 trägt nur zum Teil: Heute stehe ein Angebotsschock gegen starke KI-Nachfrage; weniger Abwärtsrisiko bis Jahresende, auf den VIX achten."
-},
-{
-"d": "2026-11-23",
-"t": "Macro Minute: Huangs Wiedereinsetzung sei ein positiver fundamentaler Wendepunkt; die Summe der wahrgenommenen Risiken hatte den KI-Handel ins Wanken gebracht."
 }
 ],
-"open": "Ausblick 2027 als Webinar am 30.11., 21:00 MEZ (im Kalender): Ziel für den S&P 500 nachziehen. Der X-Beitrag »vom 28.11.« steht bei zwei Zweitquellen ohne Wortlaut und Status-ID und kann vom 27.11. New Yorker Zeit stammen (Tag von r14-03): kein Eintrag. Die Bitmine-Wochenmeldung vom 30.11. steht aus."
+"open": "Lee räumt am 30.11. ein, die Bereitschaft der Fed zu hohen Zinsen, die Zweifel am KI-Gewinnwachstum und das Tempo des Ausverkaufs unterschätzt zu haben; Doug Kass hatte ihm die Prognose von 8.000 Punkten bis Ende November vorgehalten (Benzinga). Bei CNBC: Nvidia folge dem Kursmuster von Cisco in den 1990er-Jahren; die Wende von Nasdaq und Bitcoin komme zur selben Zeit (Stocktwits). Die Bitmine-Wochenmeldung wurde nicht gefunden."
 },
 {
 "id": "ives",
@@ -421,6 +425,10 @@
 "Research-Notizen über die Presse"
 ],
 "th": [
+{
+"d": "2026-11-30",
+"t": "Erststudie zu Anthropic: Outperform, Kursziel 120 $; erste reine Wette auf den Preis von Intelligenz am öffentlichen Markt."
+},
 {
 "d": "2026-11-29",
 "t": "X: Die Woche sei ein weiterer Moment der Wahrheit für Tech; Huangs Auftritte in Washington seien ein Schritt nach vorn, weil sie Antworten zu Megaspeed und China bringen."
@@ -436,13 +444,9 @@
 {
 "d": "2026-11-25",
 "t": "Yahoo Finance und Bloomberg: Rückgang von Nvidia ist eine Wachstumsangst, kein Nachfrageproblem; Nachfrage übersteige das Angebot um das Acht- bis Zehnfache."
-},
-{
-"d": "2026-11-24",
-"t": "Hebt das Nvidia-Kursziel von 225 auf 250 $, Bull-Case 300 $; Huang sei rund eine Billion Dollar wert, die China-Schlupflöcher und die Anhörungen im Kongress verhinderten vorerst mehr."
 }
 ],
-"open": "X-Beiträge vom 29.11. eingetragen (r15-02); am selben Tag zitiert ihn CNBC mit dem Satz, die Vorgänge um Huang bündelten die Nervosität des Marktes. Der Bloomberg-Clip »Huang Is Worth Up to $10 Trillion« (TradePoint, 28.11.) ist vermutlich das Gespräch vom 25.11. (r11-13). Nächste Äußerungen rund um den 1. und 3.12."
+"open": "Erststudie zu Anthropic am 30.11. eingetragen (Outperform, 120 $; Zeithorizont offen: Benzinga ohne Angabe, Traders Union und IT之家 »bis Jahresende«). Fortune, Yahoo Finance, Invezz und AFP (29. und 30.11.) verwerten die X-Beiträge vom 27. und 29.11. (r13-06, r15-02). Benzinga nennt außerdem eine Einschätzung zur Tesla-Übernahme durch SpaceX (»21 % Aufschlag möglich«), nur als Überschrift und ohne Tag."
 },
 {
 "id": "wilson",
@@ -453,6 +457,10 @@
 "Jahresausblick im November"
 ],
 "th": [
+{
+"d": "2026-11-30",
+"t": "Wochennotiz: Korrektur seit Juni beendet, nächste Etappe des Bullenmarkts; Zykliker und einzelne KI-Werte wie Broadcom und Alphabet aufstocken."
+},
 {
 "d": "2026-11-23",
 "t": "Nennt den Kursrutsch die große Kaufgelegenheit; taktisch so optimistisch wie seit Anfang April nicht."
@@ -466,7 +474,7 @@
 "t": "Korrektur ist Kaufgelegenheit; S&P 500 bei 8.700 in zwölf Monaten."
 }
 ],
-"open": "Keine neue Aussage seit der Wochennotiz vom 23.11. (r9-13); die Notiz für den 30.11. war am Morgen noch nicht auffindbar, im Podcast »Thoughts on the Market« zuletzt am 18.11."
+"open": "Wochennotiz vom 30.11. eingetragen (r16-11). Das 12-Monats-Ziel von 8.700 ist für den 30.11. nicht belegt; ein möglicher Meinungswechsel bei Halbleitern (seit Juni vorsichtig) ist nicht als Wechsel gesetzt, die Kaufliste stammt aus Zweitberichten."
 },
 {
 "id": "hartnett",
@@ -493,7 +501,7 @@
 "t": "Risk-off, bis Öl unter 70 Dollar und die zehnjährige Rendite unter 4,5 % liegen."
 }
 ],
-"open": "Ausblick 2027 (r11-03): Der Titel »Breadth, Bubble or Bust« ist jetzt mehrfach genannt (Wallstreetcn, Substack von Stephen Innes), der Veröffentlichungstag fehlt weiter. Zur Zinsprognose der Bank widersprechen sich Wallstreetcn (drei Erhöhungen 2027) und TheStreet (Endsatz 4,25 bis 4,50 %). Die Gewinnschätzung 2027 ist geklärt (+14 %). Nächste Flow Show laut Wallstreetcn am 3.12."
+"open": "Der Jahresausblick »Breadth, Bubble or Bust« erschien am Montag, 23.11. (MarketWatch über Morningstar, 24.11.: »year-ahead outlook published Monday«, Hauptautor Hartnett). r11-03 führt den 24.11. nach TipRanks: Datum prüfen. Inhalt laut MarketWatch: 38 Zinserhöhungen weltweit bis Juni, danach 21 Senkungen im zweiten Halbjahr; 8.888 nur mit politischem Kompromiss; KI-Investitionen 2027 rund 1,3 Bio. $ bei −283 Mrd. $ freiem Cashflow. Laut Wallstreetcn (über TechFlow) ist 7.777 Hartnetts eigenes Lager. Ein Blog (romanornr.io, 28.11.) nennt darunter drei Fed-Erhöhungen: nur Spur. Im Fenster 28.11. bis 1.12. nichts Neues, nächste Flow Show am 3.12."
 },
 {
 "id": "elerian",
@@ -505,6 +513,10 @@
 "CNBC"
 ],
 "th": [
+{
+"d": "2026-11-30",
+"t": "FT-Gastbeitrag (laut Business Insider): 2027 werde ein Jahr des Ausbruchs, im Guten oder im Schlechten; Risiken sind unter anderem Rezession und ein Finanzunfall rund um KI."
+},
 {
 "d": "2026-11-28",
 "t": "Wochenrückblick: Aktienmarkt ohne festen Bewertungsanker; die Fed-Erhöhung am 9.12. sei voll eingepreist, nur eine große Enttäuschung am Arbeitsmarkt könne das ändern."
@@ -520,13 +532,9 @@
 {
 "d": "2026-11-24",
 "t": "Warnsignale der Vorwoche reichten weit über Nvidia hinaus; offen sei, ob schlechte Markttechnik zu schlechten Fundamentaldaten wird. Anthropic unter Ausgabepreis, Verlauf wie SpaceX im Zeitraffer."
-},
-{
-"d": "2026-11-23",
-"t": "Fed-Erhöhung am 9.12. kaum vermeidbar, 50 Basispunkte wären unklug; nach Dezember sei das Bild komplizierter."
 }
 ],
-"open": "Nichts Neues nach r14-01. X am 28.11.: Weiterleitung eines WSJ-Artikels (Amerikaner so stark in Aktien wie nie). Ein Beitrag zu Frankreichs Rezession (um den 27.11.) steht nur bei Traders Union. Gespräch mit Mario Nawfal weiter nur als Titel; der Volltext des Handelsblatt-Interviews (r12-10) liegt hinter der Bezahlschranke."
+"open": "Mario Nawfal stellt am 29.11. Ausschnitte des Gesprächs ein (Aufnahme laut Bestand 28.11.): Anleger seien darauf konditioniert, jeden Rücksetzer zu kaufen; El-Erian hält Bargeld für Widerstandskraft und schnelle Zukäufe. TIKR (30.11.) gibt seine X-Beiträge vom 23. und 24.11. zu Anthropic im Wortlaut wieder (Kursverlauf wie SpaceX nach dem Börsengang, nur im Zeitraffer; am 24.11. unter Ausgabepreis)."
 },
 {
 "id": "dimon",
@@ -536,7 +544,7 @@
 "Quartalscalls",
 "Interviews bei Bloomberg, BBC und Fox"
 ],
-"open": "Kein neues datiertes Zitat bis 28.11.; das Wall Street Journal (25.11.) berichtet, Dimon wolle sich gegen die britische Bankenabgabe wehren (Fortsetzung von r6-18, nur Überschrift und Anriss lesbar).",
+"open": "Kein neues datiertes Zitat seit dem 28.11. TechShots listet am 30.11. mehrere ältere Berichte der Times of India unter neuem Datum (bekanntes Muster, kein Beleg); Yahoo Finance (27.11.) verwertet die Telefonkonferenz zum dritten Quartal (KI-Agenten und Haftung).",
 "th": [
 {
 "d": "2026-11-19",
@@ -555,7 +563,7 @@
 "X @elonmusk",
 "Earnings Calls von Tesla und SpaceX"
 ],
-"open": "Am 29.11. meldet er auf X, Colossus 2 werde an das Netz der Tennessee Valley Authority angeschlossen und erhalte fast ein Gigawatt zusätzliche Leistung (Betriebsmeldung, nur über eine Archivseite; kein Eintrag). SpaceX weist einen Bericht zurück, Iran habe Starlink gegen US-Truppen genutzt (CNBC). Zur Fusion von Tesla und SpaceX weiter keine eigene Aussage seit r14-04.",
+"open": "Keine eigene Marktaussage seit dem 28.11. (r14-04). Der Beitrag zum Anschluss von Colossus 2 an das Netz der TVA ist jetzt an der Status-Seite belegt (29.11., 18:32 UTC, Status-ID 2127108500866126131): Betriebsmeldung, kein Eintrag. Das Wall Street Journal berichtet am 29.11., SpaceX und Tesla stünden kurz vor einer Fusion per Aktientausch (zusammen rund 3,4 bis 3,5 Bio. $; Musk ist von den Verhandlungen ausgenommen); keine Äußerung von Musk dazu. Ein Zitat, SpaceX stehe bei digitaler Superintelligenz noch nicht auf dem Podest, steht nur in einer Chronik Dritter auf X und ohne Tag.",
 "th": [
 {
 "d": "2026-11-28",
@@ -588,6 +596,10 @@
 ],
 "th": [
 {
+"d": "2026-11-30",
+"t": "Strategy kauft 1.195 BTC zu Ø 59.842 $ (Woche bis 29.11.), Bestand 852.500 BTC zu Ø 75.424 $; Rückkauf von Vorzugsaktien für 227,1 Mio. $."
+},
+{
 "d": "2026-11-29",
 "t": "X: »The dots add up« zur Kaufübersicht von Strategy, ein Hinweis auf eine weitere Kaufmeldung am 30.11."
 },
@@ -602,13 +614,9 @@
 {
 "d": "2026-11-23",
 "t": "»Wir brauchen keine Rettung«: Kreditpapiere um 2,9 Mrd. $ verringert, Dividendenlast um 353 Mio. $ im Jahr gesenkt, Dollar-Mittel für 3,4 Jahre (X, 23.11.; gleicher Anlass wie die Wochenmeldung)."
-},
-{
-"d": "2026-11-23",
-"t": "Strategy kauft 457 BTC zu Ø 64.898 Dollar; der größere Teil des Geldes fließt in den Rückkauf von STRC."
 }
 ],
-"open": "Hinweis vom 29.11. eingetragen (r15-03, »The dots add up«). Die Wochenmeldung (8-K) vom 30.11. lag um 06:30 UTC noch nicht vor und gehört in den nächsten Lauf, ebenso der Vollzug des MSCI-Ausschlusses. Strategy beziffert den Bestand der MSCI-Indexfonds auf rund 13 Mio. Aktien (3,1 %); die Schätzung von J.P. Morgan (2,8 Mrd. $) stammt vom November 2025."
+"open": "Wochenmeldung vom 30.11. eingetragen: 1.195 BTC zu Ø 59.842 $, Bestand 852.500 BTC zu Ø 75.424 $; fünfter Wochenkauf in Folge, größter seit dem 28.9. (bitcointreasuries.net). Auf X ergänzt er (30.11., 08:03 Uhr New York), die Geschäfte der Woche hätten die Nettoreserve um 27 Mio. $ und die Bitcoin je Aktie um 23 Satoshi erhöht. Der MSCI-Ausschluss wird zum Handelsschluss am 30.11. vollzogen (wirksam 1.12.); Kursreaktion von MSTR nach dem Schluss noch offen."
 },
 {
 "id": "warsh",
@@ -618,7 +626,7 @@
 "Reden und Anhörungen im Kongress",
 "Sitzungsprotokolle, drei Wochen später"
 ],
-"open": "Keine Äußerung seit der Rede vom 16.11.; Schweigephase vom 28.11. bis 10.12., nächste Äußerung in der Pressekonferenz am 9.12.",
+"open": "Schweigephase der Fed vom 28.11. bis 10.12. bestätigt (The National, 29.11.; Kalender der Atlanta Fed laut Econ Data Tools); keine Äußerung. Nächster Termin: Pressekonferenz am 9.12.",
 "th": [
 {
 "d": "2026-11-16",
@@ -636,6 +644,10 @@
 ],
 "th": [
 {
+"d": "2026-11-30",
+"t": "QuickTakes: VIX über 35 am 20.11. als Gegenindikator (im Jahr danach im Schnitt +17,7 % seit 1990); Ziele unverändert 7.500 und 8.500 bis 9.000."
+},
+{
 "d": "2026-11-29",
 "t": "QuickTakes: erwartet beim Arbeitsmarktbericht am 4.12. eine Überraschung nach oben; Grundstoffe, Industrie, Gesundheit und Energie übergewichtet, Basiskonsum untergewichtet."
 },
@@ -650,13 +662,9 @@
 {
 "d": "2026-11-24",
 "t": "CNBC-TV18: Der KI-Handel lebe, hinke aber; das Tief der Korrektur sei wohl am 20.11. erreicht, eine V-förmige Erholung bis Jahresende erwartet er nicht."
-},
-{
-"d": "2026-11-24",
-"t": "QuickTakes: Huangs Rückkehr mildert die finanziellen Engpässe des KI-Ausbaus, die politischen Hürden könnten wachsen."
 }
 ],
-"open": "QuickTakes vom 29.11. eingetragen (r15-01). Berichtigung: Das Bloomberg-Gespräch (Finanz- und Gesundheitswerte als KI-Gewinner) führt Grafa mit dem 25.11., nicht dem 27.11.; gleicher Tag wie r11-11, weiter nur Videobeschreibung. Nächstes Morning Briefing am 30.11."
+"open": "Neben dem Eintrag vom 30.11.: Investing.com druckt am 30.11. den »Global Markets Call: New Highs for Globalization« (Welthandelsvolumen und Industrieproduktion im September auf Rekord) und den Wochenausblick vom 29.11. nach (Zweitverwertung, r15-01)."
 },
 {
 "id": "laffont",
@@ -955,7 +963,7 @@
 "t": "Anthropics Fokus auf Sicherheit und Vertrauen für Unternehmenskunden nennt er genial."
 }
 ],
-"open": "Kein neuer Anlass seit The Hill TV am 23.11. (r11-19). Geklärt: »The bank of NVIDIA is closed« ist ein X-Beitrag mit Videoclip vom 21.11. (Status-ID, Benzinga), vermutlich aus dem Auftritt bei NewsNation (w4-oleary-0); kein eigener Eintrag."
+"open": "X-Beitrag vom 27.11. (laut Benzinga vom 28.11.): KI stehe im zweiten Inning, die Demokraten sollten auf Rechenzentren und Energie setzen, er folge als Investor dem Geld; Clip aus einem älteren Auftritt bei »Piers Morgan Uncensored«. Am 25.11. stellte er einen CNN-Clip ein, in dem er einräumt, sich bei Trumps Eingreifen zugunsten von Huang geirrt zu haben (IBTimes Australia, 27.11.). TheStreet (29.11.) verwertet den Auftritt bei The Hill vom 23.11. (Sammelkarten, Clarity Act 2027)."
 },
 {
 "id": "stephan",
@@ -980,7 +988,7 @@
 "t": "Hauskauf könnte trotz Hypothekenzinsen um 7,4 % wieder lohnen: deutlich mehr Verkäufer als Käufer."
 }
 ],
-"open": "Keine neue Ausgabe seit dem 23.11. (r11-20); die Montagsausgabe vom 30.11. stand am Morgen aus."
+"open": "Keine neue Ausgabe: Das Substack-Archiv zeigt am 1.12. weiter den 23.11. als jüngsten Beitrag (r11-20); die Montagsausgabe vom 30.11. ist ausgeblieben."
 },
 {
 "id": "cramer",
@@ -991,6 +999,10 @@
 "sum": "Moderator von »Mad Money«; kommentiert werktäglich Einzelwerte und den KI-Handel vor großem Privatanleger-Publikum.",
 "fokus": "Nvidia, KI-Handel, Einzelaktien",
 "th": [
+{
+"d": "2026-11-30",
+"t": "»Mad Money« (laut Benzinga): Anthropic, nicht Nvidia, sei der Schlüssel zum Markt; die Nachfrage nach Rechenleistung sei unersättlich."
+},
 {
 "d": "2026-11-25",
 "t": "X (08:36 Uhr New York, nicht gelöscht): vermutet hinter der KI-Schwäche den Rechenzentrumskomplex in Portsmouth, Ohio (Nvidia, SoftBank, OpenAI); Vermutung in Frageform, kein eigener Eintrag."
@@ -1006,13 +1018,9 @@
 {
 "d": "2026-11-24",
 "t": "Morning Meeting: Zeit, zurückgehaltenes Geld anzulegen; S&P-Oszillator −8,75 %, AMD eine Kaufgelegenheit, Nvidia im Club weiter Halten."
-},
-{
-"d": "2026-11-24",
-"t": "Auf X: Anthropic müsse steigen, sonst komme OpenAI nicht an die Börse; ohne große Käufer sei die Aktie der stille Killer des Marktes."
 }
 ],
-"open": "Für den 26. bis 28.11. keine eigene Marktaussage gefunden. Berichtigung: Der X-Beitrag vom 25.11., 08:36 Uhr New York (Portsmouth, Ohio), ist nicht gelöscht; die Status-Seite war am 29.11. abrufbar. Er bleibt ohne Eintrag, weil er eine Vermutung in Frageform ist und am selben Tag die »Mad Money«-Folge (r13-09) folgte."
+"open": "»Mad Money« vom 30.11. eingetragen (Anthropic als Schlüssel zum Markt, laut Benzinga). Am selben Tag im Morning Meeting des Investing Club: Nvidia könne trotz der Anhörungen von Huang steigen, dazu eine Transportaktie und Folgewirkungen der Anthropic-Erholung (nur Überschriften); auf X »Celebration for ANT tonight!«. Die Sonntagskolumne vom 29.11. nennt die Rally vom Freitag einen Wendepunkt (nur Überschrift, Bezahlschranke)."
 },
 {
 "id": "chamath",
@@ -1045,7 +1053,7 @@
 "t": "All-In: Huang sei herausragend, seine Rückkehr zu Nvidia aber ein Governance-Risiko; erwartet neun bis zehn vertikal integrierte KI-Großkonzerne."
 }
 ],
-"open": "Am 28.11. Weiterleitung eines Beitrags von Social Capital zur Rekordverschuldung der US-Haushalte (19,1 Bio. $), ohne eigene Aussage. Zum Bitcoin-Aufsatz vom 27.11. (r13-08) widersprechen K33 Research und ein Community-Hinweis auf X. Keine neue Hauptfolge von »All-In«. Goldman »Exchanges«: Aufnahmetag weiter offen (w8-chamath-2461)."
+"open": "Kein neuer Marktbeitrag seit dem Bitcoin-Aufsatz vom 27.11. (r13-08). Am 30.11. (17:22 UTC) kommentiert er auf X eine Statistik, 9 % der Erwachsenen in den USA seien Millionäre (keine Marktaussage). Keine neue Hauptfolge von »All-In« seit dem 20.11.; am 24.11. erschien ein Gespräch von Jason Calacanis mit dem Chef von CrowdStrike."
 },
 {
 "id": "schiff",
@@ -1127,6 +1135,10 @@
 "fokus": "US-Aktien, Fed, Inflation",
 "th": [
 {
+"d": "2026-11-30",
+"t": "Wochenkommentar: Konjunkturbild besser als die Stimmung; 25 Basispunkte im Dezember wahrscheinlich, kein schärferer Straffungszyklus."
+},
+{
 "d": "2026-11-23",
 "t": "Glaubt nicht an 50 Basispunkte im Dezember; erwartet einen Jahresschluss über dem Stand vom 20.11."
 },
@@ -1135,7 +1147,7 @@
 "t": "Eine Anpassung der überhöhten Erwartungen ist unvermeidlich."
 }
 ],
-"open": "Der Wochenkommentar vom 30.11. stand am Morgen noch aus; jüngste Ausgabe ist die vom 23.11. (r9-14). Der Wharton-Podcast vom 27.11. ist nur als Beschreibung belegt."
+"open": "Wochenkommentar vom 30.11. eingetragen (r16-09); gelesen sind nur die Kernaussagen zu Konjunktur und Fed, Aussagen zu KI-Werten und zum Arbeitsmarkt nachziehen."
 },
 {
 "id": "loeb",
@@ -1157,7 +1169,7 @@
 "X (@mcuban)",
 "Podcasts und CNBC-Interviews"
 ],
-"open": "Die New York Times bringt am 29.11. ein Interview (»I Am Not a Doomer«: Gesundheitskosten, KI, Texas), lesbar ist nur die Überschrift; bei besserem Zugang auf Marktaussagen prüfen. Sonst weiter keine neue datierte Aussage.",
+"open": "Das Interview der New York Times vom 29.11. (»I Am Not a Doomer«, gekürzt, Gesprächstag nicht genannt) ist über einen Zweitabdruck lesbar: Gesundheitskosten, KI für Gründer, Politik in Texas; zu Huangs Rückkehr sagt er nur, Nvidias Chips seien gut, das sei alles, was ihn interessiere. Keine Marktaussage, kein Eintrag. FinanceBuzz (27.11.) verwertet »The Diary of a CEO« von Ende Oktober (r5-08).",
 "th": [
 {
 "d": "2026-10-28",
@@ -1333,6 +1345,10 @@
 ],
 "th": [
 {
+"d": "2026-11-30",
+"t": "Mitteilung: nationale Sicherheit und technologische Führung der USA seien Kernprioritäten; Nvidia weitet Exportkontrollen aus (Fleet Intelligence, Chief Compliance Officer)."
+},
+{
 "d": "2026-11-24",
 "t": "Entschuldigt sich vor der Belegschaft für Verstöße gegen den Verhaltenskodex, ist nach eigenen Worten in Therapie und weist zurück, wegen Trump zurückgekehrt zu sein."
 },
@@ -1341,7 +1357,7 @@
 "t": "Übernimmt die Führung wieder und unterstützt die laufende Untersuchung des unabhängigen Ausschusses."
 }
 ],
-"open": "Keine eigene Äußerung seit dem 24.11. (r10-01); Nvidia ließ Anfragen zum Bloomberg-Bericht über Blackwell-Systeme in Schanghai unbeantwortet. Befragung im Repräsentantenhaus am 1.12. (nicht öffentlich) und Anhörung im Bankenausschuss des Senats am 3.12., 16:00 MEZ: Wortlaut nachziehen. Ergebnis der Ausschuss-Untersuchung, SEC-Prüfung, 10-Q."
+"open": "Mitteilung vom 30.11. eingetragen (r16-07). Befragung im Repräsentantenhaus am 1.12., 15:00 MEZ (nicht öffentlich) und Anhörung im Bankenausschuss des Senats am 3.12., 16:00 MEZ: Wortlaut nachziehen; laut CNBC könnte er der GTC-Keynote fernbleiben (nur Spur). Ergebnis der Ausschuss-Untersuchung, SEC-Prüfung, 10-Q."
 },
 {
 "id": "karniol",
@@ -1362,6 +1378,10 @@
 ],
 "th": [
 {
+"d": "2026-11-30",
+"t": "Aufsatz (laut Zweitberichten): Vortraining des nächsten Modells mindestens sechs Wochen später; Vorschlag für ein KI-Gesetz mit Wartezeiten und Tempogrenze."
+},
+{
 "d": "2026-11-20",
 "t": "Verkauft im Rahmen des Börsengangs 3,38 Mio. Aktien zu 83 $ an die Konsortialbanken (Form 4 vom 23.11.)."
 },
@@ -1370,7 +1390,7 @@
 "t": "Strebt ein Investment-Grade-Rating an und will später auch Schulden als Finanzierung nutzen (CNBC)."
 }
 ],
-"open": "Erste Quartalszahlen als börsennotiertes Unternehmen; Kreditrating; Haltefristen ab 15.12.; weitere Form-4-Meldungen."
+"open": "Aufsatz vom 30.11. nur über Zweitberichte belegt (r16-08); Primärtext auf darioamodei.com nachziehen (dort am 1.12. nur Teil 1 sichtbar). Erste Quartalszahlen als börsennotiertes Unternehmen; Kreditrating; Haltefristen ab 15.12.; weitere Form-4-Meldungen."
 },
 {
 "id": "ueda",

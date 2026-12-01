@@ -19,6 +19,17 @@ for k, (n, u) in SRC.items():
     if u in URLS: print('Hinweis: URL schon unter', URLS[u], 'vorhanden:', k)
     desk['sources'][k] = {'n': n, 'u': u}
 
+# ---- Fork-Ergebnisse (seit Lauf 16): Einträge direkt aus out/fork_<X>.json greifen statt abtippen; Abweichungen ausdrücklich überschreiben
+# FK = {x: json.load(open(S + '/out/fork_%s.json' % x, encoding='utf-8')) for x in 'ABC'}
+def fe(FK, x, p, d):  # genau ein Eintrag des Forks x für Kopf p am Tag d
+    r = [e for e in FK[x]['entries'] if e['p'] == p and e['d'] == d]; assert len(r) == 1, (x, p, d); return r[0]
+def pick(e, **kw):  # Felder übernehmen; a, t, lv, src usw. per kw ersetzen (a auf belegte Werte kürzen)
+    o = {k: e[k] for k in ('d', 'k', 's', 'a', 'th', 'st', 'ar', 't')}
+    if e.get('lv'): o['lv'] = e['lv']
+    if e.get('da'): o['da'] = 1
+    o.update(kw); return o
+# Zählungen (STAT) erst nach dem ersten Lauf des Skripts als Zusicherung eintragen: ersetzte Ereignisse zählen nicht als neu
+
 # ---- Aussagen: Felder wie statements.json, ohne sw
 NEW = []
 for n in NEW:

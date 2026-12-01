@@ -2229,5 +2229,203 @@
 "det": "−65,4 %",
 "sec": "semis",
 "src": "ceo_cohen3011"
+},
+{
+"p": "saylor",
+"tk": "BTC",
+"nm": "Bitcoin",
+"ac": "plus",
+"det": "Woche bis 29.11.: 1.195 BTC zu Ø 59.842 $ (71,5 Mio. $); Bestand 852.500 BTC, Ø-Einstand 75.424 $",
+"sec": "krypto",
+"per": "8-K-Meldungen Nov. 2026",
+"d": "2026-11-29",
+"src": "sec_mstr3011"
+},
+{
+"p": "burry",
+"tk": "AAPL",
+"nm": "Apple",
+"ac": "short",
+"det": "leer verkauft am 25. oder 27.11. (Tag je Wert nicht genannt); dazu Puts weit aus dem Geld mit Verfall im Sommer 2027; Platz 12 seiner zwölf »Generäle«",
+"sec": "mega",
+"per": "Substack 30.11.2026 (Handel am 25. und 27.11.)",
+"d": "2026-11-27",
+"src": "stw_burry3011"
+},
+{
+"p": "burry",
+"tk": "JPM",
+"nm": "JPMorgan Chase",
+"ac": "short",
+"det": "leer verkauft am 25. oder 27.11. (Tag je Wert nicht genannt); Platz 10 der »Generäle«",
+"sec": "fin",
+"per": "Substack 30.11.2026 (Handel am 25. und 27.11.)",
+"d": "2026-11-27",
+"src": "stw_burry3011"
+},
+{
+"p": "burry",
+"tk": "MS",
+"nm": "Morgan Stanley",
+"ac": "short",
+"det": "leer verkauft am 25. oder 27.11. (Tag je Wert nicht genannt); dazu Puts leicht aus dem Geld mit Verfall Anfang 2029; Platz 1 der »Generäle«",
+"sec": "fin",
+"per": "Substack 30.11.2026 (Handel am 25. und 27.11.)",
+"d": "2026-11-27",
+"src": "stw_burry3011"
+},
+{
+"p": "burry",
+"tk": "APO",
+"nm": "Apollo Global Management",
+"ac": "short",
+"det": "leer verkauft am 25. oder 27.11. (Tag je Wert nicht genannt); dazu Puts leicht aus dem Geld mit Verfall Anfang 2029",
+"sec": "fin",
+"per": "Substack 30.11.2026 (Handel am 25. und 27.11.)",
+"d": "2026-11-27",
+"src": "stw_burry3011"
+},
+{
+"p": "burry",
+"tk": "ARES",
+"nm": "Ares Management",
+"ac": "short",
+"det": "leer verkauft am 25. oder 27.11. (Tag je Wert nicht genannt)",
+"sec": "fin",
+"per": "Substack 30.11.2026 (Handel am 25. und 27.11.)",
+"d": "2026-11-27",
+"src": "stw_burry3011"
+},
+{
+"p": "burry",
+"tk": "COST",
+"nm": "Costco",
+"ac": "short",
+"det": "leer verkauft am 25. oder 27.11. (Tag je Wert nicht genannt); Platz 8 der »Generäle«",
+"sec": "cons",
+"per": "Substack 30.11.2026 (Handel am 25. und 27.11.)",
+"d": "2026-11-27",
+"src": "stw_burry3011"
+},
+{
+"p": "burry",
+"tk": "KO",
+"nm": "Coca-Cola",
+"ac": "short",
+"det": "leer verkauft am 25. oder 27.11. (Tag je Wert nicht genannt); Platz 7 der »Generäle«",
+"sec": "cons",
+"per": "Substack 30.11.2026 (Handel am 25. und 27.11.)",
+"d": "2026-11-27",
+"src": "stw_burry3011"
+},
+{
+"p": "burry",
+"tk": "CTAS",
+"nm": "Cintas",
+"ac": "short",
+"det": "leer verkauft am 25. oder 27.11. (Tag je Wert nicht genannt); Platz 6 der »Generäle«",
+"sec": "ind",
+"per": "Substack 30.11.2026 (Handel am 25. und 27.11.)",
+"d": "2026-11-27",
+"src": "stw_burry3011"
+},
+{
+"p": "burry",
+"tk": "GE",
+"nm": "GE Aerospace",
+"ac": "short",
+"det": "leer verkauft am 25. oder 27.11. (Tag je Wert nicht genannt); Platz 9 der »Generäle«",
+"sec": "ind",
+"per": "Substack 30.11.2026 (Handel am 25. und 27.11.)",
+"d": "2026-11-27",
+"src": "stw_burry3011"
+},
+{
+"p": "burry",
+"tk": "WCN",
+"nm": "Waste Connections",
+"ac": "short",
+"det": "leer verkauft am 25. oder 27.11. (Tag je Wert nicht genannt); Platz 2 der »Generäle«",
+"sec": "ind",
+"per": "Substack 30.11.2026 (Handel am 25. und 27.11.)",
+"d": "2026-11-27",
+"src": "stw_burry3011"
+},
+{
+"p": "burry",
+"tk": "ADBE",
+"nm": "Adobe",
+"ac": "plus",
+"det": "volle Position weiter aufgestockt (25. oder 27.11.)",
+"sec": "soft",
+"per": "Substack 30.11.2026 (Handel am 25. und 27.11.)",
+"d": "2026-11-27",
+"src": "stw_burry3011"
+},
+{
+"p": "burry",
+"tk": "LULU",
+"nm": "Lululemon",
+"ac": "plus",
+"det": "volle Position weiter aufgestockt (25. oder 27.11.)",
+"sec": "cons",
+"per": "Substack 30.11.2026 (Handel am 25. und 27.11.)",
+"d": "2026-11-27",
+"src": "stw_burry3011"
+},
+{
+"p": "burry",
+"tk": "MOH",
+"nm": "Molina Healthcare",
+"ac": "plus",
+"det": "volle Position weiter aufgestockt (25. oder 27.11.)",
+"sec": "health",
+"per": "Substack 30.11.2026 (Handel am 25. und 27.11.)",
+"d": "2026-11-27",
+"src": "stw_burry3011"
+},
+{
+"p": "burry",
+"tk": "BBW",
+"nm": "Build-A-Bear Workshop",
+"ac": "plus",
+"det": "volle Position weiter aufgestockt (25. oder 27.11.)",
+"sec": "cons",
+"per": "Substack 30.11.2026 (Handel am 25. und 27.11.)",
+"d": "2026-11-27",
+"src": "stw_burry3011"
+},
+{
+"p": "burry",
+"tk": "ZTS",
+"nm": "Zoetis",
+"ac": "plus",
+"det": "Stammaktien zusätzlich zu den Call-Optionen gekauft (25. oder 27.11.)",
+"sec": "health",
+"per": "Substack 30.11.2026 (Handel am 25. und 27.11.)",
+"d": "2026-11-27",
+"src": "stw_burry3011"
+},
+{
+"p": "burry",
+"tk": "SFM",
+"nm": "Sprouts Farmers Market",
+"ac": "plus",
+"det": "Stammaktien zusätzlich zu den Call-Optionen gekauft (25. oder 27.11.)",
+"sec": "cons",
+"per": "Substack 30.11.2026 (Handel am 25. und 27.11.)",
+"d": "2026-11-27",
+"src": "stw_burry3011"
+},
+{
+"p": "burry",
+"tk": "MELI",
+"nm": "MercadoLibre",
+"ac": "plus",
+"det": "aufgestockt (25. oder 27.11.); in den Kernpunkten von Stocktwits und bei Benzinga genannt",
+"sec": "cons",
+"per": "Substack 30.11.2026 (Handel am 25. und 27.11.)",
+"d": "2026-11-27",
+"src": "stw_burry3011"
 }
 ]

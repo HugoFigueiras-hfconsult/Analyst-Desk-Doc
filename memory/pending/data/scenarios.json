@@ -3,24 +3,24 @@
 "id": "fed-dez",
 "t": "Fed-Entscheid am 9. Dezember",
 "type": "Marktpreis",
-"basis": "CME FedWatch (Fed-Funds-Futures), Stand 27.11. früh, wiedergegeben in einer Analyse bei Investing.com",
-"asOf": "2026-11-27",
+"basis": "CME FedWatch (Fed-Funds-Futures), Stand 30.11., wiedergegeben bei stock-marketdata.com",
+"asOf": "2026-11-30",
 "items": [
 {
 "l": "Erhöhung um 25 Basispunkte",
-"p": 99.2
+"p": 94.1
 },
 {
 "l": "Erhöhung um 50 Basispunkte",
-"p": 0
+"p": 5.9
 },
 {
 "l": "Pause oder Senkung",
-"p": 0.8
+"p": 0
 }
 ],
-"note": "Am 26.11.: 99,5 % zu 0,5 % (Gate News, 16:53 UTC). PredictionMarketsPicks am 27.11.: 98,6 % aus den Futures, 92,5 % bei Kalshi und 93,5 % bei Polymarket für eine Erhöhung; Kalshi sieht 4 % für 50 Basispunkte und 4 % für eine Pause. Für die Sitzung am 27.1. waren zum Schluss vom 25.11. 60,1 % für zwei Schritte eingepreist (24.11.: 67,4 %), für drei Schritte bis zum 17.3. 35,2 % (Investing.com). Schweigephase der Fed vom 28.11. bis 10.12. Kiplinger nennt für den 27.11. 98,9 % (CME FedWatch, ohne Uhrzeit). Am 29.11., 19:00 Uhr New York, unverändert 98,6 % aus den Futures, bei Kalshi 93,5 % und bei Polymarket 94,5 % für 25 Basispunkte (für 50 Basispunkte 2,5 und 3,5 %, für eine Pause 3,5 und 4,5 %; PredictionMarketsPicks).",
-"src": "inv_fed2711",
+"note": "Am 27.11. früh: 99,2 % für 25 Basispunkte, 0,8 % für eine Pause (CME FedWatch laut Investing.com). Frenzy Capital rechnet aus den Futures am 30.11., 10:28 Uhr New York, 96 % für 25 und 4 % für mehr als 25 Basispunkte (Schluss 27.11.: 99 % und 1 % Pause). Für die Sitzung am 27.1. nennt die CME-Tabelle 72,5 % für einen zweiten Schritt (Zielspanne 4,25 bis 4,50 %), El Boletín spricht von rund 70 %; zum Schluss vom 25.11. waren es 60,1 %. Am 30.11. erschien der Chicago PMI (57,4 nach 55,3). Prognosemärkte am 29.11., 19:00 Uhr New York: Kalshi 93,5 %, Polymarket 94,5 % für 25 Basispunkte (PredictionMarketsPicks). Schweigephase der Fed vom 28.11. bis 10.12.",
+"src": "smd_fed3011",
 "st": "fed",
 "aff": [
 "UST10",
@@ -137,10 +137,10 @@
 "t": "S&P 500 erreicht bis Ende 2027 den Median der Reuters-Umfrage von 8.150",
 "type": "Schätzung",
 "basis": "Reuters-Umfrage unter 42 Strategen, Analysten und Portfoliomanagern, 16. bis 24.11.",
-"asOf": "2026-11-27",
+"asOf": "2026-11-30",
 "items": [
 {
-"l": "Nötiger Anstieg vom Schluss 7.297,49 (27.11.): rund 11,7 %"
+"l": "Nötiger Anstieg vom Schluss 7.344,73 (30.11.): rund 11,0 %"
 },
 {
 "l": "Spanne der Bankziele: 7.800 (Bank of America) bis 9.000 (Deutsche Bank)"
@@ -149,7 +149,7 @@
 "l": "Bloomberg-Konsens: 8.471"
 }
 ],
-"note": "Für dieses Szenario liegt keine Wahrscheinlichkeit vor. Die frühere Umfrage unter acht Strategen ergab im Schnitt 8.638. Außerhalb der Spanne: Federated Hermes (18.11.) und Wellington Altus (Thorne, 27.11.) mit 10.000 Punkten; Hartnett (Bank of America) nennt 7.777 Punkte als Basisfall, 6.666 für den Rezessionsfall und 8.888 bei anhaltendem KI-Boom.",
+"note": "Für dieses Szenario liegt keine Wahrscheinlichkeit vor. Die frühere Umfrage unter acht Strategen ergab im Schnitt 8.638. Außerhalb der Spanne: Federated Hermes (18.11.) und Wellington Altus (Thorne, 27.11.) mit 10.000 Punkten; Hartnett (Bank of America) nennt 7.777 Punkte als Basisfall, 6.666 für den Rezessionsfall und 8.888 bei anhaltendem KI-Boom. Fundstrat (Lee) nennt am 30.11. 8.900 Punkte für Ende 2027.",
 "src": "rt_poll2411",
 "st": "spx27",
 "aff": [

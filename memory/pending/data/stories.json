@@ -5,7 +5,7 @@
 "t": "Nvidia: Huang kehrt zurück",
 "kpi": "125,53 $",
 "sub": "−14,0 % am 20.11. · 47,5 % unter Rekordschluss vom 06.10.",
-"sum": "Der Verwaltungsrat hat Jensen Huang am 22.11. einstimmig wieder als Präsident, CEO und Direktor eingesetzt, elf Tage nach dem Rücktritt. Nach dem Kurssprung vom 23.11. (+31,5 % auf 165,05 $) und zwei Verlusttagen schloss die Aktie am 27.11. bei 150,49 $ (+0,8 %): rund 20 % über dem Schluss vom 20.11., aber 37 % unter dem Rekordschluss vom 6.10., und sie blieb am Freitag hinter dem Chipsektor zurück. Neu ist ein Bloomberg-Bericht, nach dem Blackwell-Systeme in einem Rechenzentrum in Schanghai stehen, das mit Alice Huang und Megaspeed verbunden ist; das hält die Frage der Exportkontrollen offen. S&P Global Ratings prüft seit dem 25.11. eine Herabstufung des Ratings AA (CreditWatch negativ), Moody’s lässt Aa1 unverändert. Trump stellt sich weiter hinter Huang, Vizepräsident Vance hält eine Begnadigung für unnötig; im Kongress wächst der Druck aus beiden Parteien. Offen bleiben die Untersuchung des unabhängigen Ausschusses, die SEC-Prüfung der Bilanzierung, die Verfahren zur Exportkontrolle und der Quartalsbericht (10-Q), für den die Frist am 4.12. endet. Diese Woche steht Washington im Mittelpunkt: Am 1.12. befragen drei Ausschüsse des Repräsentantenhauses Huang hinter verschlossenen Türen, am 3.12. sagt er öffentlich vor dem Bankenausschuss des Senats aus (16:00 MEZ), parallel läuft bis 3.12. Nvidias Konferenz GTC in der Hauptstadt; auch Handelsminister Lutnick soll vor dem Ausschuss aussagen, ein Termin ist dort noch nicht angesetzt. Dan Ives wertet die Auftritte als Schritt nach vorn, weil sie Antworten zu Megaspeed und China bringen könnten.",
+"sum": "Der Verwaltungsrat hat Jensen Huang am 22.11. einstimmig wieder als Präsident, CEO und Direktor eingesetzt, elf Tage nach dem Rücktritt. Nach dem Kurssprung vom 23.11. (+31,5 % auf 165,05 $) und zwei Verlusttagen schloss die Aktie am 27.11. bei 150,49 $: rund 20 % über dem Schluss vom 20.11., aber 37 % unter dem Rekordschluss vom 6.10.; im Handelsverlauf des 30.11. blieb sie laut Reuters mit +0,2 % erneut hinter dem Chipsektor zurück. Im Mittelpunkt stehen die Exportkontrollen: Laut Bloomberg stehen Blackwell-Systeme in einem Rechenzentrum in Schanghai, das mit Alice Huang und Megaspeed verbunden ist; der Serverbauer Gigabyte führt die Seriennummern auf Lieferungen an einen Kunden in Malaysia zurück. Das Weiße Haus kündigt für den Fall einer Bestätigung schärfere Kontrollen an (Hassett, 29.11.), Nvidia selbst hat am 30.11. seine Programme ausgeweitet: Pflicht zum Prüfwerkzeug Fleet Intelligence für Neocloud-Anbieter außerhalb der USA, ein Chief Compliance Officer und ein Team für nationale Sicherheit. S&P Global Ratings prüft seit dem 25.11. eine Herabstufung des Ratings AA (CreditWatch negativ), Moody’s lässt Aa1 unverändert. Trump stellt sich weiter hinter Huang; im Kongress wächst der Druck aus beiden Parteien. Offen bleiben die Untersuchung des unabhängigen Ausschusses, die SEC-Prüfung der Bilanzierung und der Quartalsbericht (10-Q), für den die Frist am 4.12. endet. Diese Woche: Am 1.12. befragen zwei Ausschüsse des Repräsentantenhauses Huang hinter verschlossenen Türen (15:00 MEZ), am 2.12. Chefjurist Teter, am 3.12. sagt Huang öffentlich vor dem Bankenausschuss des Senats aus (16:00 MEZ); parallel läuft bis 3.12. Nvidias Konferenz GTC in Washington.",
 "tl": [
 {
 "d": "2026-10-29",
@@ -132,8 +132,16 @@
 "t": "Vor der Woche in Washington: Dan Ives nennt sie auf X einen weiteren Moment der Wahrheit für Tech-Aktien und wertet Huangs Auftritte als Schritt nach vorn, weil sie Antworten zu Megaspeed und China bringen könnten. Bis 3.12. läuft in Washington zudem Nvidias Konferenz GTC (Market Sunrise). Der Bankenausschuss des Senats führt für den 3.12., 10:00 Uhr Ortszeit, die Anhörung »Protecting America’s AI Advantage: Oversight of U.S. Export Controls«; ein Termin für Handelsminister Lutnick steht dort nicht."
 },
 {
+"d": "2026-11-29",
+"t": "Trumps Wirtschaftsberater Hassett kündigt bei CNN an, die Exportkontrollen würden verschärft, falls sich bestätigt, dass modernste Chips nach China gelangt sind; Trump sagt, China solle keine Blackwell-Chips bekommen. Senator Ricketts aus dem Bankenausschuss spricht Huang die Glaubwürdigkeit ab (Bloomberg)."
+},
+{
+"d": "2026-11-30",
+"t": "Nvidia weitet seine Programme zur Exportkontrolle aus: Neocloud-Anbieter außerhalb der USA müssen das Prüfwerkzeug Fleet Intelligence einsetzen, dazu kommen ein Chief Compliance Officer mit Berichtsweg an CEO und Verwaltungsrat, ein direkt berichtender Sicherheitschef und ein Team für nationale Sicherheit (Mitteilung). Gigabyte führt die Seriennummern der in Schanghai gefundenen Server auf Lieferungen an einen Kunden in Malaysia Ende 2025 zurück und will bei einem Vertragsbruch nicht mehr liefern; die Aktie des Serverbauers fällt um fast 6 % (Reuters)."
+},
+{
 "d": "2026-12-01",
-"t": "Die Ausschüsse des Repräsentantenhauses für Auswärtiges, Geheimdienste und China befragen Huang hinter verschlossenen Türen, am 2.12. Chefjurist Tim Teter (CNBC)."
+"t": "Der Auswärtige Ausschuss und der China-Sonderausschuss des Repräsentantenhauses befragen Huang ab 15:00 MEZ hinter verschlossenen Türen und unter Protokoll; der Geheimdienstausschuss ist anders als am 17.11. angekündigt nicht beteiligt, sein ranghöchster Demokrat Himes kritisiert das (Mitteilung des Ausschusses, IANS). Chefjurist Tim Teter folgt am 2.12. zur selben Zeit."
 },
 {
 "d": "2026-12-03",
@@ -399,7 +407,13 @@
 "bt_trump2711",
 "x_ives2911",
 "yf_nvda2311",
-"rr_bwd2411"
+"rr_bwd2411",
+"bb_hassett3011",
+"nvda_pr3011",
+"rt_giga3011",
+"hfac_huang0112",
+"ians_huang0112",
+"rt_wall3011"
 ],
 "sym": "NVDA",
 "px": "NVDA",
@@ -411,7 +425,7 @@
 "t": "Anthropic-Börsengang",
 "kpi": "88,91 $",
 "sub": "−8,5 % am 20.11. · Ausgabepreis 83 $",
-"sum": "Rekord-IPO mit 81,3 Mrd. $ Volumen, mit Mehrzuteilung rund 93,5 Mrd. $. Nach dem Debüt (+17 %) gab die Aktie nach und schloss am 24. und 25.11. unter dem Ausgabepreis von 83 $ (Tagestief 73,85 $); am 27.11. sprang sie mit den übrigen KI-Werten um 11,0 % auf 91,88 $, den höchsten Schluss seit dem 19.11., und liegt damit 10,7 % über dem Ausgabepreis. Als Belastung nennen Analysten den Kapitalbedarf, das noch fehlende Kreditrating und das Angebot aus auslaufenden Haltefristen: bis zu 303 Mio. Aktien am 15.12., weitere 303 Mio. am 5.1. und über 700 Mio. bis Anfang Februar (Barron's nach dem Prospekt). Leerverkäufer haben rund 55 Mio. Aktien geliehen, 0,42 % der ausstehenden Aktien (S&P Global Market Intelligence). Stützen könnten Indexkäufe: MSCI nimmt die Aktie zum Handelsschluss am 30.11. auf, FTSE Russell hat die Aufnahme in die Russell-Indizes zum 14.12. und in die FTSE-Indizes zum 21.12. bestätigt, der Nasdaq-100 folgt nach dem 18.12. Canaccord (135 $) und Oppenheimer (150 $) starten mit Kaufempfehlungen, ARK kaufte unter dem Ausgabepreis zu. Die Sperrfrist für Studien der Konsortialbanken ist nach der FINRA-Regel seit dem 30.11. vorüber, Marktkalender erwarten die Erststudien aber erst ab dem 14.12. (ECM Source); die jährliche Neuzusammensetzung des Nasdaq-100 wird für den 11.12. erwartet (Leverage Shares).",
+"sum": "Rekord-IPO mit 81,3 Mrd. $ Volumen, mit Mehrzuteilung rund 93,5 Mrd. $. Nach dem Debüt (+17 %) gab die Aktie nach und schloss am 24. und 25.11. unter dem Ausgabepreis von 83 $ (Tagestief 73,85 $); am 27.11. sprang sie mit den übrigen KI-Werten um 11,0 % auf 91,88 $ und am 30.11. um weitere 15,9 % auf 106,45 $, den höchsten Schluss seit dem Börsengang und 28 % über dem Ausgabepreis; Auslöser waren eine Umsatzschätzung von GF Securities (annualisiert 89,1 Mrd. $) und die Aufnahme in die MSCI-Indizes. Als Belastung nennen Analysten den Kapitalbedarf, das noch fehlende Kreditrating und das Angebot aus auslaufenden Haltefristen: bis zu 303 Mio. Aktien am 15.12., weitere 303 Mio. am 5.1. und über 700 Mio. bis Anfang Februar (Barron's nach dem Prospekt). Leerverkäufer haben rund 55 Mio. Aktien geliehen, 0,42 % der ausstehenden Aktien (S&P Global Market Intelligence). Stützen könnten Indexkäufe: MSCI hat die Aktie zum Handelsschluss am 30.11. aufgenommen, FTSE Russell hat die Aufnahme in die Russell-Indizes zum 14.12. und in die FTSE-Indizes zum 21.12. bestätigt, der Nasdaq-100 folgt nach dem 18.12. Canaccord (135 $), Oppenheimer (150 $) und Dan Ives (120 $) starten mit Kaufempfehlungen, ARK kaufte unter dem Ausgabepreis zu. Vorstandschef Amodei verschiebt das Vortraining des nächsten Modells um mindestens sechs Wochen und wirbt für gesetzliche Tempogrenzen. Die Sperrfrist für Studien der Konsortialbanken ist nach der FINRA-Regel seit dem 30.11. vorüber, Marktkalender erwarten die Erststudien aber erst ab dem 14.12. (ECM Source); die jährliche Neuzusammensetzung des Nasdaq-100 wird für den 11.12. erwartet (Leverage Shares).",
 "tl": [
 {
 "d": "2026-11-19",
@@ -484,6 +498,10 @@
 {
 "d": "2026-11-30",
 "t": "Analystenstudien der Konsortialbanken: Die Sperrfrist nach der FINRA-Regel 2241 (zehn Tage nach dem Börsengang) ist abgelaufen (Leverage Shares). Marktkalender rechnen dennoch erst ab dem 14.12. mit den Erststudien, nach Ablauf der 25-tägigen Prospektfrist am 13.12.; der Prospekt selbst nennt keinen Termin (ECM Source)."
+},
+{
+"d": "2026-11-30",
+"t": "Die Aktie springt um 15,9 % auf 106,45 $, den höchsten Schluss seit dem Börsengang und erstmals über 100 $ (Benzinga). Als Auslöser nennen Berichte eine Notiz von GF Securities (annualisierte Umsatzrate 89,1 Mrd. $ zu Dezemberbeginn nach 81 Mrd. Ende Oktober) und die MSCI-Aufnahme zum Handelsschluss; Dan Ives startet mit »Outperform« und Kursziel 120 $. Amodei kündigt in einem Aufsatz an, das Vortraining des nächsten Modells um mindestens sechs Wochen zu verschieben, und schlägt ein KI-Gesetz mit Wartezeiten vor (The Motley Fool). Laut Hankyung verhandelt Anthropic als Hauptmieter über einen 2,4-Gigawatt-Campus der GS Group in Südkorea (Benzinga)."
 },
 {
 "d": "2026-12-11",
@@ -604,6 +622,18 @@
 "l": "Tagestief 25.11.",
 "d": "2026-11-25",
 "k": "sup"
+},
+{
+"v": 120,
+"l": "Yorkville Ives · Ives (Outperform)",
+"d": "2026-11-30",
+"k": "kz"
+},
+{
+"v": 106.45,
+"l": "Schluss 30.11., höchster seit dem Börsengang",
+"d": "2026-11-30",
+"k": "ref"
 }
 ]
 },
@@ -646,7 +676,13 @@
 "ftse_r1k1911",
 "ftse_geis1911",
 "inv_ant2711",
-"ecm_ant2011"
+"ecm_ant2011",
+"bz_ant3011",
+"bz_antclose3011",
+"fool_ant3011",
+"inv_ant3011",
+"bz_ives3011",
+"bz_cramer3011"
 ],
 "sym": "ANT",
 "px": "ANT",
@@ -658,7 +694,7 @@
 "t": "KI-Investitionen unter Verdacht",
 "kpi": "52 %",
 "sub": "der Fondsmanager erwarten binnen 6 Monaten eine Capex-Kürzung",
-"sum": "Die vier großen Hyperscaler planen 2026 zusammen rund 730 Mrd. $ Investitionen und finanzieren zunehmend über Anleihen; J.P. Morgan erwartet für 2027 knapp 1,4 Bio. $ KI-Investitionen und ab 2028 deutlich weniger Zuwachs. Die Debatte dreht sich darum, ob die Erträge das tragen, dazu kommt politischer Druck: Trumps angekündigte Steuer auf Rechenzentren im Ausland und lokaler Widerstand in den USA. Am 25.11. griff die Sorge auf den Kreditmarkt über: Die Ausfallprämien von Oracle, Alphabet, SpaceX und CoreWeave stiegen auf Rekordstände, die Rendite einer CoreWeave-Anleihe auf fast 18 % (Reuters), und S&P Global Ratings prüft eine Herabstufung von Nvidia. Seither läuft eine Gegenbewegung: Nach Asien und Europa erholten sich am 27.11. auch die US-Chipwerte (SOX +4,7 %, Micron +7,6 %, SanDisk +16,0 %), der Halbleiter-ETF SMH gewann in der Woche 10,0 %. Marktbeobachter wie Kathleen Brooks (XTB) nennen die Erholung technisch, weil die Fragen zu Erträgen und Finanzierung offen sind. Die Gegenstimmen: Fink sieht den Beginn eines der größten Investitionszyklen seiner Lebenszeit, Griffin nennt die These vom gewaltigen Ausbau der Rechenzentren zutreffend, Lee verweist auf den ruhigen Markt für Hochzinsanleihen. Neu ist die Warnung von TrendForce, dass die Preissteigerungen bei Speicherchips 2027 auslaufen und die Vertragspreise 2028 fallen. Am Kreditmarkt gilt SpaceX inzwischen eher als Oracle denn als Hyperscaler, die Aktie schloss am 27.11. unter dem Ausgabepreis; UBS senkte das Kursziel für Micron von 1.625 auf 1.100 $. Südkorea aktiviert wegen der Ausschläge bei Chipwerten erstmals seit 2008 seinen Stabilisierungsfonds für den Aktienmarkt. Nächste Prüfsteine sind die Zahlen von Marvell (1.12.), Salesforce und Snowflake (2.12.) und Broadcom (9.12.).",
+"sum": "Die vier großen Hyperscaler planen 2026 zusammen rund 730 Mrd. $ Investitionen und finanzieren zunehmend über Anleihen; J.P. Morgan erwartet für 2027 knapp 1,4 Bio. $ KI-Investitionen und ab 2028 deutlich weniger Zuwachs. Die Debatte dreht sich darum, ob die Erträge das tragen, dazu kommt politischer Druck: Trumps angekündigte Steuer auf Rechenzentren im Ausland und lokaler Widerstand in den USA. Am 25.11. griff die Sorge auf den Kreditmarkt über: Die Ausfallprämien von Oracle, Alphabet, SpaceX und CoreWeave stiegen auf Rekordstände, die Rendite einer CoreWeave-Anleihe auf fast 18 % (Reuters), und S&P Global Ratings prüft eine Herabstufung von Nvidia. Seither läuft eine Gegenbewegung: Nach Asien und Europa erholten sich am 27.11. auch die US-Chipwerte (SOX +4,7 %, Micron +7,6 %, SanDisk +16,0 %), der Halbleiter-ETF SMH gewann in der Woche 10,0 %. Marktbeobachter wie Kathleen Brooks (XTB) nennen die Erholung technisch, weil die Fragen zu Erträgen und Finanzierung offen sind. Die Gegenstimmen: Fink sieht den Beginn eines der größten Investitionszyklen seiner Lebenszeit, Griffin nennt die These vom gewaltigen Ausbau der Rechenzentren zutreffend, Lee verweist auf den ruhigen Markt für Hochzinsanleihen. Neu ist die Warnung von TrendForce, dass die Preissteigerungen bei Speicherchips 2027 auslaufen und die Vertragspreise 2028 fallen. Am Kreditmarkt gilt SpaceX inzwischen eher als Oracle denn als Hyperscaler, die Aktie schloss am 27.11. unter dem Ausgabepreis; UBS senkte das Kursziel für Micron von 1.625 auf 1.100 $. Südkorea aktiviert wegen der Ausschläge bei Chipwerten erstmals seit 2008 seinen Stabilisierungsfonds für den Aktienmarkt. Zum Monatsschluss am 30.11. führten die KI-Werte den Markt erneut an (Alphabet +7,35 %, Anthropic +15,9 %), und Morgan Stanley erklärt die Korrektur für beendet; Michael Burry hält dagegen an seiner These von der KI-Blase fest und hat wieder Leerverkäufe aufgebaut. Nächste Prüfsteine sind die Zahlen von Marvell (1.12.), Salesforce und Snowflake (2.12.) und Broadcom (9.12.).",
 "tl": [
 {
 "d": "2026-10-28",
@@ -771,6 +807,14 @@
 {
 "d": "2026-11-30",
 "t": "Asien eröffnet die Woche fest: Der Kospi steigt zum Auftakt um 3,3 %, der Nikkei um 1,5 % (NDTV Profit nach Bloomberg). In Südkorea zahlen die Finanzkonzerne erstmals seit 2008 in den Stabilisierungsfonds für den Aktienmarkt ein (10,76 Bio. Won, rund 8 Mrd. $); die Finanzaufsicht nennt die Unsicherheit um KI- und Chipwerte als Grund (BusinessKorea, Yonhap). Der japanische Notenbankchef Ueda zählt Rentabilität und Finanzierung der KI-Investitionen zu den Risiken und erwartet nach den US-Zwischenwahlen eine Debatte über Auflagen für den Bau von Rechenzentren. Für Marvell (Zahlen am 1.12.) preisen Optionen eine Kursbewegung von rund 16 % ein (GuruFocus)."
+},
+{
+"d": "2026-11-30",
+"t": "Die KI-Werte führen die Wall Street zum Monatsschluss an: Nasdaq Composite +1,4 %, Alphabet +7,35 % auf 295,16 $, Micron +6,7 %, Anthropic +15,9 %; im Handelsverlauf lagen CoreWeave fast 9 % und der Halbleiterindex SOX 3,6 % im Plus (AP, Reuters, eigene Kursreihe als Basis). Morgan Stanley (Wilson) erklärt die Korrektur für beendet und rät zu Broadcom und Alphabet; Burry hält an seiner These von der KI-Blase fest. Das Wall Street Journal berichtet, SpaceX und Tesla stünden vor einer Fusion per Aktientausch, eine Einigung sei bis Jahresende oder kurz danach möglich."
+},
+{
+"d": "2026-12-01",
+"t": "Asien uneinheitlich: Der Kospi legt weiter zu, der Nikkei gibt nach drei Gewinntagen 0,6 bis 0,7 % ab, die Futures auf den Hang Seng fallen, nachdem die US-Regierung Firmen vor einer deutlichen Verschlechterung des Geschäftsumfelds in China gewarnt hat (CNBC-TV18, NDTV Profit). Nach US-Börsenschluss legt Marvell Zahlen vor (Telefonkonferenz 22:30 MEZ)."
 }
 ],
 "src": [
@@ -822,7 +866,15 @@
 "yf_mrvl2711",
 "lpl_cu2411",
 "x_chanos2111",
-"rr_bwd2511"
+"rr_bwd2511",
+"ap_us3011",
+"rt_wall3011",
+"cnbc_mkt3011",
+"bb_wilson3011",
+"sub_burry3011",
+"wsj_tsla2911",
+"tv18_asia0112",
+"ndtv_asia0112"
 ],
 "sym": null,
 "q": "AI capex hyperscaler data center spending"
@@ -831,9 +883,9 @@
 "id": "fed",
 "tk": "FED",
 "t": "Fed im Erhöhungsmodus",
-"kpi": "99,2 %",
-"sub": "Marktpreis für +25 bp am 9.12. (CME FedWatch laut Investing.com, 27.11. früh) · Prognosemärkte am 29.11.: 93,5 bis 94,5 %",
-"sum": "Unter Chair Kevin Warsh hat die Fed im September erhöht. Der Markt preist für den 9.12. einen weiteren Schritt um 25 Basispunkte zu 99,2 % ein (CME FedWatch laut Investing.com, 27.11.); 50 Basispunkte gelten als vom Tisch. Für zwei Schritte bis zur Sitzung am 27.1. lag die Wahrscheinlichkeit zum Schluss vom 25.11. bei 60 %. Die Daten vom 25.11. stützen das: PCE-Inflation 3,8 %, Kernrate 3,3 %, BIP-Wachstum im dritten Quartal auf 4,3 % hochrevidiert, Erstanträge bei 189.000; das Beige Book meldet breiteren Kostendruck. Dazu kommen die am 25.11. vorgeschlagenen Zölle gegen 14 Handelspartner, über die frühestens nach den Anhörungen ab 25.1.2027 entschieden wird; für EU, Japan, Südkorea, die Schweiz und Taiwan bleibt es bei 15 % einschließlich der bestehenden Sätze, China weist den Vorschlag zurück und behält sich Gegenmaßnahmen vor. Bessent, Ackman und Siegel warnen vor zu starker Straffung; El-Erian sieht die Wahrscheinlichkeit einer US-Rezession unter 50 %, aber steigend. Seit dem 28.11. gilt die Schweigephase der Fed; die zehnjährige US-Rendite stieg am 27.11. auf 4,94 %. Auch die Bank of Japan stellt für den 18.12. eine Erhöhung in Aussicht (Ueda, 30.11.). Nächste große Zahl ist der Arbeitsmarktbericht am 4.12. (Erwartung: 80.000 bis 90.000 neue Stellen, Quote 4,1 %); am 11.12. läuft der Übergangshaushalt des Bundes aus.",
+"kpi": "94,1 %",
+"sub": "Marktpreis für +25 bp am 9.12. (CME FedWatch, Stand 30.11.) · 5,9 % für +50 bp · am 27.11.: 99,2 % für +25 bp",
+"sum": "Unter Chair Kevin Warsh hat die Fed im September erhöht. Der Markt preist für den 9.12. einen weiteren Schritt fest ein: 94,1 % für 25 und 5,9 % für 50 Basispunkte (CME FedWatch, Stand 30.11.); am 27.11. waren es 99,2 % für 25 Basispunkte und der Rest für eine Pause. Für einen zweiten Schritt bis zur Sitzung am 27.1. liegt die Wahrscheinlichkeit bei rund 70 % nach 60 % am 25.11. Die Daten vom 25.11. stützen das: PCE-Inflation 3,8 %, Kernrate 3,3 %, BIP-Wachstum im dritten Quartal auf 4,3 % hochrevidiert, Erstanträge bei 189.000; das Beige Book meldet breiteren Kostendruck. Dazu kommen die am 25.11. vorgeschlagenen Zölle gegen 14 Handelspartner, über die frühestens nach den Anhörungen ab 25.1.2027 entschieden wird; für EU, Japan, Südkorea, die Schweiz und Taiwan bleibt es bei 15 % einschließlich der bestehenden Sätze, China weist den Vorschlag zurück und behält sich Gegenmaßnahmen vor. Bessent, Ackman und Siegel warnen vor zu starker Straffung; El-Erian sieht die Wahrscheinlichkeit einer US-Rezession unter 50 %, aber steigend. Seit dem 28.11. gilt die Schweigephase der Fed; die zehnjährige US-Rendite stieg am 27.11. auf 4,94 %. Am 30.11. überraschte der Chicago PMI mit 57,4 Punkten nach oben, der Dollar stieg auf den höchsten Stand seit April 2025. Auch die Bank of Japan stellt für den 18.12. eine Erhöhung in Aussicht (Ueda, 30.11.). Nächste große Zahl ist der Arbeitsmarktbericht am 4.12. (Erwartung: 80.000 bis 90.000 neue Stellen, Quote 4,1 %); am 11.12. läuft der Übergangshaushalt des Bundes aus.",
 "tl": [
 {
 "d": "2026-09-17",
@@ -928,6 +980,10 @@
 "t": "Auch die Bank of Japan steuert auf eine Erhöhung zu: Gouverneur Ueda kündigt in Nagoya an, bei jeder Sitzung einschließlich der nächsten (17. und 18.12.) angemessen zu entscheiden; Reuters liest das als Vorankündigung eines Schritts von 1,25 auf 1,5 %, die zehnjährige japanische Rendite springt, der Yen legt zu. Chinas offizieller Einkaufsmanagerindex für die Industrie liegt im November bei 49,4 (Oktober 49,3) und damit den zweiten Monat unter 50, der für Dienstleistungen bei 49,7. Aus den Fed-Funds-Futures ergeben sich weiter 98,6 % für eine Erhöhung am 9.12., bei Kalshi 93,5 %, bei Polymarket 94,5 % (PredictionMarketsPicks, 29.11., 19:00 Uhr New York). Für den Arbeitsmarktbericht am 4.12. nennt CNBC einen FactSet-Konsens von 85.000 Stellen, Yardeni rechnet mit einer Überraschung nach oben. Die EU-Handelsminister sprechen heute per Video mit dem US-Handelsbeauftragten Greer; Thema sind laut Agence Europe auch die US-Zuschläge auf Stahl- und Aluminiumprodukte, die bis Jahresende fallen sollen."
 },
 {
+"d": "2026-11-30",
+"t": "Der Chicago PMI steigt im November auf 57,4 (Konsens 55,0, Oktober 55,3); der Auftragsbestand erreicht den höchsten Stand seit Mai 2022 (Econoday). CME FedWatch zeigt für den 9.12. 94,1 % für 25 und 5,9 % für 50 Basispunkte, für einen zweiten Schritt bis zum 27.1. 72,5 % (stock-marketdata.com; El Boletín nennt rund 70 %). Der Dollar steigt auf den höchsten Stand seit April 2025, der Euro fällt zeitweise auf 1,0865 $ (CNBC-TV18, El Boletín). Siegel hält 25 Basispunkte für wahrscheinlich und erwartet keinen schärferen Zyklus; Ackman rechnet mit einem Schritt ohne falkenhaften Ton."
+},
+{
 "d": "2026-12-09",
 "t": "Zinsentscheid um 20:00 MEZ, Pressekonferenz Warsh um 20:30 MEZ."
 }
@@ -990,7 +1046,14 @@
 "cnbc_live2911",
 "ae_trade2611",
 "yqt_2911",
-"rr_bwd2411"
+"rr_bwd2411",
+"econ_chi3011",
+"smd_fed3011",
+"frz_fed3011",
+"eb_ibex3011",
+"tv18_asia0112",
+"wt_siegel3011",
+"x_ackman2911"
 ],
 "sym": "UST10",
 "q": "Federal Reserve December rate decision"
@@ -1001,7 +1064,7 @@
 "t": "Rotation Tech → Defensiv",
 "kpi": "37 % → 12 %",
 "sub": "Tech-Übergewicht der Fondsmanager binnen eines Monats",
-"sum": "Die Erholungswoche war breit: Der S&P 500 gewann 5,6 %, der gleichgewichtete Index 5,3 %, die Nebenwerte (IWM) 6,7 %; der Dow Jones schloss mit 50.774,94 Punkten den dritten Handelstag in Folge über 50.000 und verbuchte laut CNBC seine beste Woche seit 2022. Am 27.11. stiegen alle elf Sektoren und vier von fünf Indexwerten; vorn lagen Technologie (+2,8 %), zyklischer Konsum und Kommunikation, hinten Versorger, Gesundheit und Basiskonsum. Damit führten zum Wochenschluss wieder die zuvor verkauften Wachstumswerte, nachdem am 24. und 25.11. defensive Sektoren und Substanzwerte vorn gelegen hatten: Der Markt dreht weiter im Tagestakt. Hedgefonds haben ihr Netto-Engagement laut Goldman Sachs auf das Niveau von April 2025 gesenkt und schichten in Finanz-, Konsum- und Industriewerte um. Die 13F-Daten vom 30.09. zeigen bereits Verkäufe bei Internet-Plattformen und KI-Infrastruktur. Die Fondsdaten passen dazu: In der Woche bis 25.11. flossen 30,6 Mrd. $ aus US-Aktienfonds ab, der größte Abfluss seit Anfang September, während europäische Aktienfonds 7,3 Mrd. $ erhielten (LSEG Lipper laut Reuters). Der Konsum hält: Am Black Friday stiegen die Online-Umsätze um 11,1 % auf 13,1 Mrd. $ (Adobe).",
+"sum": "Der November endete trotz der Erholung im Minus: S&P 500 −3,1 % (dritter Verlustmonat in Folge), Nasdaq Composite −3,8 %, Dow Jones −1,8 %; am 30.11. trugen wieder die KI-Werte, der breite Markt blieb gemischt (AP). Die Erholungswoche war breit: Der S&P 500 gewann 5,6 %, der gleichgewichtete Index 5,3 %, die Nebenwerte (IWM) 6,7 %; der Dow Jones schloss mit 50.774,94 Punkten den dritten Handelstag in Folge über 50.000 und verbuchte laut CNBC seine beste Woche seit 2022. Am 27.11. stiegen alle elf Sektoren und vier von fünf Indexwerten; vorn lagen Technologie (+2,8 %), zyklischer Konsum und Kommunikation, hinten Versorger, Gesundheit und Basiskonsum. Damit führten zum Wochenschluss wieder die zuvor verkauften Wachstumswerte, nachdem am 24. und 25.11. defensive Sektoren und Substanzwerte vorn gelegen hatten: Der Markt dreht weiter im Tagestakt. Hedgefonds haben ihr Netto-Engagement laut Goldman Sachs auf das Niveau von April 2025 gesenkt und schichten in Finanz-, Konsum- und Industriewerte um. Die 13F-Daten vom 30.09. zeigen bereits Verkäufe bei Internet-Plattformen und KI-Infrastruktur. Die Fondsdaten passen dazu: In der Woche bis 25.11. flossen 30,6 Mrd. $ aus US-Aktienfonds ab, der größte Abfluss seit Anfang September, während europäische Aktienfonds 7,3 Mrd. $ erhielten (LSEG Lipper laut Reuters). Der Konsum hält: Am Black Friday stiegen die Online-Umsätze um 11,1 % auf 13,1 Mrd. $, für den Cyber Monday erwartet Adobe bis zu 15,6 Mrd. $ (Reuters). Burry hat am 25. und 27.11. zehn als sicher geltende Schwergewichte leer verkauft; Morgan Stanley (Wilson) erklärt die Korrektur für beendet und rät zu Zyklikern.",
 "tl": [
 {
 "d": "2026-11-10",
@@ -1066,6 +1129,10 @@
 {
 "d": "2026-11-29",
 "t": "Yardeni Research gewichtet Grundstoffe, Industrie, Gesundheit und Energie über, Technologie und Kommunikation neutral und Basiskonsum unter. In der Erholungswoche führten nach der eigenen Kursreihe Grundstoffe (XLB +7,9 %) vor Technologie (XLK +7,5 %) und Kommunikation (XLC +7,4 %), hinten lagen Energie (+1,9 %), Versorger (+2,4 %) und Basiskonsum (+2,5 %). Rosenberg spricht von einer spätzyklischen Rotation, bei der die Führer brechen, während die Indizes ruhig wirken."
+},
+{
+"d": "2026-11-30",
+"t": "Monatsbilanz November: S&P 500 −3,1 % (dritter Verlustmonat in Folge), Nasdaq Composite −3,8 %, Dow Jones −1,8 %, DAX −1,7 %, Euro Stoxx 50 −0,6 % (Schlussstände nach AP und dpa-AFX gegen die Kursreihe vom 30.10.; Investopedia). Am letzten Handelstag steigen S&P 500 (+0,6 % auf 7.344,73) und Nasdaq (+1,4 %) den zweiten Tag in Folge, getragen von KI-Werten; Dow (+0,1 %) und Russell 2000 treten auf der Stelle, AP spricht von einem gemischten Markt. Burry stellt sich mit Leerverkäufen auf als sicher geltende Schwergewichte wie Apple, Costco und Coca-Cola gegen den Trend; Morgan Stanley rät zu Zyklikern."
 }
 ],
 "src": [
@@ -1093,7 +1160,13 @@
 "mc_bf2811",
 "fox_bf2811",
 "yqt_2911",
-"rr_bwd2511"
+"rr_bwd2511",
+"ap_us3011",
+"inv_nov3011",
+"dpa_dax3011",
+"stw_burry3011",
+"bb_wilson3011",
+"rt_cyber3011"
 ],
 "sym": null,
 "q": "sector rotation defensive stocks tech selloff"
@@ -1104,7 +1177,7 @@
 "t": "S&P-500-Ziele für 2027",
 "kpi": "8.150",
 "sub": "Median der Reuters-Umfrage unter 42 Strategen für Ende 2027 (16.–24.11.) · Bloomberg-Konsens 8.471",
-"sum": "Die Banken bleiben für 2027 zuversichtlich, die Spanne wird aber breiter: Die Ziele für Ende 2027 reichen von 7.800 (Bank of America, 25.11.) über 8.200 (J.P. Morgan, 24.11.) bis 9.000 Punkte (Deutsche Bank, Yardeni), Federated Hermes und Wellington Altus nennen 10.000. Der Median der Reuters-Umfrage unter 42 Strategen liegt bei 8.150, der Bloomberg-Konsens bei 8.471. Der S&P 500 schloss am 27.11. bei 7.297,49 Punkten (+1,6 %) und gewann in der verkürzten Woche 5,6 %, so viel wie seit April 2025 nicht; bis zum Rekord vom 6.10. fehlen 6,7 %, im November steht ein Minus von 3,7 %, zum Median der Reuters-Umfrage sind es rund 11,7 %. Hartnett (Bank of America) nennt für 2027 drei Szenarien: 7.777 Punkte bei weicher Landung als Basisfall, 6.666 bei harter Landung und 8.888 bei anhaltendem KI-Boom; Yardeni sieht in der Korrektur die Kaufgelegenheit nach den Zwischenwahlen und das Tief wohl am 20.11. erreicht.",
+"sum": "Die Banken bleiben für 2027 zuversichtlich, die Spanne wird aber breiter: Die Ziele für Ende 2027 reichen von 7.800 (Bank of America, 25.11.) über 8.200 (J.P. Morgan, 24.11.) und 8.900 (UBS; Fundstrat, 30.11.) bis 9.000 Punkte (Deutsche Bank, Yardeni), Federated Hermes und Wellington Altus nennen 10.000. Der Median der Reuters-Umfrage unter 42 Strategen liegt bei 8.150, der Bloomberg-Konsens bei 8.471. Der S&P 500 schloss am 30.11. bei 7.344,73 Punkten (+0,6 %) und beendete den November mit −3,1 %, dem dritten Verlustmonat in Folge; er liegt 6,1 % unter dem Rekordschluss vom 6.10. (7.818,93), zum Median der Reuters-Umfrage sind es rund 11,0 %. Hartnett (Bank of America) nennt für 2027 drei Szenarien: 7.777 Punkte bei weicher Landung als Basisfall, 6.666 bei harter Landung und 8.888 bei anhaltendem KI-Boom; Yardeni sieht in der Korrektur die Kaufgelegenheit nach den Zwischenwahlen und das Tief wohl am 20.11. erreicht.",
 "tl": [
 {
 "d": "2026-11-10",
@@ -1185,12 +1258,16 @@
 {
 "d": "2026-11-30",
 "t": "Vor dem Handelsstart liegen die Futures im Plus (S&P 500 +0,5 %, Nasdaq-100 +0,7 % am Montagmorgen in Asien; NDTV Profit nach Bloomberg). Die Woche bringt die Anhörungen des Nvidia-Chefs, die Zahlen von Marvell und Salesforce und am 4.12. den Arbeitsmarktbericht. Tom Lee stellt um 21:00 MEZ seinen Ausblick 2027 mit einem Jahresendziel für den S&P 500 vor (Fundstrat). Die Gewinnschätzung der Bank of America für 2027 ist geklärt: 420 $ je Aktie, +14 % (TheStreet); das Datum des Goldman-Ausblicks ist am Bericht belegt (12.11.)."
+},
+{
+"d": "2026-11-30",
+"t": "Tom Lee (Fundstrat) nennt im Jahresausblick 8.900 Punkte für Ende 2027, rund 22 % über dem Schluss vom 27.11.; Morgan Stanley (Wilson) erklärt die Korrektur für beendet, Yardeni wertet den VIX-Ausschlag vom 20.11. als Kaufsignal, Ackman erwartet eine Rally zum Jahresende. Der S&P 500 schließt bei 7.344,73 Punkten (+0,6 %, AP) und beendet den November mit −3,1 %, dem dritten Verlustmonat in Folge."
 }
 ],
 "lv": {
 "u": "Pkt",
-"now": 7297.49,
-"nowL": "Schluss 27.11. (Kassa-Index)",
+"now": 7344.73,
+"nowL": "Schluss 30.11. (Kassa-Index, AP)",
 "items": [
 {
 "v": 9000,
@@ -1383,6 +1460,12 @@
 "l": "Wellington Altus · Thorne",
 "d": "2026-11-27",
 "k": "kz"
+},
+{
+"v": 8900,
+"l": "Fundstrat · Lee",
+"d": "2026-11-30",
+"k": "kz"
 }
 ]
 },
@@ -1439,7 +1522,13 @@
 "yf_zweig2811",
 "ndtv_asia3011",
 "fs_lee3011",
-"gs_out1211"
+"gs_out1211",
+"bz_lee3011",
+"bb_wilson3011",
+"yqt_3011",
+"x_ackman2911",
+"ap_us3011",
+"inv_nov3011"
 ],
 "sym": "SPX",
 "q": "S&P 500 2027 target strategists"
@@ -1448,9 +1537,9 @@
 "id": "gold",
 "tk": "XAU",
 "t": "Gold, Öl und Hormus",
-"kpi": "≈ 3.661 $",
-"sub": "Gold Spot am 30.11., 01:04 Uhr New York (Kitco) · Wochenschluss 27.11.: rund 3.653 $ · Wochentief 3.426,35 $ am 25.11. · Brent 95,44 $ (Januar-Kontrakt, Schluss 27.11.)",
-"sum": "Gold erholte sich am 27.11. um 2,45 % auf rund 3.653 $ (Spot, Kitco) und gewann in der Woche rund 3 %; am 25.11. war der Preis erstmals seit September 2025 unter 3.500 $ gefallen (Tief 3.426,40 $). Zum Wochenstart am 30.11. notierte der Spotpreis bei rund 3.661 $ (Kitco). Die fest eingepreiste Fed-Erhöhung bremst weiter, der November dürfte der dritte Verlustmonat in Folge werden. Brent schloss am 27.11. bei 95,44 $ (−1,13 $), nachdem der Preis am Vortag mit 96,57 $ den höchsten Schluss seit dem 6.11. erreicht hatte (Reuters, Januar-Kontrakt); in der Woche gewann Brent rund 3 %, der erste Wochengewinn im November. Treiber sind die Angriffe am Golf: Seeminen in der Straße von Hormus, der Huthi-Angriff auf die saudische Raffinerie Ras Tanura und ein Treffer auf die Raffinerie Jazan. Die OPEC+ ließ am 29.11. ihre Förderziele unverändert, laut Delegierten auch für das erste Quartal 2027; die Neuordnung der Quoten ist vertagt, weil der Irak seine Kapazitätsschätzung bestreitet und mit Austritt droht (Reuters). Iran meldete am 28.11. weitere Tanker, die in der Straße von Hormus auf Minen liefen; am 30.11. meldete das US-Militär die Zerstörung einer minenlegenden iranischen Seedrohne, die indirekten Gespräche zwischen Teheran und Washington kommen laut Außenminister Araghchi nicht voran. Rystad erwartet für 2027 einen Überschuss von rund 5 Mio. Barrel am Tag, die ANZ-Analysten halten dennoch mehr als 100 $ für möglich. Der Chart zeigt den COMEX-Future, nicht den Spotpreis. Seit dem Abruf vom 30.11. führt die Kursreihe für den 27.11. wieder den Dezember-Kontrakt bei Gold (3.639,60 $) und den Januar-Kontrakt bei Brent (95,44 $); am Vortag standen dort die Folgekontrakte (3.668,50 und 90,84 $). Der Januar-Kontrakt von Brent läuft am 30.11. aus, der Februar-Kontrakt notierte am 27.11. rund 4,50 $ tiefer: Ein Sprung der Reihe in den nächsten Tagen wäre ein Kontraktwechsel, keine Marktbewegung.",
+"kpi": "≈ 3.632 $",
+"sub": "Gold Spot am 1.12., 00:55 Uhr New York (Kitco) · Schluss 30.11.: rund 3.626 $ · Brent 90,44 $ (Februar-Kontrakt, Schluss 30.11.; der Januar-Kontrakt lief bei 95,66 $ aus)",
+"sum": "Gold verlor im November den dritten Monat in Folge: Der Spotpreis schloss am 30.11. bei rund 3.626 $ und notierte am Morgen des 1.12. bei rund 3.632 $ (Kitco); am 25.11. war er erstmals seit September 2025 unter 3.500 $ gefallen (Tief 3.426,40 $). Es bremsen die fest eingepreiste Fed-Erhöhung und der Dollar, der auf den höchsten Stand seit April 2025 gestiegen ist. Öl beendete den November mit dem ersten Monatsverlust seit Juni: Brent verlor knapp 19 %, WTI knapp 21 % (Reuters). Der Januar-Kontrakt von Brent lief am 30.11. bei 95,66 $ aus, neuer Frontkontrakt ist der Februar-Kontrakt mit einem Schluss von 90,44 $; der Abstand von gut 5 $ ist ein Kontraktwechsel, keine Marktbewegung. Gestützt wird der Preis von den Angriffen am Golf: Seeminen und Beschuss in der Straße von Hormus (UKMTO meldet drei Treffer am 27. und 28.11.), dazu Huthi-Angriffe auf saudische Häfen und Energieanlagen. Dagegen stehen die wieder gestiegenen Exporte vom Golf und der erwartete Überschuss: Rystad rechnet für 2027 mit rund 5 Mio. Barrel am Tag, PVM sieht Brent zwischen 87 und 97 $, die ANZ-Analysten halten mehr als 100 $ für möglich. Die OPEC+ ließ am 29.11. ihre Förderziele unverändert und vertagte die Quotenfrage auf spätestens Juni 2027; laut Reuters erwägt der Irak deshalb, seine Mitgliedschaft auszusetzen, das Ölministerium dementiert. Der Chart zeigt den COMEX-Future, nicht den Spotpreis. Die Kursreihe endet am 27.11. mit dem Dezember-Kontrakt bei Gold (3.639,60 $) und dem Januar-Kontrakt bei Brent (95,44 $); mit dem nächsten Abruf ist bei Brent ein Sprung um rund 5 $ nach unten zu erwarten.",
 "tl": [
 {
 "d": "2026-10-30",
@@ -1539,12 +1628,20 @@
 {
 "d": "2026-11-30",
 "t": "Gold startet fester: Der Spotpreis steigt am Morgen in Asien zeitweise um 1,4 % bis nahe 3.700 $ und notiert zuletzt bei rund 3.661 $ (Kitco, 01:04 Uhr New York; Tagesspanne 3.645,70 bis 3.703,70 $); seit Jahresbeginn hat Gold rund 15 % verloren (Investing.com). Brent gibt am Tag, an dem der Januar-Kontrakt ausläuft, Richtung 95 $ nach und verliert im November fast 20 % (Bloomberg über NDTV Profit). Das US-Militär meldet die Zerstörung einer iranischen Seedrohne, die in der Straße von Hormus Minen legte; Iran hatte zuvor drei weitere Schiffe gemeldet, die nach Minentreffern brannten. Außenminister Araghchi sieht keine Bewegung in den indirekten Gesprächen mit den USA; der iranische Vorschlag, die Meerenge zu öffnen und Friedensgespräche aufzunehmen, liege weiter auf dem Tisch (Al Jazeera)."
+},
+{
+"d": "2026-11-30",
+"t": "Öl: Der Januar-Kontrakt von Brent läuft bei 95,66 $ aus (+22 Cent), der Februar-Kontrakt schließt bei 90,44 $ (rund −40 Cent); WTI fällt auf 82,40 $. Im November verliert Brent knapp 19 % und WTI knapp 21 %, der erste Monatsverlust seit Juni (Reuters). Laut Reuters erwägt der Irak, seine OPEC-Mitgliedschaft auszusetzen oder auszutreten, weil Saudi-Arabien eine höhere Quote ablehnt (Bagdad will 5,9 Mio. Barrel am Tag); das Ölministerium dementiert am Abend und nennt die Differenzen rein technisch (Al Arabiya). Die britische Marinebehörde UKMTO meldet drei Treffer durch unbekannte Geschosse vor Oman und den Emiraten am 27. und 28.11. (zwei Tanker, ein Schlepper); die Huthi melden Angriffe auf den Hafen Dschidda und zwei saudische Gasanlagen, Riad bestätigt das nicht (Reuters)."
+},
+{
+"d": "2026-12-01",
+"t": "Gold beendet den November mit dem dritten Verlustmonat in Folge; der Spotpreis schloss am 30.11. rechnerisch bei rund 3.626 $ (−0,7 %) und notiert am Morgen bei 3.631,60 $ (Kitco, 00:55 Uhr New York; Tagesspanne 3.587,20 bis 3.643,90 $). Belastet haben der Dollar auf dem höchsten Stand seit April 2025 und die fest eingepreiste Fed-Erhöhung."
 }
 ],
 "lv": {
 "u": "$",
-"now": 3660.6,
-"nowL": "Gold Spot 27.11. (später US-Handel, Kitco)",
+"now": 3631.6,
+"nowL": "Gold Spot 1.12., 00:55 Uhr New York (Kitco)",
 "items": [
 {
 "v": 5000,
@@ -1662,7 +1759,14 @@
 "inv_gold3011",
 "ndtv_asia3011",
 "aj_iran3011",
-"schiff_2811"
+"schiff_2811",
+"rt_oil3011",
+"rt_iraq3011",
+"alar_iraq0112",
+"mee_ukmto3011",
+"rt_houthi2911",
+"kit_px0112",
+"tv18_asia0112"
 ],
 "sym": "GOLDF",
 "q": "gold price outlook Fed"
@@ -1673,7 +1777,7 @@
 "t": "Europa und DAX",
 "kpi": "24.802,78",
 "sub": "DAX-Schluss 20.11. (−2,6 %) · Ziel der DZ Bank Ende 2027: 28.500",
-"sum": "Der DAX schloss am 27.11. bei 25.441,24 Punkten (+0,90 %) und gewann in der Woche 2,6 %, nachdem er am 25.11. auf den tiefsten Schluss seit Ende Juni gefallen war (24.702,13); der Stoxx 600 legte in der Woche 2,9 % zu, so viel wie seit Mitte Mai nicht. Vorn lagen Chip-, Auto-, Rohstoff- und Rüstungswerte. Auslöser waren die Erholung der KI-Werte und die Lesart, dass die US-Zollpläne milder ausfallen als befürchtet: Für EU-Waren bleibt es bei 15 % einschließlich bestehender Sätze, mit einem Ausweichsatz von 20 %; am 30.11. sprechen die EU-Handelsminister per Video mit dem US-Handelsbeauftragten Greer. Die Zinsen bleiben Gegenwind: Laut EZB-Protokoll hätte schon im Oktober eine große Zahl der Ratsmitglieder eine Erhöhung mitgetragen, für den 17.12. war ein Schritt zuletzt zu rund 93 % eingepreist (Morningstar, 26.11.). An der EZB-Spitze steht ein Wechsel an: Der Europäische Rat hat Pablo Hernández de Cos als Nachfolger von Christine Lagarde vorgeschlagen, die am 7.2.2027 geht. Die Frühindikatoren bleiben besser als die harten Daten: Ifo-Geschäftsklima 90,6 Punkte, BIP im dritten Quartal +0,1 %, die Arbeitslosigkeit stieg im November saisonbereinigt auf 3,025 Mio.; Frankreichs Wirtschaft schrumpfte im dritten Quartal um 0,2 %, S&P senkte am 27.11. den Ausblick für das Rating A+ auf negativ. Spanien hat am 29.11. den Wechsel gewählt: PP und Vox kommen zusammen auf 186 der 350 Sitze, Ministerpräsident Sánchez räumte die Niederlage ein. Am 30.11. folgen die deutschen Verbraucherpreise, am 1.12. die Schätzung für den Euroraum (FactSet-Konsens 3,9 % nach 4,0 %). Die Deutsche Bank sieht den Stoxx 600 Ende 2027 bei 640.",
+"sum": "Der DAX schloss am 30.11. bei 25.373,68 Punkten (−0,27 %) und verlor im November rund 1,7 %; in der Vorwoche hatte er 2,6 % gewonnen, nachdem er am 25.11. auf den tiefsten Schluss seit Ende Juni gefallen war (24.702,13); der Stoxx 600 legte in der Woche 2,9 % zu, so viel wie seit Mitte Mai nicht. Vorn lagen Chip-, Auto-, Rohstoff- und Rüstungswerte. Auslöser waren die Erholung der KI-Werte und die Lesart, dass die US-Zollpläne milder ausfallen als befürchtet: Für EU-Waren bleibt es bei 15 % einschließlich bestehender Sätze, mit einem Ausweichsatz von 20 %; das Gespräch der EU-Handelsminister mit dem US-Handelsbeauftragten Greer am 30.11. brachte keine klaren Zusagen, bei den Stahl- und Aluminiumzöllen sieht die Kommission weiteren Verhandlungsbedarf. Die Zinsen bleiben Gegenwind: Laut EZB-Protokoll hätte schon im Oktober eine große Zahl der Ratsmitglieder eine Erhöhung mitgetragen, für den 17.12. war ein Schritt zuletzt zu rund 93 % eingepreist (Morningstar, 26.11.). An der EZB-Spitze steht ein Wechsel an: Der Europäische Rat hat Pablo Hernández de Cos als Nachfolger von Christine Lagarde vorgeschlagen, die am 7.2.2027 geht. Die Frühindikatoren bleiben besser als die harten Daten: Ifo-Geschäftsklima 90,6 Punkte, BIP im dritten Quartal +0,1 %, die Arbeitslosigkeit stieg im November saisonbereinigt auf 3,025 Mio.; Frankreichs Wirtschaft schrumpfte im dritten Quartal um 0,2 %, S&P senkte am 27.11. den Ausblick für das Rating A+ auf negativ. Spanien hat am 29.11. den Wechsel gewählt: PP und Vox kommen zusammen auf 186 der 350 Sitze, Ministerpräsident Sánchez räumte die Niederlage ein; der Ibex 35 reagierte am 30.11. kaum (+0,04 %). Die deutsche Inflationsrate fiel im November auf 2,6 % (Kernrate 2,2 %), laut dpa-AFX vor allem wegen des Tankrabatts; am 1.12. folgt die Schätzung für den Euroraum (FactSet-Konsens 3,9 % nach 4,0 %). Die Deutsche Bank sieht den Stoxx 600 Ende 2027 bei 640.",
 "tl": [
 {
 "d": "2026-11-10",
@@ -1750,6 +1854,14 @@
 {
 "d": "2026-11-30",
 "t": "Wochenstart: Der Ibex 35 hatte am Freitag bei 19.386,60 Punkten geschlossen (+2,7 % in der Woche); nach den letzten zehn Parlamentswahlen stieg er nur einmal am ersten Handelstag danach (Perfil nach Bloomberg Línea). Vor der Entscheidung von S&P lag der Renditeabstand zehnjähriger französischer Anleihen zu Bundesanleihen bei 145 Basispunkten (4,74 gegen 3,29 %, Idéal Investisseur); die Reaktion auf den negativen Ausblick steht aus. Heute folgen die deutschen Verbraucherpreise (14:00 MEZ, sechs Bundesländer ab 10:00 MEZ) und das Gespräch der EU-Handelsminister mit dem US-Handelsbeauftragten Greer, am 1.12. die Schätzung für den Euroraum. Am 27.11. war Frankreichs Inflation für November mit 2,9 % gemeldet worden (harmonisiert 3,2 %), Spaniens mit 4,1 % nach 4,9 % (Admirals nach Insee und INE)."
+},
+{
+"d": "2026-11-30",
+"t": "Der DAX schließt 0,27 % tiefer bei 25.373,68 Punkten und verliert im November rund 1,7 %; der Euro Stoxx 50 endet kaum verändert bei 6.092,09 (dpa-AFX). Die deutsche Inflationsrate fällt im November nach vorläufigen Zahlen auf 2,6 % (Oktober 2,8 %), die Kernrate steigt auf 2,2 % (Destatis); Krämer (Commerzbank) erwartet nach dem Ende des Tankrabatts wieder mehr als 3 %. In Spanien schließt der Ibex 35 nach einem Anfangsplus von 1 % kaum verändert bei 19.394,1 Punkten, die zehnjährige Rendite sinkt leicht auf rund 3,8 % (Europa Press, El Confidencial). Die EU-Handelsminister erhalten vom US-Handelsbeauftragten Greer keine klaren Zusagen zu den Stahl- und Aluminiumzöllen (Agence Europe); Šefčovič meldet ernste Bedenken gegen den »MATCH Act« an, der laut AFP vor allem ASML träfe."
+},
+{
+"d": "2026-12-01",
+"t": "Um 11:00 MEZ veröffentlicht Eurostat die Schnellschätzung der Inflation im Euroraum für November (FactSet-Konsens 3,9 % nach 4,0 %)."
 }
 ],
 "src": [
@@ -1805,7 +1917,14 @@
 "perfil_ibex2911",
 "ii_oat2711",
 "adm_ecb2711",
-"ae_trade2611"
+"ae_trade2611",
+"dpa_dax3011",
+"destatis_vpi3011",
+"ep_ibex3011",
+"ec_ibex3011",
+"ae_trade3011",
+"afp_trade3011",
+"fac_res3011"
 ],
 "sym": "DAX",
 "lv": {
@@ -1836,7 +1955,7 @@
 "t": "Bitcoin im Risk-off",
 "kpi": "60.741 $",
 "sub": "Stand 22.11. · 30 % unter dem Sechsmonatshoch vom 21.09.",
-"sum": "Bitcoin fiel am 21.11. zeitweise auf rund 55.100 $, den tiefsten Stand seit September 2024, und pendelt seit dem 24.11. um 60.000 $; der Verfall von Optionen über rund 7 Mrd. $ am 27.11. blieb ohne Kurssprung, und die Erholung der Aktien machte der Kurs nicht mit. Die Woche bis 29.11. schloss er bei rund 60.000 $ (CoinLab) und damit zum achten Mal in Folge im Minus; länger war seit 2014 nur die Serie von neun Wochen im Jahr 2022 (The Defiant). Im November steht ein Minus von rund 23 % (CoinGlass). Aus den US-Spot-ETFs flossen am 27.11. weitere 389,0 Mio. $ ab, der achte Abflusstag in Folge; mit 5,78 Mrd. $ ist der November der schwächste Monat seit dem Start der Fonds (Farside). Strategy kaufte zuletzt 457 BTC zu durchschnittlich 64.898 $ und liegt mit einem Einstand von 75.446 $ im Minus; zum 30.11. fällt die Aktie aus den MSCI-Indizes (laut Strategy halten Indexfonds rund 3,1 % der Aktien), am selben Tag steht die nächste Wochenmeldung an, die Saylor am Sonntag auf X andeutete. Chamath Palihapitiya hält Bitcoin wegen der Fortschritte der KI für nach oben begrenzt, Saylor widerspricht.",
+"sum": "Bitcoin fiel am 21.11. zeitweise auf rund 55.100 $, den tiefsten Stand seit September 2024, und pendelt seit dem 24.11. um 60.000 $; der Verfall von Optionen über rund 7 Mrd. $ am 27.11. blieb ohne Kurssprung, und die Erholung der Aktien machte der Kurs nicht mit. Die Woche bis 29.11. schloss er bei rund 60.000 $ (CoinLab) und damit zum achten Mal in Folge im Minus; länger war seit 2014 nur die Serie von neun Wochen im Jahr 2022 (The Defiant). Den November beendete er bei rund 59.500 $ mit einem Minus von rund 23 % (CoinGlass, CoinGecko). Aus den US-Spot-ETFs flossen am 27.11. weitere 389,0 Mio. $ ab, der achte Abflusstag in Folge; mit 5,78 Mrd. $ ist der November der schwächste Monat seit dem Start der Fonds (Farside). Strategy kaufte in der Woche bis 29.11. weitere 1.195 BTC zu durchschnittlich 59.842 $, den größten Wochenkauf seit Ende September, und liegt mit einem Einstand von 75.424 $ im Minus; zum Handelsschluss am 30.11. fiel die Aktie aus den MSCI-Indizes (laut Strategy halten Indexfonds rund 3,1 % der Aktien). Chamath Palihapitiya hält Bitcoin wegen der Fortschritte der KI für nach oben begrenzt, Saylor widerspricht.",
 "tl": [
 {
 "d": "2026-09-21",
@@ -1925,6 +2044,10 @@
 {
 "d": "2026-11-29",
 "t": "Achte Verlustwoche in Folge: Bitcoin schließt die Woche bei rund 60.000 $ (CoinLab: 60.013 $, −2,1 %) und damit unter dem Schluss des Vorsonntags; länger war nach Daten von Bitfinex seit 2014 nur die Serie von neun Wochen im Jahr 2022 (The Defiant über Newisty). In der Woche pendelte der Kurs zwischen 64.603 $ am Montag und 57.300 $ am Mittwoch. Saylor deutet auf X eine weitere Kaufmeldung an (»The dots add up«), Schiff sieht keinen Grund zum Kaufen; Scaramucci behauptet, die Privatbank von J.P. Morgan empfehle 10 % Bitcoin-Anteil (unbelegt). Zum MSCI-Ausschluss am 30.11. beziffert Strategy den Bestand der Indexfonds auf rund 13 Mio. Aktien oder 3,1 %. Die Kursreihe des Desks endet am 28.11. (59.321 $)."
+},
+{
+"d": "2026-11-30",
+"t": "Strategy meldet für die Woche bis 29.11. den Kauf von 1.195 BTC zu durchschnittlich 59.842 $ (71,5 Mio. $), den fünften Wochenkauf in Folge und den größten seit Ende September; der Bestand steigt auf 852.500 BTC bei einem Einstand von 75.424 $ (Form 8-K, BitcoinTreasuries). Zum Handelsschluss fällt die Aktie aus den MSCI-Indizes. Bitcoin schließt den Monat bei rund 59.500 $ (Yahoo-Daten laut StatMuse) und verliert im November rund 23 %; das Vermögen der US-Spot-ETFs sank bis 27.11. auf 71,3 Mrd. $ nach 98,1 Mrd. Ende Oktober (SoSoValue laut Cointelegraph). Die Farside-Zahl für den 30.11. liegt noch nicht vor."
 }
 ],
 "src": [
@@ -1973,7 +2096,12 @@
 "et_schiff2811",
 "ut_scara2711",
 "mstr_msci",
-"btcmag_msci1111"
+"btcmag_msci1111",
+"sec_mstr3011",
+"bt_mstr3011",
+"ct_etf3011",
+"sm_btc3011",
+"cb_wood2911"
 ],
 "sym": "BTC",
 "px": "BTC",

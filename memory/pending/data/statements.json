@@ -11670,5 +11670,441 @@
 "t": "Im BBC-Gespräch (»Sunday with Laura Kuenssberg«, gesendet am 29.11., vorab aufgezeichnet) warnt Birol, ein harter Winter in Europa könne die Energiepreise noch höher treiben, wenn die Straße von Hormus nicht auf eine für den Markt überzeugende Weise geöffnet wird; Engpässe erwartet er nicht. Einen glaubwürdigen Weg zurück zum Energiesystem der Zeit vor dem Iran-Krieg sehe er nicht: Der Schock übertreffe die beiden Ölkrisen der 1970er-Jahre und den Gasschock nach Russlands Überfall auf die Ukraine zusammen.",
 "src": "bbc_birol2911",
 "sw": 15
+},
+{
+"id": "r16-01",
+"p": "burry",
+"d": "2026-11-30",
+"k": "Substack",
+"s": "bear",
+"a": [],
+"th": [
+"Positionierung",
+"Bewertung"
+],
+"st": [
+"rot",
+"nvda"
+],
+"ar": [
+"us",
+"mega",
+"fin"
+],
+"t": "Im Substack-Beitrag »Big, Safe Stocks?« vom 30.11. schreibt Burry, er sei wieder auf fallende Kurse eingestellt: Huangs Rückkehr lege die Schwäche von Nvidia offen, seine These zur KI-Blase gelte unverändert. Laut Stocktwits und Benzinga (Zweitberichte, der Volltext ist kostenpflichtig) hat er am 25. und 27.11. zehn als sicher geltende Aktien leer verkauft, darunter Apple, Costco, JPMorgan, Coca-Cola und Morgan Stanley, und Puts auf Apple, Apollo und Morgan Stanley gekauft. Am 25.11. hatte er sein Depot noch fast vollständig long genannt.",
+"src": "sub_burry3011",
+"chg": {
+"w": "Positionierung",
+"f": "fast vollständig long, nur Puts auf Palantir und MetLife (25.11.)",
+"t": "zehn neue Leerverkäufe und drei Put-Positionen, wieder auf fallende Kurse eingestellt (30.11.)",
+"dir": -1
+},
+"sw": 16
+},
+{
+"id": "r16-02",
+"p": "ackman",
+"d": "2026-11-29",
+"k": "Post",
+"s": "bull",
+"a": [],
+"th": [
+"Positionierung",
+"Fed & Zinsen"
+],
+"st": [
+"fed"
+],
+"ar": [
+"us",
+"zins"
+],
+"t": "Auf X schreibt Ackman am Sonntagabend (29.11., New Yorker Zeit), der Aktienmarkt sei für einen Kursanstieg zum Jahresende aufgestellt: Die Gewinne seien stark, Aktien recht günstig, Hedgefonds hätten massiv Hebel abgebaut, Privatanleger seien am Freitag zurückgekehrt. Die Fed erhöhe am 9.12. um 25 Basispunkte, Warsh werde aber nicht falkenhaft auftreten, weil sinkende Benzinpreise und straffere Finanzierungsbedingungen den Preisdruck dämpfen; danach kauften die Fonds wieder. Kurzfristige Prognosen nennt er selbst ein Narrenspiel.",
+"lv": "Fed +25 bp am 9.12., danach Kursanstieg zum Jahresende",
+"src": "x_ackman2911",
+"sw": 16
+},
+{
+"id": "r16-03",
+"p": "lee",
+"d": "2026-11-30",
+"k": "Research",
+"s": "bull",
+"a": [
+"SPX"
+],
+"th": [
+"S&P-Ziel 2027",
+"Positionierung"
+],
+"st": [
+"spx27"
+],
+"ar": [
+"us"
+],
+"t": "Im Jahresausblick vom 30.11. setzt Lee für den S&P 500 ein Ziel von 8.900 Punkten Ende 2027, rund 22 % über dem Schluss vom 27.11. (7.297,49). Bei CNBC nennt er 2027 das Jahr mit den besten Chancen auf einen zweistelligen Zuwachs seit 2023, auch 20 % seien möglich; der Rückgang sei am Ende oder schon vorbei. Privatanleger und Hedgefonds hätten ihr Risiko stark gesenkt, der Preisdruck aus Zöllen, Öl und Speicherchips lasse 2027 nach. Technologie soll führen, dazu Finanzen, Industrie und Gesundheit (Benzinga und Stocktwits nach CNBC).",
+"lv": "S&P 500 Ende 2027: 8.900",
+"src": "bz_lee3011",
+"sw": 16
+},
+{
+"id": "r16-04",
+"p": "saylor",
+"d": "2026-11-30",
+"k": "Handel",
+"s": "bull",
+"a": [
+"BTC"
+],
+"th": [
+"Krypto"
+],
+"st": [
+"btc"
+],
+"ar": [
+"krypto"
+],
+"t": "Strategy meldet am 30.11. per Form 8-K für die Woche vom 23. bis 29.11. den Kauf von 1.195 Bitcoin für 71,5 Mio. Dollar zu durchschnittlich 59.842 Dollar; der Bestand steigt auf 852.500 BTC (64,30 Mrd. Dollar, im Schnitt 75.424 Dollar). 22,8 Mio. Dollar stammen aus Aktienverkäufen, der Rest aus Barmitteln. Zugleich kaufte das Unternehmen Vorzugsaktien (STRC) für 227,1 Mio. Dollar zurück. Saylor bestätigt die Zahlen am selben Morgen auf X; zum Handelsschluss fällt die Aktie aus den MSCI-Indizes.",
+"lv": "Kauf zu Ø 59.842 $ · Ø-Einstand von Strategy: 75.424 $",
+"src": "sec_mstr3011",
+"sw": 16
+},
+{
+"id": "r16-05",
+"p": "ives",
+"d": "2026-11-30",
+"k": "Research",
+"s": "bull",
+"a": [
+"ANT"
+],
+"th": [
+"KI-Labore",
+"Bewertung"
+],
+"st": [
+"ant"
+],
+"ar": [
+"ailab"
+],
+"t": "Ives nimmt Anthropic am Montag, 30.11., mit »Outperform« und einem Kursziel von 120 Dollar in die Bewertung auf (laut Benzinga und StreetInsider): Die Aktie sei die erste reine Wette auf den Preis von Intelligenz am öffentlichen Markt, jede Preissenkung habe bisher überproportional mehr Nutzung gebracht. Als Risiken nennt er schwankende Margen, die Spotpreise für Rechenleistung und politischen Druck auf den Bau von Rechenzentren; kurzfristig rechnet er mit einer holprigen Strecke.",
+"lv": "Outperform, Kursziel 120 $",
+"src": "bz_ives3011",
+"sw": 16
+},
+{
+"id": "r16-06",
+"p": "cramer",
+"d": "2026-11-30",
+"k": "Interview",
+"s": "bull",
+"a": [
+"ANT"
+],
+"th": [
+"KI-Labore",
+"Stimmung"
+],
+"st": [
+"ant",
+"capex"
+],
+"ar": [
+"ailab",
+"mega"
+],
+"t": "Bei »Mad Money« am Montag, 30.11. (laut Benzinga), nennt Cramer Anthropic statt Nvidia den Schlüssel zu diesem Markt: Vor Thanksgiving habe die Börse den Börsengang als Fehlschlag abgeschrieben, der Sprung um fast 16 % auf den höchsten Schluss seit dem Debüt ändere das Bild zum Besseren. Die Nachfrage nach Rechenleistung sei unersättlich; als weitere Gewinner nennt er Meta, Amazon, Microsoft und Alphabet sowie Speicher- und Glasfaserwerte. OpenAI könne früher an die Börse kommen als gedacht.",
+"src": "bz_cramer3011",
+"sw": 16
+},
+{
+"id": "r16-07",
+"p": "huang",
+"d": "2026-11-30",
+"k": "Kommentar",
+"s": "neut",
+"a": [
+"NVDA"
+],
+"th": [
+"Regulierung",
+"Governance"
+],
+"st": [
+"nvda"
+],
+"ar": [
+"semis"
+],
+"t": "In der Mitteilung vom 30.11., mit der Nvidia seine Programme für nationale Sicherheit und Exportkontrolle ausweitet, nennt Huang den Schutz der nationalen Sicherheit der USA und ihrer technologischen Führung Kernprioritäten des Unternehmens; man arbeite dazu mit Kongress und Regierung zusammen. Neocloud-Anbieter außerhalb der USA müssen künftig das Werkzeug Fleet Intelligence nutzen, mit dem sich Identität und Standort der Chips für Prüfungen der Exportbehörde nachweisen lassen (bisher über 100.000 Rechenzentrums-GPUs); dazu kommen ein Chief Compliance Officer mit Berichtsweg an CEO und Verwaltungsrat und ein Team für nationale Sicherheit.",
+"src": "nvda_pr3011",
+"sw": 16
+},
+{
+"id": "r16-08",
+"p": "amodei",
+"d": "2026-11-30",
+"k": "Beitrag",
+"s": "neut",
+"a": [
+"ANT"
+],
+"th": [
+"KI-Labore",
+"Regulierung"
+],
+"st": [
+"ant"
+],
+"ar": [
+"ailab"
+],
+"lv": "Vortraining des nächsten Modells mindestens sechs Wochen später",
+"t": "In einem am 30.11. veröffentlichten Aufsatz (»We Must Pace the Frontier, Part 2«, laut The Motley Fool und Benzinga) teilt Amodei mit, Anthropic verschiebe das Vortraining seines nächsten Spitzenmodells um mindestens sechs Wochen. Er schlägt ein KI-Gesetz mit fünf Bausteinen vor: Risikobewertungen, strenge Tests und Prüfungen, eingebettete Prüfer, eine Wartezeit von 60 bis 90 Tagen, bevor ein Spitzenmodell beim Bau des nächsten hilft, und einen Mechanismus, der das Tempo an der Spitze begrenzt. Zweitberichte; der Aufsatz selbst war nicht abrufbar.",
+"src": "fool_ant3011",
+"sw": 16
+},
+{
+"id": "r16-09",
+"p": "siegel",
+"d": "2026-11-30",
+"k": "Brief",
+"s": "bull",
+"a": [],
+"th": [
+"Fed & Zinsen",
+"Makro"
+],
+"st": [
+"fed"
+],
+"ar": [
+"us",
+"zins"
+],
+"lv": "Fed +25 bp im Dezember, kein schärferer Straffungszyklus",
+"t": "Im Wochenkommentar vom 30.11. (»Markets Search for a Bottom as Economic Fundamentals Improve«) findet Siegel das Konjunkturbild deutlich günstiger als die Stimmung an den Märkten: Das Wachstum im dritten Quartal sei nach oben revidiert, das vierte Quartal sehe ermutigend aus, die Produktivität bessere sich. Eine Erhöhung um 25 Basispunkte im Dezember sei eingepreist und wahrscheinlich, sofern die Finanzmärkte nicht deutlich nachgeben; den Auftakt zu einem schärferen Straffungszyklus erwartet er nicht.",
+"src": "wt_siegel3011",
+"sw": 16
+},
+{
+"id": "r16-10",
+"p": "kraemer",
+"d": "2026-11-30",
+"k": "Kommentar",
+"s": "warn",
+"a": [],
+"th": [
+"Makro",
+"Europa"
+],
+"st": [
+"eu"
+],
+"ar": [
+"eu",
+"zins"
+],
+"lv": "Inflation nach der Jahreswende wieder über 3 %",
+"t": "Zum Rückgang der deutschen Inflationsrate auf 2,6 % im November sagt Krämer laut dpa-AFX, die Daten seien kein Anlass zur Entwarnung: Der Rückgang gehe vor allem auf den Tankrabatt zurück; falle er nach der Jahreswende weg, dürfte die Rate wieder über 3 % liegen.",
+"src": "dpa_dax3011",
+"sw": 16
+},
+{
+"id": "r16-11",
+"p": "wilson",
+"d": "2026-11-30",
+"k": "Research",
+"s": "bull",
+"a": [
+"SPX",
+"AVGO",
+"GOOGL"
+],
+"th": [
+"Positionierung",
+"Halbleiter"
+],
+"st": [
+"spx27",
+"rot",
+"capex"
+],
+"ar": [
+"us",
+"semis"
+],
+"t": "In der Wochennotiz vom 30.11. erklärt das Team um Wilson die im Juni begonnene Korrektur für beendet; die nächste Etappe des Bullenmarkts beginne. Anleger sollten nicht auf Klarheit über die Fed warten, die Finanzierungsbedingungen seien schon so straff wie 2022. Die Bank rät, Zykliker und einzelne KI-Werte wie Broadcom und Alphabet aufzustocken (Bloomberg); Zweitberichte nennen zehn neue Werte auf der Kaufliste, darunter TSMC, ASML, Seagate und Lam Research, und 14 % Gewinnwachstum für 2027.",
+"lv": "Korrektur seit Juni beendet",
+"src": "bb_wilson3011",
+"sw": 16
+},
+{
+"id": "r16-12",
+"p": "yardeni",
+"d": "2026-11-30",
+"k": "Research",
+"s": "bull",
+"a": [
+"SPX"
+],
+"th": [
+"Stimmung",
+"Bewertung"
+],
+"st": [
+"spx27"
+],
+"ar": [
+"us"
+],
+"t": "In den QuickTakes vom 30.11. werten Yardeni, Abbott und Griepentrog den Sprung des VIX über 35 am 20.11. als Gegenindikator: Seit 1990 stieg der S&P 500 im Jahr nach dem ersten solchen Ausschlag im Schnitt um 17,7 % (Median 20,4 %), in 15 von 18 Fällen; seit dem jüngsten Signal liegt er bis 27.11. 3,9 % höher. Bei CNBC sagt Yardeni am selben Tag, der Bullenmarkt sei intakt und Rücksetzer seien Kaufgelegenheiten; es bleibt bei 7.500 Punkten zum Jahresende und 8.500 bis 9.000 für 2027 (CNBC laut Seeking Alpha). Ein langsamerer KI-Ausbau könne ihn tragfähiger machen.",
+"lv": "S&P 500 im Jahr nach VIX über 35: im Schnitt +17,7 % (seit 1990)",
+"src": "yqt_3011",
+"sw": 16
+},
+{
+"id": "r16-13",
+"p": "elerian",
+"d": "2026-11-30",
+"k": "Beitrag",
+"s": "warn",
+"a": [],
+"th": [
+"Makro",
+"Stimmung"
+],
+"st": [
+"fed",
+"capex"
+],
+"ar": [
+"us"
+],
+"t": "In einem Gastbeitrag für die Financial Times vom 30.11. erwartet El-Erian laut Business Insider, dass 2027 für Weltwirtschaft und Märkte ein Jahr des Ausbruchs wird, im Guten oder im Schlechten: 2026 hätten sie wiederholten Belastungen standgehalten, die heftigen Kursausschläge der letzten Wochen zeigten, womit sie im kommenden Jahr ringen. Er nennt vier Risiken, darunter eine Rezession und einen »Unfall« im Finanzsystem rund um KI; die beiden anderen stehen im frei lesbaren Teil nicht (Sekundärquelle, FT-Text hinter der Bezahlschranke).",
+"src": "bi_elerian3011",
+"sw": 16
+},
+{
+"id": "r16-14",
+"p": "chanos",
+"d": "2026-11-29",
+"k": "Post",
+"s": "warn",
+"a": [],
+"th": [
+"KI-Capex",
+"KI-Kredit"
+],
+"st": [
+"capex"
+],
+"ar": [
+"aiinfra"
+],
+"t": "Auf X antwortet Chanos am 29.11. auf den Hinweis, der Rechenzentrumsbetreiber IREN habe einen kurzfristigen KI-Cloud-Vertrag zu 40 Mio. $ je Megawatt und Jahr gemeldet, weit über den früheren Abschlüssen mit Microsoft und Nvidia: Solche Beträge tauchten nie in den Abschlüssen oder im kurzfristigen Ausblick auf, seien aber eine großartige Erzählung für Anleger. TIKR (30.11.) gibt den Beitrag wieder und verweist darauf, dass IRENs Wandelanleihe bis 2033 am 25.11. bei rund 40 Cent je Dollar notierte.",
+"src": "tikr_chanos3011",
+"sw": 16
+},
+{
+"id": "r16-15",
+"p": "wood",
+"d": "2026-11-29",
+"k": "Post",
+"s": "bull",
+"a": [
+"BTC"
+],
+"th": [
+"Krypto"
+],
+"st": [
+"btc"
+],
+"ar": [
+"krypto"
+],
+"t": "Auf X stimmt Wood am Abend des 29.11. (New Yorker Zeit) Chris Burniske von Placeholder zu: Bitcoin sei ein antifragiler Wert in einem quelloffenen Umfeld, das KI-gestützte Angreifer inzwischen erkenne und abwehre; Krypto schlage sich vermutlich deutlich besser als Banken mit geschlossenen, durch Zukäufe zusammengestückelten Systemen. Crypto Briefing gibt den Beitrag im Wortlaut wieder; der Tag ist aus der Veröffentlichungszeit des Berichts (29.11., 23:47 Uhr New York) abgeleitet.",
+"da": 1,
+"src": "cb_wood2911",
+"sw": 16
+},
+{
+"id": "r16-16",
+"who": "Kevin Hassett",
+"org": "Nationaler Wirtschaftsrat der USA, Direktor",
+"d": "2026-11-29",
+"k": "Interview",
+"s": "warn",
+"a": [
+"NVDA"
+],
+"th": [
+"Regulierung",
+"Geopolitik"
+],
+"st": [
+"nvda"
+],
+"ar": [
+"semis"
+],
+"t": "Bei CNN (»State of the Union«) sagt Trumps Wirtschaftsberater am Sonntag, 29.11., die Exportkontrollen für Hochleistungschips würden verschärft, falls sich bestätige, dass einige der modernsten Chips in chinesische Hände gelangt sind; für die nächste Chipgeneration gälten ohnehin strengere Verfahren. Die Folgen der Vorgänge um Jensen Huang spielt er herunter: Solche Chips seien bald veraltet. Bloomberg-Bericht; Trump sagt am selben Tag, China solle keine Blackwell-Chips bekommen.",
+"src": "bb_hassett3011",
+"sw": 16
+},
+{
+"id": "r16-17",
+"who": "Maroš Šefčovič",
+"org": "EU-Kommission, Handelskommissar",
+"d": "2026-11-30",
+"k": "Kommentar",
+"s": "warn",
+"a": [],
+"th": [
+"Geopolitik",
+"Europa"
+],
+"st": [
+"eu"
+],
+"ar": [
+"eu"
+],
+"t": "Nach der Videoschalte der EU-Handelsminister mit dem US-Handelsbeauftragten Greer sagt Šefčovič am 30.11., im Streit um die US-Zölle auf Stahl- und Aluminiumprodukte seien weitere Fortschritte nötig; für EU-Exporte von rund 22 Mrd. Euro im Jahr gälten weiter höhere Sätze als die vereinbarte Obergrenze von 15 %. Den Vorwurf, Europa verursache Überkapazitäten, weist er zurück. Gegen den Entwurf des »MATCH Act«, der Verbündete zu schärferen Chip-Exportkontrollen gegenüber China zwingen würde, habe die EU ernste Bedenken: Kontrollen unter Verbündeten müssten vereinbart, nicht aufgezwungen werden (AFP).",
+"src": "afp_trade3011",
+"sw": 16
+},
+{
+"id": "r16-18",
+"who": "Jeff Pu",
+"org": "GF Securities",
+"d": "2026-11-30",
+"da": 1,
+"k": "Research",
+"s": "bull",
+"a": [
+"ANT"
+],
+"th": [
+"KI-Labore"
+],
+"st": [
+"ant"
+],
+"ar": [
+"ailab"
+],
+"lv": "annualisierte Umsatzrate 89,1 Mrd. $",
+"t": "In einer Notiz, über die am 30.11. mehrere Medien berichten (der Tag der Notiz ist nicht genannt), schätzt Pu die annualisierte Umsatzrate von Anthropic zu Dezemberbeginn auf 89,1 Mrd. Dollar nach 81 Mrd. Ende Oktober; das Unternehmen liege auf Kurs zum Konsens von 21,8 Mrd. Dollar Umsatz im vierten Quartal, rund 28 % mehr als im dritten. Den Ausverkauf der KI-Aktien hält er laut Benzinga für übertrieben.",
+"fx": {
+"t": "Investing.com führt den Anstieg der Aktie im frühen Handel am 30.11. (+8,3 % auf 99,53 $) auf die Notiz zurück; zum Schluss stand ein Plus von 15,9 % auf 106,45 $, das Benzinga und Proactive auch mit der MSCI-Aufnahme und weiteren Meldungen verbinden.",
+"src": "inv_ant3011"
+},
+"src": "bz_ant3011",
+"sw": 16
 }
 ]

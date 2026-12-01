@@ -199,9 +199,9 @@
 },
 {
 "d": "2026-11-30",
-"t": "Vorläufige Verbraucherpreise für November: Deutschland am 30.11. (Oktober: 2,8 %), Euroraum am 1.12. (FactSet-Konsens 3,9 % nach 4,0 %, Kernrate 2,6 %)",
+"t": "Vorläufige Verbraucherpreise für November: Deutschland am 30.11. bei 2,6 % (Oktober 2,8 %; Kernrate 2,2 %, Destatis), Euroraum am 1.12. (FactSet-Konsens 3,9 % nach 4,0 %, Kernrate 2,6 %)",
 "k": "Daten",
-"src": "adm_wk2611",
+"src": "destatis_vpi3011",
 "e": "2026-12-01",
 "st": "eu",
 "aff": [
@@ -222,11 +222,11 @@
 },
 {
 "d": "2026-11-30",
-"t": "EU-Handelsminister beraten in Brüssel über die Handelsbeziehungen zu den USA; beim Arbeitsessen ist der US-Handelsbeauftragte Greer per Video zugeschaltet",
+"t": "EU-Handelsminister berieten in Brüssel über die Handelsbeziehungen zu den USA; der per Video zugeschaltete US-Handelsbeauftragte Greer gab laut Agence Europe keine klaren Zusagen zu den Stahl- und Aluminiumzöllen. Die Kommission will ihr Paket zur Diversifizierung des Handels im Dezember vorlegen (Rat der EU)",
 "k": "Markt",
 "tm": "ab 10:00 MEZ",
 "st": "eu",
-"src": "fac_3011",
+"src": "ae_trade3011",
 "aff": [
 "DAX",
 "SX5E"
@@ -234,9 +234,9 @@
 },
 {
 "d": "2026-11-30",
-"t": "Cyber Monday: Adobe erwartet erstmals mehr als 15 Mrd. $ Online-Umsatz an einem Tag (15,1 Mrd. $, +6,2 %). Am Black Friday waren es endgültig 13,1 Mrd. $ (+11,1 %, über der Prognose von 12,9 Mrd. $); Mastercard meldet für den Tag +5,8 % Einzelhandelsumsatz ohne Autos und Benzin",
+"t": "Cyber Monday: Adobe erwartet bis zu 15,6 Mrd. $ Online-Umsatz (+7 bis 10 %; zuvor 15,1 Mrd. $), der Endwert steht aus (Reuters). Am Black Friday waren es endgültig 13,1 Mrd. $ (+11,1 %)",
 "k": "Daten",
-"src": "ap_bf2811",
+"src": "rt_cyber3011",
 "aff": [
 "AMZN",
 "XLY"
@@ -244,21 +244,21 @@
 },
 {
 "d": "2026-11-30",
-"t": "Brent: Der Januar-Kontrakt läuft aus, Frontkontrakt wird der Februar-Kontrakt, der am 27.11. rund 4,50 $ tiefer notierte; die Kursreihe kann dadurch springen",
+"t": "Brent: Der Januar-Kontrakt ist bei 95,66 $ ausgelaufen; Frontkontrakt ist jetzt der Februar-Kontrakt (Schluss 30.11.: 90,44 $). Die Kursreihe springt mit dem nächsten Abruf um rund 5 $, ohne dass der Markt sich so bewegt hat (Reuters)",
 "k": "Markt",
 "st": "gold",
-"src": "ice_brent2711",
+"src": "rt_oil3011",
 "aff": [
 "BRENT"
 ]
 },
 {
 "d": "2026-11-30",
-"t": "US-Daten: Chicago PMI für November (Prognose 55,7 nach 55,3 laut Umfrage des Wall Street Journal; FXEmpire nennt 54,2)",
+"t": "US-Daten: Chicago PMI für November bei 57,4 (Konsens 55,0, Oktober 55,3); der Auftragsbestand steigt auf den höchsten Stand seit Mai 2022 (Econoday)",
 "k": "Daten",
 "tm": "15:45 MEZ",
 "st": "fed",
-"src": "wsj_wk2711",
+"src": "econ_chi3011",
 "aff": [
 "SPX",
 "UST10"
@@ -289,11 +289,11 @@
 },
 {
 "d": "2026-11-30",
-"t": "Fundstrat: Tom Lee stellt seinen Ausblick 2027 vor (Webinar), mit Jahresendziel für den S&P 500",
+"t": "Fundstrat: Tom Lee nennt im Ausblick 2027 ein Ziel von 8.900 Punkten für den S&P 500 Ende 2027 (Benzinga nach CNBC)",
 "k": "Markt",
 "tm": "21:00 MEZ",
 "st": "spx27",
-"src": "fs_lee3011",
+"src": "bz_lee3011",
 "aff": [
 "SPX"
 ]
@@ -323,14 +323,15 @@
 {
 "d": "2026-12-01",
 "e": "2026-12-02",
-"t": "Nvidia: Ausschüsse des Repräsentantenhauses befragen Jensen Huang hinter verschlossenen Türen (1.12.) und Chefjurist Tim Teter (2.12.)",
+"t": "Nvidia: Der Auswärtige Ausschuss und der China-Sonderausschuss des Repräsentantenhauses befragen Jensen Huang hinter verschlossenen Türen (1.12.) und Chefjurist Tim Teter (2.12.); der Geheimdienstausschuss ist nicht beteiligt (Mitteilung des Ausschusses, IANS)",
 "k": "Markt",
 "st": "nvda",
-"src": "cnbc_nvda6q",
+"src": "hfac_huang0112",
 "aff": [
 "NVDA",
 "SMH"
-]
+],
+"tm": "jeweils 15:00 MEZ"
 },
 {
 "d": "2026-12-01",
@@ -508,6 +509,16 @@
 "TSM",
 "SMH"
 ]
+},
+{
+"d": "2026-12-10",
+"t": "Deutschland: endgültige Verbraucherpreise für November (vorläufig 2,6 %, Kernrate 2,2 %)",
+"k": "Daten",
+"st": "eu",
+"aff": [
+"DAX"
+],
+"src": "destatis_vpi3011"
 },
 {
 "d": "2026-12-11",

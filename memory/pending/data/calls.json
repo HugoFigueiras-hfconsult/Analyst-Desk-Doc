@@ -490,5 +490,29 @@
 "t": "Micron: Kursziel 1.100 $ (zuvor 1.625 $), Kaufen",
 "note": "Einzelquelle TIKR; Bezug ist der Schluss vom 25.11.",
 "stm": "r15-05"
+},
+{
+"id": "c47",
+"p": "ives",
+"d": "2026-11-30",
+"a": "ANT",
+"dir": "ziel",
+"tgt": 120,
+"t": "Anthropic: Kursziel 120 $, Outperform (Erststudie)",
+"note": "Zeithorizont nicht genannt; Schluss am 30.11.: 106,45 $ (Benzinga).",
+"stm": "r16-05"
+},
+{
+"id": "c48",
+"p": "lee",
+"d": "2026-11-30",
+"a": "SPX",
+"dir": "ziel",
+"tgt": 8900,
+"by": "2027-12-31",
+"ref": 7297.49,
+"t": "S&P 500 bei 8.900 Ende 2027",
+"note": "Bezug ist der Schluss vom 27.11.",
+"stm": "r16-03"
 }
 ]
