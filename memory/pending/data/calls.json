@@ -514,5 +514,17 @@
 "t": "S&P 500 bei 8.900 Ende 2027",
 "note": "Bezug ist der Schluss vom 27.11.",
 "stm": "r16-03"
+},
+{
+"id": "c49",
+"p": "moore",
+"d": "2026-11-30",
+"a": "AVGO",
+"dir": "ziel",
+"tgt": 505,
+"ref": 312.34,
+"t": "Broadcom: Kursziel 505 $, neuer Top Pick im Halbleitersektor",
+"note": "Zeithorizont nicht genannt; Bezug ist der Schluss vom 27.11.",
+"stm": "r17-09"
 }
 ]

@@ -11863,8 +11863,8 @@
 "ailab"
 ],
 "lv": "Vortraining des nächsten Modells mindestens sechs Wochen später",
-"t": "In einem am 30.11. veröffentlichten Aufsatz (»We Must Pace the Frontier, Part 2«, laut The Motley Fool und Benzinga) teilt Amodei mit, Anthropic verschiebe das Vortraining seines nächsten Spitzenmodells um mindestens sechs Wochen. Er schlägt ein KI-Gesetz mit fünf Bausteinen vor: Risikobewertungen, strenge Tests und Prüfungen, eingebettete Prüfer, eine Wartezeit von 60 bis 90 Tagen, bevor ein Spitzenmodell beim Bau des nächsten hilft, und einen Mechanismus, der das Tempo an der Spitze begrenzt. Zweitberichte; der Aufsatz selbst war nicht abrufbar.",
-"src": "fool_ant3011",
+"t": "In einem am 30.11. veröffentlichten Aufsatz (»We Must Pace the Frontier, Part 2«) teilt Amodei mit, Anthropic habe das Vortraining seines nächsten Spitzenmodells um mindestens sechs Wochen von November auf Januar verschoben, vor allem um die Modellgewichte besser zu schützen und die Ausrichtung des Modells zu verbessern; ein Sicherheitsvorfall sei nicht der Grund. Er schlägt ein KI-Gesetz mit fünf Bausteinen vor: Risikobewertungen, strenge Tests und Prüfungen, eingebettete Prüfer, eine Wartezeit von 60 bis 90 Tagen, bevor ein Spitzenmodell beim Bau des nächsten hilft, und einen Mechanismus, der das Tempo an der Spitze begrenzt.",
+"src": "amodei_essay3011",
 "sw": 16
 },
 {
@@ -12106,5 +12106,312 @@
 },
 "src": "bz_ant3011",
 "sw": 16
+},
+{
+"id": "r17-01",
+"p": "huang",
+"d": "2026-12-01",
+"k": "Kommentar",
+"s": "neut",
+"a": [
+"NVDA"
+],
+"th": [
+"Regulierung",
+"Governance"
+],
+"st": [
+"nvda"
+],
+"ar": [
+"semis"
+],
+"t": "In der schriftlichen Eröffnungserklärung zur nicht öffentlichen Befragung durch den Auswärtigen Ausschuss und den China-Sonderausschuss des Repräsentantenhauses (1.12.) versichert Huang, nach seiner Überzeugung habe Nvidia alle Exportkontroll- und Sicherheitsgesetze eingehalten und keine beschränkten Chips an Kunden verkauft, bei denen es eine Umleitung nach China annahm. Megaspeed habe nach seinem besten Wissen keine Chips umgeleitet, und er glaube nicht, Alice Huang je vertrauliche Informationen gegeben zu haben. Abgeordnete beider Parteien zeigten sich nach der Befragung unzufrieden (CNBC, Politico).",
+"src": "cnbc_huang0112",
+"sw": 17
+},
+{
+"p": "ives",
+"d": "2026-12-01",
+"k": "Research",
+"s": "bull",
+"a": [
+"NVDA"
+],
+"th": [
+"Governance",
+"Halbleiter"
+],
+"st": [
+"nvda"
+],
+"ar": [
+"semis"
+],
+"t": "In einer Notiz vom Dienstag, 1.12. (laut Stocktwits), wertet Ives es als gut für die Aktie, dass Jensen Huang den Abgeordneten Rede und Antwort steht, statt die Aussage zu verweigern: Huang nehme die erwartete Haltung ein, die erste Kursreaktion dürfte freundlich ausfallen. Erledigt sei die Sache damit nicht. Es folgten in dieser Woche und in den kommenden Monaten weitere Untersuchungen zu Huang, Nvidia und der Rolle von Alice Huang, der Gründerin des Kunden Megaspeed; Ives spricht vom Auftakt einer wilden Woche.",
+"id": "r17-02",
+"src": "stw_ives0112",
+"sw": 17
+},
+{
+"p": "cramer",
+"d": "2026-12-01",
+"k": "Interview",
+"s": "bull",
+"a": [
+"MU",
+"ANT"
+],
+"th": [
+"KI-Blase",
+"KI-Capex"
+],
+"st": [
+"capex",
+"ant"
+],
+"ar": [
+"semis",
+"ailab"
+],
+"t": "Bei »Mad Money« am Dienstag, 1.12. (CNBC), rät Cramer, den KI-Handel nicht zu verlassen; der Handelstag habe gezeigt, warum. An Micron und Anthropic macht er fest, dass die heutige Phase des KI-Ausbaus nicht der Zeit vor dem Platzen der Dotcom-Blase im März 2000 gleiche. Wer umschichte, lande bei Aktien ohne echten Rückhalt und ohne die Gewinndynamik, die ein Anstieg von Dauer brauche. Von der Zusammenfassung des Senders sind nur Überschrift, Kernsatz und ein Zitat frei lesbar.",
+"id": "r17-03",
+"src": "cnbc_cramer0112",
+"sw": 17
+},
+{
+"p": "yardeni",
+"d": "2026-12-01",
+"k": "Research",
+"s": "bull",
+"a": [
+"SPX"
+],
+"th": [
+"KI-Blase",
+"Makro"
+],
+"st": [
+"capex"
+],
+"ar": [
+"us"
+],
+"lv": "S&P 500 seit dem Tief vom 20.11.: +7,1 %",
+"t": "In den QuickTakes vom 1.12. (»Tug-of-War: Bullish Economic Facts Beating Bearish AI Fears«) weinen Yardeni und Griepentrog dem November keine Träne nach: Die Märkte hätten zunehmend ein Platzen des KI-Investitionsbooms und einen folgenden Abschwung der US-Wirtschaft eingepreist, die Fundamentaldaten hätten das Ausmaß dieser KI-Panik am Aktienmarkt aber nicht gerechtfertigt. Seit dem Tief vom 20.11. liege der S&P 500 bis zum 1.12. um 7,1 % höher. Frei lesbar ist nur der Anfang des Beitrags.",
+"id": "r17-04",
+"src": "yqt_0112",
+"sw": 17
+},
+{
+"p": "elerian",
+"d": "2026-12-01",
+"k": "Post",
+"s": "warn",
+"a": [
+"UST10",
+"DXY"
+],
+"th": [
+"Makro",
+"Fed & Zinsen"
+],
+"st": [
+"fed"
+],
+"ar": [
+"zins"
+],
+"lv": "Rendite zehnjähriger US-Staatsanleihen wieder bei 5 %",
+"t": "Auf X hebt El-Erian am 1.12. drei Marktbewegungen hervor: Die Rendite zehnjähriger US-Staatsanleihen notiere am Morgen wieder bei 5 %. Die anhaltende Dollarstärke passe zu den Unterschieden in Konjunktur und Finanzlage zwischen den Ländern, erschwere aber Industrie- wie Schwellenländern mit unausgewogener Politik das Leben. Und sowohl das schwächere Niveau des Yen als auch der Weg dorthin dürften in Tokio die Alarmglocken läuten lassen.",
+"id": "r17-05",
+"src": "x_elerian0112",
+"sw": 17
+},
+{
+"p": "saylor",
+"d": "2026-12-01",
+"k": "Post",
+"s": "bull",
+"a": [
+"BTC"
+],
+"th": [
+"Krypto"
+],
+"st": [
+"btc"
+],
+"ar": [
+"krypto"
+],
+"t": "Saylor rechnet am 1.12. auf X vor, Strategy habe bis einschließlich November 2026 rund 180.000 Bitcoin hinzugekauft, während die Miner etwa 150.000 erzeugt hätten; bis zum Jahr 2140 seien nur noch rund 880.000 Bitcoin zu schürfen. Die Nachfrage nach »Digital Credit«, wie das Unternehmen seine mit Bitcoin unterlegten Vorzugsaktien nennt, könne den Kauf dieser Menge oder von mehr finanzieren. Der Beitrag erschien am ersten Handelstag nach dem Ausschluss der Aktie aus den MSCI-Indizes.",
+"id": "r17-06",
+"src": "x_saylor0112",
+"sw": 17
+},
+{
+"id": "r17-07",
+"who": "Rob Oliver",
+"org": "Baird",
+"d": "2026-12-01",
+"k": "Research",
+"s": "bull",
+"a": [
+"ANT"
+],
+"th": [
+"KI-Labore",
+"Bewertung"
+],
+"st": [
+"ant"
+],
+"ar": [
+"ailab"
+],
+"lv": "Outperform, Kursziel 125 $",
+"t": "Baird nimmt Anthropic am 1.12. mit »Outperform« und einem Kursziel von 125 Dollar in die Bewertung auf: Der Vorsprung bei Unternehmenskunden und die bessere Ausnutzung der Rechenleistung wögen die Sorgen um den Sektor auf, die Stimmung gegenüber KI sei zu pessimistisch, 2027 werde ein starkes Jahr für Einführung und Ausgaben. Oliver rechnet mit 138 Mrd. Dollar Umsatz 2027 und 261 Mrd. Dollar 2028; 11.900 Kunden mit mehr als 100.000 Dollar Ausgaben stehen für rund 74 % des Umsatzes. Als Risiken nennt er den Wettbewerb durch Alphabet, Microsoft, OpenAI und offene Modelle (Investing.com).",
+"src": "inv_baird0112",
+"sw": 17
+},
+{
+"id": "r17-08",
+"who": "Andreas Lipkow",
+"org": "CMC Markets",
+"d": "2026-12-01",
+"k": "Kommentar",
+"s": "bull",
+"a": [
+"DAX"
+],
+"th": [
+"Europa",
+"Stimmung"
+],
+"st": [
+"eu"
+],
+"ar": [
+"eu"
+],
+"t": "Zum Dezemberauftakt (DAX +0,73 % auf 25.558,80 Punkte) sieht Lipkow die Börsenampeln weiter auf Grün: Aus der anfänglichen Schnäppchenjagd könne eine Weihnachtsrally werden, die ihren Namen verdient. Dafür brauche es aber eine breitere Kaufbewegung über die wenigen Technologiewerte im DAX hinaus; der Halbleitersektor allein werde den Markt nicht dauerhaft tragen. Wiedergabe nach dpa-AFX.",
+"src": "dpa_dax0112",
+"sw": 17
+},
+{
+"id": "r17-09",
+"p": "moore",
+"d": "2026-11-30",
+"k": "Research",
+"s": "bull",
+"a": [
+"AVGO"
+],
+"th": [
+"Halbleiter",
+"KI-Capex"
+],
+"st": [
+"capex",
+"nvda"
+],
+"ar": [
+"semis"
+],
+"lv": "Broadcom: Top Pick, Kursziel 505 $",
+"chg": {
+"w": "Top Pick im Halbleitersektor",
+"a": "AVGO",
+"f": "Nvidia",
+"t": "Broadcom",
+"dir": 1
+},
+"t": "Moore macht Broadcom am 30.11. zum neuen Top Pick im Halbleitersektor und nennt ein Kursziel von 505 Dollar, rund 62 % über dem Schluss vom 27.11. Nvidia, bisher sein Favorit, hatte er nach den Turbulenzen in der Führung von der Liste genommen; die Einstufung »Overweight« bleibt. Broadcom hänge kaum an China und an offenen chinesischen KI-Modellen, Berichte über schwächere Bestellungen nennt er kategorisch falsch. Insgesamt zieht Morgan Stanley Rechenchips den Speicherwerten vor und sieht Strom, Flächen und Genehmigungen als kommenden Engpass des KI-Ausbaus (Investing.com, Zhitong Finance).",
+"src": "inv_moore3011",
+"sw": 17
+},
+{
+"id": "r17-10",
+"p": "lagarde",
+"d": "2026-11-30",
+"k": "Rede",
+"s": "neut",
+"a": [],
+"th": [
+"Fed & Zinsen",
+"Europa"
+],
+"st": [
+"eu"
+],
+"ar": [
+"eu",
+"zins"
+],
+"t": "In ihrer letzten Anhörung vor dem Wirtschafts- und Währungsausschuss des Europaparlaments (Brüssel, 30.11.) nennt Lagarde ein maßvolles Vorgehen bei den Zinsen weiter angemessen: Die EZB entscheide von Sitzung zu Sitzung nach Datenlage und lege sich auf keinen Zinspfad fest. Die Risiken für die Inflation seien aufwärts, die für das Wachstum abwärts gerichtet; die Löhne reagierten bisher nicht wesentlich auf den Energieschock, das Wachstum 2026 dürfte über der Projektion vom September liegen. Höhere Finanzierungskosten würden die Konjunktur in den nächsten Monaten bremsen.",
+"src": "ecb_lagarde3011",
+"sw": 17
+},
+{
+"p": "chamath",
+"d": "2026-11-30",
+"k": "Post",
+"s": "bull",
+"a": [
+"ANT"
+],
+"th": [
+"KI-Labore",
+"Bewertung"
+],
+"st": [
+"ant"
+],
+"ar": [
+"ailab"
+],
+"t": "Chamath kommentiert am 30.11. auf X eine Auswertung von Social Capital zu den Zahlen von Anthropic mit den Worten, das Unternehmen sei im Grunde profitabel gewesen. Laut dem Beitrag seines Hauses ist der Nettoverlust von 104,0 Mrd. Dollar in den ersten neun Monaten 2026 überwiegend nicht zahlungswirksam: 94,3 Mrd. Dollar entfallen auf die bilanzielle Bewertung der Wandelanleihen, deren Wert mit der Bewertung des Unternehmens gestiegen ist.",
+"id": "r17-11",
+"src": "x_chamath3011",
+"sw": 17
+},
+{
+"p": "chanos",
+"d": "2026-11-30",
+"k": "Post",
+"s": "warn",
+"a": [],
+"th": [
+"Kredit"
+],
+"st": [],
+"ar": [
+"cons",
+"fin"
+],
+"t": "Auf X hält Chanos am 30.11. den Verfassern einer Kaufstudie zu Carvana einen Widerspruch vor: Ally gelte dort als mit Carvana unvereinbarer Kreditgeber, könne aber von Carvana vergebene Autokredite kaufen. Sein Hinweis: Genau das erlaube es Carvana, Verkaufsgewinne auf übernommene Kredite zu buchen.",
+"id": "r17-12",
+"src": "x_chanos3011",
+"sw": 17
+},
+{
+"id": "r17-13",
+"p": "altman",
+"d": "2026-11-30",
+"k": "Beitrag",
+"s": "warn",
+"a": [],
+"th": [
+"KI-Labore",
+"Regulierung"
+],
+"st": [],
+"ar": [
+"ailab"
+],
+"t": "Wenige Stunden nach Amodeis Aufsatz fordern Altman und OpenAI-Präsident Brockman am 30.11. in einem eigenen Text Grenzen dafür, wie leistungsfähig eine Superintelligenz im Verhältnis zum Menschen werden darf: Selbst eine vollkommen ausgerichtete KI könne sich der Kontrolle entziehen, wenn sie das menschliche Verständnis weit übersteigt. Wiedergabe nach Bloomberg (Zweitabdruck); der Text selbst ist nicht gelesen.",
+"src": "bb_ai0112",
+"sw": 17
 }
 ]

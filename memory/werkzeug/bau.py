@@ -76,16 +76,25 @@ def setsum(sid, start, new):
 def rep(sid, old, new):  # einzelnen Satz der Zusammenfassung ersetzen: genau eine Fundstelle
     assert ST[sid]['sum'].count(old) == 1, (sid, old[:50]); ST[sid]['sum'] = ST[sid]['sum'].replace(old, new)
 # Stories ohne px (fed, capex, rot, spx27, gold): kpi, sub und lv.now von Hand, je mit assert auf den alten Wert
+# Seit Lauf 17: Vorschau-Ereignisse des Vortags durch das Ergebnis ersetzen statt ein zweites anzuhängen; Textvorlagen nie mit %-Formatierung füllen
+# (deutsche Texte enthalten Prozentzeichen): .format oder Verkettung nehmen.
+def tl_rep(sid, d, start, t):
+    r = [e for e in ST[sid]['tl'] if e['d'] == d and e['t'].startswith(start)]; assert len(r) == 1, (sid, d, start); r[0]['t'] = t
+de = lambda x, n=1: (('+' if x >= 0 else '−') + ('%.' + str(n) + 'f') % abs(x)).replace('.', ',') + ' %'  # Prozentzahl in deutscher Schreibweise
 
 # ---- Kalender: vorhandenen Termin eindeutig greifen, neue anhängen, älter als 14 Tage entfernen
 def cal_one(d, start):
     r = [c for c in cal if c['d'] == d and c['t'].startswith(start)]; assert len(r) == 1, (d, start, len(r)); return r[0]
+def cal_set(d, start, **kw):  # vorhandenen Termin mit dem Ergebnis überschreiben (t, src, tm)
+    c = cal_one(d, start); c.update(kw); assert c['src'] in desk['sources']
 CAL = []
 for x in CAL:
     assert x['src'] in desk['sources'] and all(a in desk['assets'] for a in x.get('aff', [])); cal.append(x)
 cal.sort(key=lambda c: c['d'])
 
 # ---- Wissensbank: open je Leitfigur neu fassen, Thesen vorn einfügen (höchstens 5, neueste zuerst)
+def th_add(i, d, t):  # seit Lauf 17: mehrere Thesen je Kopf; open der Leitfiguren direkt aus FK[x]['open'] der Forks übernehmen
+    th = KB[i].setdefault('th', []); th.insert(0, {'d': d, 't': t}); th.sort(key=lambda x: x['d'], reverse=True); del th[5:]
 OPEN = {}; THN = {}
 for i, t in OPEN.items(): KB[i]['open'] = t
 for i, (d, t) in THN.items():

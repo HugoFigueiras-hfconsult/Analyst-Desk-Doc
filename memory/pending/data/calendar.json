@@ -199,9 +199,9 @@
 },
 {
 "d": "2026-11-30",
-"t": "Vorläufige Verbraucherpreise für November: Deutschland am 30.11. bei 2,6 % (Oktober 2,8 %; Kernrate 2,2 %, Destatis), Euroraum am 1.12. (FactSet-Konsens 3,9 % nach 4,0 %, Kernrate 2,6 %)",
+"t": "Vorläufige Verbraucherpreise für November: Deutschland am 30.11. bei 2,6 % (Oktober 2,8 %; Kernrate 2,2 %, Destatis), Euroraum am 1.12. bei 3,7 % (Oktober 4,0 %, Konsens 3,9 %; Kernrate 2,4 % nach 2,6 %, Eurostat)",
 "k": "Daten",
-"src": "destatis_vpi3011",
+"src": "estat_hvpi0112",
 "e": "2026-12-01",
 "st": "eu",
 "aff": [
@@ -234,9 +234,9 @@
 },
 {
 "d": "2026-11-30",
-"t": "Cyber Monday: Adobe erwartet bis zu 15,6 Mrd. $ Online-Umsatz (+7 bis 10 %; zuvor 15,1 Mrd. $), der Endwert steht aus (Reuters). Am Black Friday waren es endgültig 13,1 Mrd. $ (+11,1 %)",
+"t": "Cyber Monday (Ergebnis): 15,6 Mrd. $ Online-Umsatz (+9,5 %), der größte Online-Umsatztag überhaupt; in der Cyber Week waren es 48,6 Mrd. $ (+9,9 %), am Black Friday 13,1 Mrd. $ (+11,1 %; Adobe laut Chain Store Age)",
 "k": "Daten",
-"src": "rt_cyber3011",
+"src": "csa_cyber0112",
 "aff": [
 "AMZN",
 "XLY"
@@ -244,7 +244,7 @@
 },
 {
 "d": "2026-11-30",
-"t": "Brent: Der Januar-Kontrakt ist bei 95,66 $ ausgelaufen; Frontkontrakt ist jetzt der Februar-Kontrakt (Schluss 30.11.: 90,44 $). Die Kursreihe springt mit dem nächsten Abruf um rund 5 $, ohne dass der Markt sich so bewegt hat (Reuters)",
+"t": "Brent: Der Januar-Kontrakt ist bei 95,66 $ ausgelaufen; Frontkontrakt ist jetzt der Februar-Kontrakt (Schluss 30.11.: 90,44 $, 1.12.: 94,79 $). Die Kursreihe zeigt für den 30.11. noch den Januar-Kontrakt; der nächste Balken wirkt deshalb wie ein kleines Minus, obwohl der Februar-Kontrakt am 1.12. um 4,8 % gestiegen ist (Reuters, Xinhua)",
 "k": "Markt",
 "st": "gold",
 "src": "rt_oil3011",
@@ -300,11 +300,11 @@
 },
 {
 "d": "2026-12-01",
-"t": "US-Daten: ISM-Einkaufsmanagerindex Industrie (Prognose 54,8 nach 55,5) und offene Stellen (JOLTS) für Oktober (Prognose 7,4 Mio. nach 7,5 Mio.); Prognosen aus der Umfrage des Wall Street Journal",
+"t": "US-Daten (Ergebnis): ISM-Einkaufsmanagerindex Industrie 55,4 (Prognosen 54,8 bis 55,0, Oktober 55,5), Preiskomponente 70,2 nach 75,2; offene Stellen (JOLTS) im Oktober 7,74 Mio. (Prognose 7,4 Mio., September revidiert 7,53 Mio.). Die zehnjährige US-Rendite stieg danach über 5 %",
 "k": "Daten",
 "tm": "16:00 MEZ",
 "st": "fed",
-"src": "cal_bls",
+"src": "ism_pmi0112",
 "aff": [
 "SPX",
 "UST10"
@@ -312,10 +312,10 @@
 },
 {
 "d": "2026-12-01",
-"t": "Quartalszahlen nach US-Börsenschluss: Marvell (vom Unternehmen bestätigt, Telefonkonferenz 22:30 MEZ). CrowdStrike hat seine Zahlen schon am 23.11. vorgelegt, zusammen mit der Übernahme von Zscaler; der Termin am 1.12. entfällt. Erwartet werden für Marvell 1,10 $ Gewinn je Aktie und 3,15 Mrd. $ Umsatz (Kiplinger)",
+"t": "Quartalszahlen (Ergebnis): Marvell meldet 3,155 Mrd. $ Umsatz (+52 %) und 1,11 $ bereinigten Gewinn je Aktie (erwartet 3,15 Mrd. $ und 1,10 $); die Prognose für das Schlussquartal liegt bei 3,9 Mrd. $, für das Geschäftsjahr 2028 bei rund 22 Mrd. $. Die Aktie gab nachbörslich bis zu 6 % nach (Reuters). CrowdStrike hatte seine Zahlen schon am 23.11. vorgelegt",
 "k": "Zahlen",
 "st": "capex",
-"src": "mrvl_ir",
+"src": "mrvl_q3",
 "aff": [
 "SMH"
 ]
@@ -323,10 +323,10 @@
 {
 "d": "2026-12-01",
 "e": "2026-12-02",
-"t": "Nvidia: Der Auswärtige Ausschuss und der China-Sonderausschuss des Repräsentantenhauses befragen Jensen Huang hinter verschlossenen Türen (1.12.) und Chefjurist Tim Teter (2.12.); der Geheimdienstausschuss ist nicht beteiligt (Mitteilung des Ausschusses, IANS)",
+"t": "Nvidia: Der Auswärtige Ausschuss und der China-Sonderausschuss des Repräsentantenhauses haben Jensen Huang am 1.12. hinter verschlossenen Türen befragt (mehr als neun Stunden laut The Hill, zwölf laut AP; Abgeordnete beider Parteien zeigten sich unzufrieden); am 2.12. folgt Chefjurist Tim Teter",
 "k": "Markt",
 "st": "nvda",
-"src": "hfac_huang0112",
+"src": "pol_huang0112",
 "aff": [
 "NVDA",
 "SMH"
@@ -364,6 +364,15 @@
 "aff": [
 "SPX",
 "UST10"
+]
+},
+{
+"d": "2026-12-02",
+"t": "Berkshire Hathaway: erster Handelstag nach der Meldung vom Tod Warren Buffetts (1.12., nach US-Börsenschluss); Greg Abel führt den Konzern seit Januar, Howard Buffett den Verwaltungsrat seit September",
+"k": "Markt",
+"src": "bw_buffett0112",
+"aff": [
+"BRK"
 ]
 },
 {
@@ -625,6 +634,18 @@
 "aff": [
 "MU",
 "SMH"
+]
+},
+{
+"d": "2026-12-17",
+"t": "Euroraum: endgültige Verbraucherpreise für November (Schnellschätzung 3,7 %, Kernrate 2,4 %); am selben Tag legt die EZB neue Projektionen vor",
+"k": "Daten",
+"tm": "11:00 MEZ",
+"st": "eu",
+"src": "estat_hvpi0112",
+"aff": [
+"SX5E",
+"DAX"
 ]
 },
 {
