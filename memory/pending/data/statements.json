@@ -12413,5 +12413,209 @@
 "t": "Wenige Stunden nach Amodeis Aufsatz fordern Altman und OpenAI-Präsident Brockman am 30.11. in einem eigenen Text Grenzen dafür, wie leistungsfähig eine Superintelligenz im Verhältnis zum Menschen werden darf: Selbst eine vollkommen ausgerichtete KI könne sich der Kontrolle entziehen, wenn sie das menschliche Verständnis weit übersteigt. Wiedergabe nach Bloomberg (Zweitabdruck); der Text selbst ist nicht gelesen.",
 "src": "bb_ai0112",
 "sw": 17
+},
+{
+"id": "r18-01",
+"p": "huang",
+"d": "2026-12-03",
+"k": "Kommentar",
+"s": "neut",
+"a": [
+"NVDA"
+],
+"th": [
+"Regulierung",
+"Governance"
+],
+"st": [
+"nvda"
+],
+"ar": [
+"semis"
+],
+"t": "In der schriftlichen Erklärung für die öffentliche Anhörung im Bankenausschuss des Senats (3.12.) schreibt Huang, Nvidia habe nach seiner Überzeugung keine beschränkten Chips an Kunden verkauft, von denen es eine Umleitung nach China annahm; bei Megaspeed habe er nicht an eine Umleitung geglaubt, den jüngsten Berichten gehe das Unternehmen nach. Kein Unternehmen könne den Schmuggel allein stoppen, dafür brauche es Industrie und Staat gemeinsam. Neu sind ein Aufsichtsausschuss des Verwaltungsrats für nationale Sicherheit und Exportkontrolle und die Stelle eines Vizepräsidenten für »Global Intelligence«; für die Fehler in seinem Privatleben übernimmt er erneut die Verantwortung.",
+"src": "sen_huang0312",
+"sw": 18
+},
+{
+"id": "r18-02",
+"p": "ives",
+"d": "2026-12-02",
+"k": "Research",
+"s": "bull",
+"a": [
+"NVDA"
+],
+"th": [
+"Halbleiter",
+"Governance",
+"Regulierung"
+],
+"st": [
+"nvda"
+],
+"ar": [
+"semis"
+],
+"t": "In einer Notiz vom Mittwoch, 2.12. (laut Stocktwits), wertet Ives den überraschenden Auftritt von Jensen Huang auf Nvidias Konferenz GTC in Washington als Zeichen der Zuversicht für Öffentlichkeit, Kunden und Wall Street: Huang führe das Unternehmen wieder, statt sich vor dem Verfahren in Washington zu verstecken. Ives bekräftigt »Outperform« und das Kursziel von 250 Dollar; der Ausblick für das vierte Quartal enthalte bereits keine Rechenzentrumsumsätze aus China mehr, und der Kern des KI-Ausbaus laufe unabhängig von den Anhörungen weiter.",
+"lv": "Kursziel 250 $ (Outperform), bekräftigt",
+"src": "stw_ives0212",
+"sw": 18
+},
+{
+"id": "r18-03",
+"p": "dimon",
+"d": "2026-12-02",
+"k": "Interview",
+"s": "warn",
+"a": [],
+"th": [
+"Geopolitik",
+"Makro"
+],
+"st": [],
+"ar": [
+"fin"
+],
+"t": "Im Gespräch mit CNBC (»Squawk Box«, Mittwoch, 2.12.) zum Tod von Warren Buffett nennt Dimon das Umfeld sehr komplex: Ukraine, Kriege, Iran, Öl und Staatsdefizite sprächen dafür, bei der Übernahme von Risiken etwas vorsichtiger zu sein. J.P. Morgan werde so geführt, dass die Bank jede Lage aushalte und auch in einem Abschwung weiter investieren könne; Vorhersagen über Konjunktur und Börse nennt er mit Verweis auf Buffett eine Übung in Demut. Bericht von Stocktwits.",
+"src": "stw_dimon0212",
+"sw": 18
+},
+{
+"id": "r18-04",
+"p": "lee",
+"d": "2026-12-02",
+"k": "Research",
+"s": "bull",
+"a": [
+"SPX"
+],
+"th": [
+"Stimmung",
+"Positionierung"
+],
+"st": [
+"spx27"
+],
+"ar": [
+"us"
+],
+"t": "Im Video »Macro Minute« vom Mittwochabend (2.12.) wertet Lee den Rückgang des VIX auf 19 als weitere Bestätigung, dass der Boden am Aktienmarkt wahrscheinlich erreicht ist: Seit dem Ausschlag im November habe sich der Index halbiert, einer der schnellsten Rückgänge überhaupt. Er vergleicht das Muster mit 2008, 2020 und 2025 und zieht das Put-Call-Verhältnis heran. Frei zugänglich sind nur Titel und Zusammenfassung.",
+"src": "fs_lee0212",
+"sw": 18
+},
+{
+"id": "r18-05",
+"p": "yardeni",
+"d": "2026-12-02",
+"k": "Research",
+"s": "neut",
+"a": [],
+"th": [
+"Fed & Zinsen",
+"Makro"
+],
+"st": [
+"fed"
+],
+"ar": [
+"zins"
+],
+"t": "In den QuickTakes vom 2.12. (»What If The Jobless Rate Is Heading To 3.5% Or Less In 2027?«) widersprechen Yardeni und Griepentrog den Ökonomen, die eine Zinserhöhung am 9.12. für einen Fehler halten: Die drei Senkungen von Ende 2025, zusammen 75 Basispunkte, seien eine Versicherung für den Arbeitsmarkt gewesen, die sich als unnötig erwiesen habe. Die Fed solle sie zurücknehmen und nach dem Schritt vom September um weitere 50 Basispunkte erhöhen; Wirtschaft und Arbeitsmarkt seien robuster, als die Notenbank angenommen habe. Frei lesbar ist nur der Anfang.",
+"src": "yqt_0212",
+"sw": 18
+},
+{
+"id": "r18-06",
+"who": "Philip Lane",
+"org": "EZB, Chefvolkswirt",
+"d": "2026-11-26",
+"k": "Interview",
+"s": "neut",
+"a": [],
+"th": [
+"Fed & Zinsen",
+"Europa"
+],
+"st": [
+"eu"
+],
+"ar": [
+"eu",
+"zins"
+],
+"t": "Im Gespräch mit der »Zeit« (geführt am 26.11., erschienen am 2.12.) nennt Lane eine Zinserhöhung am 17.12. umsichtig, sofern es keine Überraschungen gibt, und zwar um die üblichen 25 Basispunkte: Der Energiepreisschock sei mittelgroß und nicht mit 2022 vergleichbar. Die Inflation dürfte Anfang 2027 ihren Höhepunkt erreichen und in einem Jahr im mittleren Zwei-Prozent-Bereich liegen, weil den sinkenden Energiepreisen Zweitrundeneffekte bei anderen Gütern gegenüberstehen. Von einer neuen Eurokrise will er trotz der französischen Haushaltslage nicht sprechen. Wiedergabe nach Econostream und Reuters.",
+"src": "es_lane0212",
+"sw": 18
+},
+{
+"id": "r18-07",
+"who": "Warren Patterson",
+"org": "ING, Leiter Rohstoffstrategie",
+"d": "2026-12-02",
+"k": "Research",
+"s": "bear",
+"a": [
+"BRENT"
+],
+"th": [
+"Öl",
+"Geopolitik"
+],
+"st": [
+"gold"
+],
+"ar": [
+"oil"
+],
+"t": "Die ING-Strategen Patterson und Manthey erwarten trotz der Minentreffer in der Straße von Hormus keine deutlich höheren Ölpreise: Der Markt preise zwar eine höhere Risikoprämie ein, das Öl fließe aber weiter aus dem Persischen Golf, was auf einen wachsenden Überschuss 2027 hindeute; der Trend zeige eher nach unten. Ändern würde das nur eine deutliche Eskalation, für die sie bei Trump kaum Anzeichen sehen; einige Demokraten wollten zudem die Mittel für den Krieg gegen den Iran an den Haushalt knüpfen. Notiz vom 2.12., Wiedergabe nach The Hindu BusinessLine und Reuters.",
+"src": "bl_ing0212",
+"sw": 18
+},
+{
+"id": "r18-08",
+"who": "Greggory Warren",
+"org": "Morningstar",
+"d": "2026-12-02",
+"k": "Research",
+"s": "bull",
+"a": [
+"BRK"
+],
+"th": [
+"Governance",
+"Bewertung"
+],
+"st": [],
+"ar": [
+"fin"
+],
+"t": "Nach dem Tod von Warren Buffett hält Morningstar-Analyst Warren Berkshire Hathaway für gut aufgestellt: Buffett habe seine Aufgaben schrittweise abgegeben, die Aktionäre hätten Zeit gehabt, sich darauf einzustellen, und die dezentrale Führungskultur trage auch ohne Buffett und Munger. Finde der Konzern für seine Kasse von rund 352 Mrd. Dollar weiter zu wenige attraktive Anlagen, könne er mehr Geld über Rückkäufe oder Ausschüttungen zurückgeben. Wiedergabe nach Invezz.",
+"src": "inz_brk0212",
+"sw": 18
+},
+{
+"id": "r18-09",
+"who": "Andreas Lipkow",
+"org": "CMC Markets",
+"d": "2026-12-02",
+"k": "Kommentar",
+"s": "neut",
+"a": [
+"DAX"
+],
+"th": [
+"Europa",
+"Stimmung"
+],
+"st": [
+"eu"
+],
+"ar": [
+"eu"
+],
+"t": "Am 2.12. (DAX +0,95 % auf 25.801,24 Punkte) sieht Lipkow die Aktienmärkte ohne frische Impulse: In einem solchen Umfeld griffen Anleger auf bekannte Probleme zurück, um Gewinne mitzunehmen; mit dem steigenden Ölpreis kehrten Inflations- und Zinssorgen zurück. Die etwas schwächeren ADP-Zahlen kämen den Anlegern dagegen gelegen, weil eine moderate Abkühlung am US-Arbeitsmarkt den Bedarf an weiteren Zinserhöhungen im kommenden Jahr mindern könne. Wiedergabe nach dpa-AFX.",
+"src": "dpa_dax0212",
+"sw": 18
 }
 ]

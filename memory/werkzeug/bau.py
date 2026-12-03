@@ -81,6 +81,11 @@ def rep(sid, old, new):  # einzelnen Satz der Zusammenfassung ersetzen: genau ei
 def tl_rep(sid, d, start, t):
     r = [e for e in ST[sid]['tl'] if e['d'] == d and e['t'].startswith(start)]; assert len(r) == 1, (sid, d, start); r[0]['t'] = t
 de = lambda x, n=1: (('+' if x >= 0 else '−') + ('%.' + str(n) + 'f') % abs(x)).replace('.', ',') + ' %'  # Prozentzahl in deutscher Schreibweise
+# Seit Lauf 18: Tagesänderung aus der Kursreihe und Zahlwörter aus den Daten (nie von Hand zählen); PXN = json.load(open(S + '/k/prices.json'))
+# ser = lambda p, k: dict(zip(p['cal'][p['s'][k]['cal']][-len(p['s'][k]['c']):], p['s'][k]['c']))
+# def last2(k): b = ser(PXN, k); ds = sorted(b); return b[ds[-2]], b[ds[-1]], ds[-2], ds[-1]
+# def chg(k): a, b, d0, d1 = last2(k); return (b / a - 1) * 100
+zahlwort = lambda n: {0: 'Kein', 1: 'Einer', 2: 'Zwei', 3: 'Drei', 4: 'Vier', 5: 'Fünf', 6: 'Sechs', 7: 'Sieben', 8: 'Acht', 9: 'Neun', 10: 'Zehn', 11: 'Elf'}[n]
 
 # ---- Kalender: vorhandenen Termin eindeutig greifen, neue anhängen, älter als 14 Tage entfernen
 def cal_one(d, start):
@@ -102,6 +107,8 @@ for i, (d, t) in THN.items():
     assert {'d': d, 't': t} in th, i
 
 # ---- Desk und Agent: asOf, pxAsOf, read, sweep, sweeps, flows (höchstens 12), snapshot; agent.log und agent.offen
+def oset(i, start, new):  # seit Lauf 18: Punkt in agent.offen nur nach geprüftem Anfang ersetzen
+    assert agent['offen'][i].startswith(start), (i, agent['offen'][i][:40]); agent['offen'][i] = new
 desk['asOf'] = TODAY
 # desk['pxAsOf'] = ...; desk['read'] = ...; desk['sweep'] = {'n': RUN, 'last': TODAY, 'at': AT, 'label': ...}; desk['sweeps'].append({...})
 

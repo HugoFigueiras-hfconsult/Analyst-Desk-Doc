@@ -3,24 +3,24 @@
 "id": "fed-dez",
 "t": "Fed-Entscheid am 9. Dezember",
 "type": "Marktpreis",
-"basis": "CME FedWatch (Fed-Funds-Futures), Stand 1.12., 15:00 Uhr New York, wiedergegeben von Yonhap Infomax über Gate News",
-"asOf": "2026-12-01",
+"basis": "CME FedWatch (Fed-Funds-Futures), Stand 2.12., 22:04 UTC (17:04 Uhr New York), wiedergegeben von Gate News",
+"asOf": "2026-12-02",
 "items": [
 {
 "l": "Erhöhung um 25 Basispunkte",
-"p": 90.9
+"p": 91.5
 },
 {
 "l": "Erhöhung um 50 Basispunkte",
-"p": 9.1
+"p": 8.5
 },
 {
 "l": "Pause oder Senkung",
 "p": 0
 }
 ],
-"note": "Am 30.11.: 94,1 % für 25 und 5,9 % für 50 Basispunkte (CME FedWatch laut stock-marketdata.com; CFO Dive nennt für denselben Tag 95,9 % und 4,1 %), am 27.11. früh 99,2 % für 25 Basispunkte. Yonhap Infomax nennt als Vortageswert für 50 Basispunkte 4,7 %. Frenzy Capital rechnet aus den Futures am 1.12., 16:11 Uhr New York, 87 % für 25 und 13 % für mehr als 25 Basispunkte. Auslöser am 1.12.: ISM-Index der Industrie 55,4 und 7,74 Mio. offene Stellen; die zehnjährige US-Rendite stieg über 5 %. Für die Sitzung am 27.1. nannte die CME-Tabelle am 30.11. 72,5 % für einen zweiten Schritt (Zielspanne 4,25 bis 4,50 %). Schweigephase der Fed vom 28.11. bis 10.12.",
-"src": "gate_ust0112",
+"note": "Am 1.12., 15:00 Uhr New York: 90,9 % für 25 und 9,1 % für 50 Basispunkte (Yonhap Infomax), am Abend des 1.12. 88,9 % und 11,1 % (Gate News); am 30.11. 94,1 % und 5,9 %, am 27.11. früh 99,2 % für 25 Basispunkte. Frenzy Capital rechnet aus den Futures am 2.12., 04:19 Uhr New York, 87 % für 25 und 13 % für mehr als 25 Basispunkte. Am 2.12. meldete ADP 76.000 neue Stellen (Konsens 80.000); die zehnjährige US-Rendite blieb über 5 %. Bis zur Sitzung am 27.1. zeigt FedWatch 69,5 % für zusammen 50 Basispunkte (Zielspanne 4,25 bis 4,50 %), 24,3 % für 25 und 6,3 % für 75 Basispunkte. Schweigephase der Fed vom 28.11. bis 10.12.",
+"src": "gate_fed0212",
 "st": "fed",
 "aff": [
 "UST10",
@@ -137,10 +137,10 @@
 "t": "S&P 500 erreicht bis Ende 2027 den Median der Reuters-Umfrage von 8.150",
 "type": "Schätzung",
 "basis": "Reuters-Umfrage unter 42 Strategen, Analysten und Portfoliomanagern, 16. bis 24.11.",
-"asOf": "2026-12-01",
+"asOf": "2026-12-02",
 "items": [
 {
-"l": "Nötiger Anstieg vom Schluss 7.404,20 (1.12.): rund 10,1 %"
+"l": "Nötiger Anstieg vom Schluss 7.401,26 (2.12.): rund 10,1 %"
 },
 {
 "l": "Spanne der Bankziele: 7.800 (Bank of America) bis 9.000 (Deutsche Bank)"

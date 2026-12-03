@@ -97,9 +97,9 @@
 "tk": "PLTR",
 "nm": "Palantir",
 "ac": "neu",
-"det": "neue Position im 3. Quartal",
+"det": "neue Position im 3. Quartal: 80.100 Stück, rund 15 Mio. $ zum Quartalsende (nach früherem Ausstieg)",
 "sec": "soft",
-"src": "fool_druck2311"
+"src": "gf_druck0212"
 },
 {
 "p": "druckenmiller",
@@ -2458,5 +2458,181 @@
 "det": "neue Position: 789.956 Stück (rund 274 Mio. $)",
 "sec": "soft",
 "src": "im_cohen2911"
+},
+{
+"p": "wood",
+"tk": "GOOGL",
+"nm": "Alphabet",
+"ac": "plus",
+"det": "1.12.: ARKF kauft erstmals Alphabet: 27.177 C-Aktien (GOOG; rund 8,1 Mio. $ zum Schluss von 296,60 $)",
+"sec": "mega",
+"per": "ARK-Tageshandel 1.12.2026",
+"d": "2026-12-01",
+"src": "ark_trk0112"
+},
+{
+"p": "wood",
+"tk": "HOOD",
+"nm": "Robinhood",
+"ac": "plus",
+"det": "1.12.: ARKF kauft 82.708 Stück (rund 6,1 Mio. $ zum Schluss von 73,83 $)",
+"sec": "fin",
+"per": "ARK-Tageshandel 1.12.2026",
+"d": "2026-12-01",
+"src": "tr_ark0212"
+},
+{
+"p": "wood",
+"tk": "SPCX",
+"nm": "SpaceX",
+"ac": "plus",
+"det": "1.12.: ARKW kauft 24.458 Stück (rund 3,4 Mio. $ zum Schluss von 137,50 $)",
+"sec": "space",
+"per": "ARK-Tageshandel 1.12.2026",
+"d": "2026-12-01",
+"src": "tr_ark0212"
+},
+{
+"p": "wood",
+"tk": "TSLA",
+"nm": "Tesla",
+"ac": "minus",
+"det": "1.12.: ARKW verkauft 8.008 Stück (rund 3,4 Mio. $ zum Schluss von 424,46 $)",
+"sec": "cons",
+"per": "ARK-Tageshandel 1.12.2026",
+"d": "2026-12-01",
+"src": "ark_trk0112"
+},
+{
+"p": "wood",
+"tk": "PLTR",
+"nm": "Palantir",
+"ac": "minus",
+"det": "1.12.: 43.566 Stück verkauft (ARKW 36.962, ARKF 6.604; rund 7,9 Mio. $ zum Schluss von 180,55 $)",
+"sec": "soft",
+"per": "ARK-Tageshandel 1.12.2026",
+"d": "2026-12-01",
+"src": "tr_ark0212"
+},
+{
+"p": "wood",
+"tk": "NET",
+"nm": "Cloudflare",
+"ac": "minus",
+"det": "1.12.: ARKW verkauft 13.623 Stück (rund 4,5 Mio. $ zum Schluss von 332,50 $)",
+"sec": "soft",
+"per": "ARK-Tageshandel 1.12.2026",
+"d": "2026-12-01",
+"src": "ark_trk0112"
+},
+{
+"p": "wood",
+"tk": "CRWD",
+"nm": "CrowdStrike",
+"ac": "minus",
+"det": "1.12.: 18.709 Stück verkauft (ARKW 17.331, ARKF 1.378; rund 4,4 Mio. $ zum Schluss von 232,97 $)",
+"sec": "soft",
+"per": "ARK-Tageshandel 1.12.2026",
+"d": "2026-12-01",
+"src": "tr_ark0212"
+},
+{
+"p": "wood",
+"tk": "ILMN",
+"nm": "Illumina",
+"ac": "minus",
+"det": "1.12.: ARKK verkauft 19.285 Stück (rund 4,0 Mio. $ zum Schluss von 208,35 $), vierter Verkaufstag in Folge",
+"sec": "health",
+"per": "ARK-Tageshandel 1.12.2026",
+"d": "2026-12-01",
+"src": "ark_trk0112"
+},
+{
+"p": "wood",
+"tk": "NVDA",
+"nm": "Nvidia",
+"ac": "minus",
+"det": "1.12.: ARKF verkauft 2.500 Stück (rund 0,39 Mio. $ zum Schluss von 156,67 $)",
+"sec": "semis",
+"per": "ARK-Tageshandel 1.12.2026",
+"d": "2026-12-01",
+"src": "ark_trk0112"
+},
+{
+"p": "wood",
+"tk": "TWST·BEAM·CRSP·ARCT",
+"nm": "Biotech: Twist Bioscience, Beam, CRISPR, Arcturus",
+"ac": "plus",
+"det": "1.12.: Twist 4.847 Stück (ARKK) · Beam 11.587 (ARKK 11.219, ARKG 368) · CRISPR 2.500 (ARKK) · Arcturus 2.133 (ARKG); zusammen rund 1,0 Mio. $",
+"sec": "health",
+"per": "ARK-Tageshandel 1.12.2026",
+"d": "2026-12-01",
+"src": "ark_trk0112"
+},
+{
+"p": "wood",
+"tk": "PLTR",
+"nm": "Palantir",
+"ac": "minus",
+"det": "2.12.: ARKF verkauft 15.461 Stück (rund 2,8 Mio. $)",
+"sec": "soft",
+"per": "ARK-Tageshandel 2.12.2026",
+"d": "2026-12-02",
+"src": "inv_ark0312"
+},
+{
+"p": "wood",
+"tk": "NVDA",
+"nm": "Nvidia",
+"ac": "minus",
+"det": "2.12.: ARKF verkauft 10.605 Stück (rund 1,66 Mio. $), nach 2.500 Stück am 1.12.",
+"sec": "semis",
+"per": "ARK-Tageshandel 2.12.2026",
+"d": "2026-12-02",
+"src": "inv_ark0312"
+},
+{
+"p": "wood",
+"tk": "CRWD",
+"nm": "CrowdStrike",
+"ac": "minus",
+"det": "2.12.: ARKF verkauft 7.437 Stück (rund 1,73 Mio. $)",
+"sec": "soft",
+"per": "ARK-Tageshandel 2.12.2026",
+"d": "2026-12-02",
+"src": "inv_ark0312"
+},
+{
+"p": "wood",
+"tk": "TOST",
+"nm": "Toast",
+"ac": "minus",
+"det": "2.12.: ARKF verkauft 24.300 Stück (rund 0,86 Mio. $)",
+"sec": "soft",
+"per": "ARK-Tageshandel 2.12.2026",
+"d": "2026-12-02",
+"src": "inv_ark0312"
+},
+{
+"p": "wood",
+"tk": "ILMN",
+"nm": "Illumina",
+"ac": "minus",
+"det": "2.12.: ARKK verkauft 2.110 Stück, fünfter Verkaufstag in Folge",
+"sec": "health",
+"per": "ARK-Tageshandel 2.12.2026",
+"d": "2026-12-02",
+"src": "inv_ark0312"
+},
+{
+"p": "lee",
+"tk": "BMNR",
+"nm": "Bitmine Immersion Technologies",
+"ac": "plus",
+"det": "1.12.: kauft für das eigene Depot 6.944 Stück zu durchschnittlich 14,24 $ (rund 99 Tsd. $) und hält danach direkt 501.966 Stück (Form 4)",
+"sec": "krypto",
+"per": "Form 4, Kauf am 1.12.2026",
+"d": "2026-12-01",
+"src": "st_bmnr0212"
 }
 ]

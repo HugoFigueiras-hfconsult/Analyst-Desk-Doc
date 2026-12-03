@@ -323,10 +323,10 @@
 {
 "d": "2026-12-01",
 "e": "2026-12-02",
-"t": "Nvidia: Der Auswärtige Ausschuss und der China-Sonderausschuss des Repräsentantenhauses haben Jensen Huang am 1.12. hinter verschlossenen Türen befragt (mehr als neun Stunden laut The Hill, zwölf laut AP; Abgeordnete beider Parteien zeigten sich unzufrieden); am 2.12. folgt Chefjurist Tim Teter",
+"t": "Nvidia: Der Auswärtige Ausschuss und der China-Sonderausschuss des Repräsentantenhauses haben Jensen Huang am 1.12. hinter verschlossenen Türen befragt (mehr als neun Stunden laut The Hill, zwölf laut AP) und am 2.12. Chefjurist Tim Teter (mehr als neun Stunden); laut den Ausschussvorsitzenden widersprach Teter den Angaben Huangs in mehreren Punkten (CNN)",
 "k": "Markt",
 "st": "nvda",
-"src": "pol_huang0112",
+"src": "cnn_teter0212",
 "aff": [
 "NVDA",
 "SMH"
@@ -346,9 +346,9 @@
 },
 {
 "d": "2026-12-02",
-"t": "Quartalszahlen nach US-Börsenschluss: Salesforce und Snowflake (beide vom Unternehmen bestätigt)",
+"t": "Quartalszahlen (Ergebnis): Salesforce meldet 11,63 Mrd. $ Umsatz (+13 %) und 4,14 $ bereinigten Gewinn je Aktie (erwartet 11,47 Mrd. $ und 3,44 $); die Prognose für das Schlussquartal (12,14 bis 12,29 Mrd. $) liegt unter dem Konsens von 12,34 Mrd. $, die Aktie fiel nachbörslich um rund 10 %. Snowflake: 1,74 Mrd. $ Umsatz (+43 %), Produktumsatz +45 %, 57 Cent bereinigter Gewinn je Aktie (erwartet 60 Cent), Aktie nachbörslich rund +8 % (CNBC)",
 "k": "Zahlen",
-"src": "crm_ir",
+"src": "cnbc_crm0212",
 "aff": [
 "CRM",
 "IGV"
@@ -356,11 +356,11 @@
 },
 {
 "d": "2026-12-02",
-"t": "ADP-Beschäftigungsbericht für November (Prognose +75.000 nach +86.000, Umfrage des Wall Street Journal)",
+"t": "ADP-Beschäftigungsbericht (Ergebnis): +76.000 Stellen im November (Konsens +80.000), Oktober von +86.000 auf +67.000 revidiert; Dienstleister +73.000, Güterproduktion +3.000 (Econoday)",
 "k": "Daten",
 "tm": "14:15 MEZ",
 "st": "fed",
-"src": "mw_cal",
+"src": "adp_1126",
 "aff": [
 "SPX",
 "UST10"
@@ -368,9 +368,9 @@
 },
 {
 "d": "2026-12-02",
-"t": "Berkshire Hathaway: erster Handelstag nach der Meldung vom Tod Warren Buffetts (1.12., nach US-Börsenschluss); Greg Abel führt den Konzern seit Januar, Howard Buffett den Verwaltungsrat seit September",
+"t": "Berkshire Hathaway, erster Handelstag nach der Meldung vom Tod Warren Buffetts (Ergebnis): Die B-Aktie fiel am Morgen bis 567,13 $ und schloss 0,4 % höher bei 575,96 $ (Fortune, Barchart); Greg Abel führt den Konzern seit Januar, Howard Buffett den Verwaltungsrat seit September",
 "k": "Markt",
-"src": "bw_buffett0112",
+"src": "fortune_brk0212",
 "aff": [
 "BRK"
 ]
@@ -388,7 +388,7 @@
 },
 {
 "d": "2026-12-03",
-"t": "Nvidia: Jensen Huang sagt öffentlich vor dem Bankenausschuss des US-Senats zu den Exportkontrollen aus",
+"t": "Nvidia: Jensen Huang sagt als einziger Zeuge öffentlich vor dem Bankenausschuss des US-Senats zu den Exportkontrollen aus; die schriftliche Erklärung liegt vor (keine wissentlichen Verkäufe an Umleiter, neuer Aufsichtsausschuss des Verwaltungsrats)",
 "k": "Markt",
 "tm": "16:00 MEZ",
 "st": "nvda",
@@ -396,6 +396,18 @@
 "aff": [
 "NVDA",
 "SMH"
+]
+},
+{
+"d": "2026-12-03",
+"t": "US-Erstanträge auf Arbeitslosenhilfe (Woche bis 28.11.)",
+"k": "Daten",
+"tm": "14:30 MEZ",
+"st": "fed",
+"src": "1t_adp0212",
+"aff": [
+"SPX",
+"UST10"
 ]
 },
 {
@@ -433,6 +445,15 @@
 "aff": [
 "TSM",
 "NVDA"
+]
+},
+{
+"d": "2026-12-04",
+"t": "Rocket Companies rückt vor Handelsbeginn in den S&P 500 auf (S&P Dow Jones Indices laut Reuters)",
+"k": "Markt",
+"src": "rt_us0212",
+"aff": [
+"SPX"
 ]
 },
 {
@@ -649,6 +670,17 @@
 ]
 },
 {
+"d": "2026-12-17",
+"t": "Nvidia: Handelsminister Lutnick sagt unter Eid, aber nicht öffentlich vor dem Bankenausschuss des US-Senats zur Aufsicht über die Chipexporte aus (New York Times)",
+"k": "Markt",
+"st": "nvda",
+"src": "nyt_lutnick0112",
+"aff": [
+"NVDA",
+"SMH"
+]
+},
+{
 "d": "2026-12-18",
 "t": "Bank of Japan: Zinsentscheid (Sitzung 17.–18.12.); Gouverneur Ueda stellte am 30.11. eine Erhöhung in Aussicht, erwartet wird ein Schritt von 1,25 auf 1,5 % (Reuters)",
 "k": "Notenbank",
@@ -679,6 +711,19 @@
 "UST10",
 "XAU"
 ]
+},
+{
+"d": "2026-12-24",
+"t": "Verkürzter US-Handel vor Weihnachten",
+"k": "Markt",
+"tm": "Handelsschluss 19:00 MEZ",
+"src": "pt_close0212"
+},
+{
+"d": "2026-12-25",
+"t": "Weihnachten: US-Börsen geschlossen",
+"k": "Markt",
+"src": "pt_close0212"
 },
 {
 "d": "2027-01-05",
