@@ -1,0 +1,1 @@
+STAND fetched=2027-01-01T13:03Z pxAsOf=2026-12-31 Serien=76
